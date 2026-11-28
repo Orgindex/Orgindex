@@ -436,6 +436,10 @@ if (accounts.length) {
   'Electrolux årsredovisningar', 'https://www.electroluxgroup.com/en/annual-reports-27641/', null, 'Årets resultat');
 }
 document.title=d.name+' – Orgindex';s.hidden=true;document.getElementById('profile').hidden=false}catch(e){s.textContent=e.message}})();</script><script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/insights/script.js"></script></body></html>
+  if (window.self === window.top) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    const analytics = document.createElement('script');
+    analytics.src = '/_vercel/insights/script.js';
+    document.head.appendChild(analytics);
+  }
+</script></body></html>
