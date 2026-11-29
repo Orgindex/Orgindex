@@ -33,20 +33,8 @@
 .beneficial-owners dd{margin:0;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
 .beneficial-owners .ownership-source{font-size:12px;line-height:1.5;margin:8px 0 0;color:#52677e}
 #beneficial-owners-status{margin:0;font-size:14px}
-</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name"></h1><p id="number"></p></section><h2>Företagsfakta</h2><div class="grid"><article class="card"><div class="label">Organisationsnummer</div><div class="value" id="orgnr"></div></article><article class="card industry-location">
- <dl><div><dt class="label">Bransch</dt><dd id="industry-name">Uppgift saknas</dd></div>
- <div><dt class="label">Ort</dt><dd id="company-city">Uppgift saknas</dd></div>
- <div class="company-employees"><dt class="label">Antal anställda</dt><dd><span class="employee-value" id="company-employees" data-missing="true">Uppgift saknas</span><span class="employee-note" id="company-employees-note"></span></dd></div>
- <div id="company-registration" hidden><dt class="label">Registrerat</dt><dd id="company-registration-date"></dd></div>
- <div class="company-parent" id="company-parent" hidden><dt class="label">Del av</dt><dd><a id="parent-company-link"></a><span class="parent-company-note" id="parent-company-note"></span></dd></div>
- <div class="company-activity" id="company-activity" hidden><dt class="label">Verksamhet</dt><dd id="company-activity-text"></dd></div>
- </dl>
-</article></div><p class="source-note" id="company-facts-source" hidden></p><section class="card beneficial-owners" aria-labelledby="beneficial-owners-heading">
- <h2 id="beneficial-owners-heading">Verkliga huvudmän</h2>
- <p id="beneficial-owners-status">Uppgifter om verkliga huvudmän är ännu inte inlästa.</p>
- <dl id="beneficial-owners-list" hidden></dl>
- <p class="ownership-source" id="beneficial-owners-source" hidden></p>
-</section><div class="financial-header">
+@media(min-width:760px){.financial-header{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:12px;align-items:start}.financial-header>div:first-child,.financial-header>.source-note{grid-column:1/-1}.financial-header #latest-financial{margin-top:0}.financial-chart{min-width:0}}
+</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name"></h1><p id="number"></p></section><div class="financial-header">
  <div><h2>Ekonomisk utveckling</h2></div>
  <article class="card financial-chart" aria-labelledby="financial-chart-heading">
   <h3 id="financial-chart-heading">Omsättning och resultat</h3>
@@ -64,7 +52,20 @@
   <p class="financial-rounding-note">Avrundat till närmaste 1 000 kr.</p>
  </section>
  <p class="source-note" id="financial-note">Diagrammet visar de bokslutsår som har verifierade uppgifter.</p>
-</div><h2 id="contact-heading">Kontaktuppgifter</h2><section class="card" aria-labelledby="contact-heading">
+</div><h2>Företagsfakta</h2><div class="grid"><article class="card"><div class="label">Organisationsnummer</div><div class="value" id="orgnr"></div></article><article class="card industry-location">
+ <dl><div><dt class="label">Bransch</dt><dd id="industry-name">Uppgift saknas</dd></div>
+ <div><dt class="label">Ort</dt><dd id="company-city">Uppgift saknas</dd></div>
+ <div class="company-employees"><dt class="label">Antal anställda</dt><dd><span class="employee-value" id="company-employees" data-missing="true">Uppgift saknas</span><span class="employee-note" id="company-employees-note"></span></dd></div>
+ <div id="company-registration" hidden><dt class="label">Registrerat</dt><dd id="company-registration-date"></dd></div>
+ <div class="company-parent" id="company-parent" hidden><dt class="label">Del av</dt><dd><a id="parent-company-link"></a><span class="parent-company-note" id="parent-company-note"></span></dd></div>
+ <div class="company-activity" id="company-activity" hidden><dt class="label">Verksamhet</dt><dd id="company-activity-text"></dd></div>
+ </dl>
+</article></div><p class="source-note" id="company-facts-source" hidden></p><section class="card beneficial-owners" aria-labelledby="beneficial-owners-heading">
+ <h2 id="beneficial-owners-heading">Verkliga huvudmän</h2>
+ <p id="beneficial-owners-status">Uppgifter om verkliga huvudmän är ännu inte inlästa.</p>
+ <dl id="beneficial-owners-list" hidden></dl>
+ <p class="ownership-source" id="beneficial-owners-source" hidden></p>
+</section><h2 id="contact-heading">Kontaktuppgifter</h2><section class="card" aria-labelledby="contact-heading">
  <p id="postal-address">Postadress ännu inte tillgänglig.</p>
  <dl class="contact-links" id="company-contact-details">
   <div><dt>Telefon</dt><dd id="company-contact-phone"><span class="contact-missing">Uppgift saknas</span></dd></div>
@@ -124,6 +125,10 @@
  const box = document.getElementById('financial-chart');
  box.className = 'chartbox';
  box.replaceChildren();
+ if (!rows.some(row => Number.isFinite(row[1]) || Number.isFinite(row[2]))) {
+  box.textContent = 'Bokslutet saknar uppgifter om nettoomsättning och årets resultat.';
+  return;
+ }
  const viewControls = document.createElement('div');
  viewControls.setAttribute('role', 'group');
  viewControls.setAttribute('aria-label', 'Välj ekonomiskt diagram');
