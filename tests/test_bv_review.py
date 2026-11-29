@@ -115,6 +115,17 @@ class RetainedSourceTests(unittest.TestCase):
             with self.assertRaisesRegex(review.ReviewFailure,"review_encoded_limit"):
                 review.parse_retained([entry()])
 
+    def test_declared_content_size_errors_are_distinct(self):
+        source = entry()
+        with patch.object(review, "MAX_DOCUMENT_BYTES", 100):
+            with self.assertRaisesRegex(review.ReviewFailure, "review_document_size_limit"):
+                review.parse_retained([dict(source, content_bytes=101)])
+        with patch.object(review, "MAX_DECODED_BYTES", 100):
+            with self.assertRaisesRegex(review.ReviewFailure, "review_total_decoded_limit"):
+                review.parse_retained([dict(source, content_bytes=101)])
+        with self.assertRaisesRegex(review.ReviewFailure, "review_content_size_invalid"):
+            review.parse_retained([dict(source, content_bytes="123")])
+
     def test_unrelated_reasons_do_not_start_an_implicit_global_review(self):
         rows, result = review.parse_retained([entry(reason="invalid_xml")])
         self.assertEqual(rows, [])
@@ -183,6 +194,26 @@ class ReviewWorkerTests(unittest.TestCase):
             db.locked_transaction.assert_not_called()
             self.assertEqual(db.sql.call_args.args[0], review.FAIL_SQL)
             self.assertTrue(db.sql.call_args.args[1][-1])
+
+    def test_preflight_limit_names_the_offending_bound(self):
+        cases = [
+            (dict(entry_count=review.MAX_ENTRIES + 1, member_count=0, encoded_bytes=0),
+             "review_source_entries_limit"),
+            (dict(entry_count=0, member_count=review.MAX_MEMBERS + 1, encoded_bytes=0),
+             "review_source_members_limit"),
+            (dict(entry_count=0, member_count=0,
+                  encoded_bytes=review.MAX_ENCODED_BYTES + 1),
+             "review_source_encoded_limit"),
+        ]
+        for bounds, error in cases:
+            with self.subTest(error=error):
+                db = self.database()
+                db.sql.return_value = [dict(sha256=SHA, retained=None, **bounds)]
+                with patch.object(review, "claim", return_value=job()):
+                    with self.assertRaisesRegex(ImportFailure, error):
+                        review.review_one(db)
+                db.locked_transaction.assert_not_called()
+                self.assertEqual(db.sql.call_args.args[1][-2], error)
 
     def test_stale_completion_never_claims_success_and_failure_uses_same_lease(self):
         db = self.database()
