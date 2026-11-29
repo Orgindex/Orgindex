@@ -32,7 +32,7 @@ MAX_CONCURRENT_IMPORTS = 3
 MAX_DATABASE_REQUEST_BYTES = 60_000_000
 CLAIM_LOCK = 18472640
 COMMIT_LOCK = 18472641
-PARSER_VERSION = "memory-2026-11-28-v6"
+PARSER_VERSION = "memory-2026-11-29-v7"
 
 
 class ImportFailure(RuntimeError):
@@ -236,9 +236,11 @@ CLAIM_SQL = """WITH manifest AS MATERIALIZED (
       AND substring(q.source_url from '/arsredovisningar/([0-9]{4})/') = y.year
       AND ((q.status IN ('pending','failed') AND (q.next_attempt_at IS NULL OR q.next_attempt_at <= now()))
            OR (q.status='running' AND q.lease_until < now()))
-      AND (SELECT count(*) FROM public.orgindex_bolagsverket_file_queue live
+      AND ((SELECT count(*) FROM public.orgindex_bolagsverket_file_queue live
            WHERE live.status='running' AND live.lease_until >= now()
-             AND live.source_url IN (SELECT source_url FROM manifest)) < $2::int
+             AND live.source_url IN (SELECT source_url FROM manifest))
+           + (SELECT count(*) FROM public.orgindex_bv_quality_reviews review
+              WHERE review.status='running' AND review.lease_until >= now())) < $2::int
     ORDER BY substring(q.source_url from '/([0-9]{2})_[0-9]+[.]zip$')::int,
              substring(q.source_url from '/[0-9]{2}_([0-9]+)[.]zip$')::int
     FOR UPDATE OF q SKIP LOCKED LIMIT 1
