@@ -41,7 +41,7 @@
  <div class="company-parent" id="company-parent" hidden><dt class="label">Del av</dt><dd><a id="parent-company-link"></a><span class="parent-company-note" id="parent-company-note"></span></dd></div>
  <div class="company-activity" id="company-activity" hidden><dt class="label">Verksamhet</dt><dd id="company-activity-text"></dd></div>
  </dl>
-</article></div><p class="source-note" id="company-facts-source">Källa för grunduppgifter: <a href="https://www.scb.se/vara-tjanster/bestall-data-och-statistik/foretagsregistret/avgiftsfria-uppgifter-i-foretagsregistret/">SCB</a></p><section class="card beneficial-owners" aria-labelledby="beneficial-owners-heading">
+</article></div><p class="source-note" id="company-facts-source" hidden></p><section class="card beneficial-owners" aria-labelledby="beneficial-owners-heading">
  <h2 id="beneficial-owners-heading">Verkliga huvudmän</h2>
  <p id="beneficial-owners-status">Uppgifter om verkliga huvudmän är ännu inte inlästa.</p>
  <dl id="beneficial-owners-list" hidden></dl>
@@ -219,8 +219,23 @@
  details.append(tableScroll);
  box.append(details);
 }
-(async()=>{const s=document.getElementById('status');const n=new URLSearchParams(location.search).get('orgnr')||'';try{if(!/^\d{6}-?\d{4}$/.test(n))throw Error('Ogiltigt organisationsnummer');const r=await fetch('/api/company?orgnr='+encodeURIComponent(n), {cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error||'Kunde inte hämta företaget');const nr=d.orgnr.slice(0,6)+'-'+d.orgnr.slice(6);document.getElementById('name').textContent=d.name;document.getElementById('number').textContent='Organisationsnummer: '+nr;document.getElementById('orgnr').textContent=nr;const industry = d.industryName || (d.sni ? 'SNI ' + d.sni : 'Uppgift saknas');
+(async()=>{const s=document.getElementById('status');const n=new URLSearchParams(location.search).get('orgnr')||'';try{if(!/^\d{6}-?\d{4}$/.test(n))throw Error('Ogiltigt organisationsnummer');const r=await fetch('/api/company?orgnr='+encodeURIComponent(n), {cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error||'Kunde inte hämta företaget');const nr=d.orgnr.slice(0,6)+'-'+d.orgnr.slice(6);document.getElementById('name').textContent=d.name;document.getElementById('number').textContent='Organisationsnummer: '+nr;document.getElementById('orgnr').textContent=nr;
+const industryCode = typeof d.sni === 'string' ? d.sni.replace('.', '').trim() : '';
+const industry = d.industryName || (/^\d{5}$/.test(industryCode) && industryCode !== '00000'
+ ? 'SNI ' + industryCode : 'Uppgift saknas');
 document.getElementById('industry-name').textContent = industry;
+const factSourceUrls = {
+ SCB: 'https://www.scb.se/vara-tjanster/bestall-data-och-statistik/foretagsregistret/avgiftsfria-uppgifter-i-foretagsregistret/',
+ Bolagsverket: 'https://bolagsverket.se/'
+};
+if (Object.hasOwn(factSourceUrls, d.source)) {
+ const sourceNote = document.getElementById('company-facts-source');
+ const sourceLink = document.createElement('a');
+ sourceLink.href = factSourceUrls[d.source];
+ sourceLink.textContent = d.source;
+ sourceNote.append('Källa för grunduppgifter: ', sourceLink);
+ sourceNote.hidden = false;
+}
 const city = typeof d.city === 'string' ? d.city.trim() : '';
 const displayCity = city && city === city.toLocaleUpperCase('sv-SE')
  ? city.toLocaleLowerCase('sv-SE').replace(/(^|[ -])\p{L}/gu, letter => letter.toLocaleUpperCase('sv-SE'))
@@ -355,6 +370,11 @@ if (activity) {
 const address=[d.coAddress,d.address,[d.postalCode,d.city].filter(Boolean).join(' ')].filter(Boolean).join(', ');document.getElementById('postal-address').textContent=address?'Postadress: '+address:'Postadress ännu inte tillgänglig.';const accounts = Array.isArray(d.annualAccounts) ? d.annualAccounts : [];
 const contact = d.contactInfo && typeof d.contactInfo === 'object' ? d.contactInfo : {};
 const contactDetails = document.getElementById('company-contact-details');
+const phoneMissing = document.querySelector('#company-contact-phone .contact-missing');
+phoneMissing.textContent = contact.status === 'not_loaded' || !contact.status
+ ? 'Ännu inte inläst'
+ : contact.status === 'checked' ? 'Saknas i SCB-underlaget' : 'Uppgift saknas';
+document.querySelector('#company-contact-website .contact-missing').textContent = 'Ingen verifierad webbadress';
 const publicWebsite = value => {
  if (typeof value !== 'string' || !value.trim()) return null;
  try {
