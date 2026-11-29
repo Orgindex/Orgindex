@@ -3,6 +3,7 @@ import hmac
 import json
 import os
 import threading
+import time
 from http.server import BaseHTTPRequestHandler
 from urllib.parse import parse_qs, urlsplit
 
@@ -14,6 +15,8 @@ from scripts.bv_review import review_one
 # Keep at most one memory-heavy archive per process; the existing database
 # claim lock still permits up to three concurrent archives across processes.
 _PROCESS_IMPORT_LOCK = threading.Lock()
+_MAX_REVIEWS_PER_INVOCATION = 3
+_REVIEW_BATCH_START_WINDOW_SECONDS = 35
 
 
 class ImportHandler(BaseHTTPRequestHandler):
@@ -45,7 +48,13 @@ class ImportHandler(BaseHTTPRequestHandler):
             try:
                 result = import_one(db)
                 if result.get("state") == "idle":
+                    deadline = time.monotonic() + _REVIEW_BATCH_START_WINDOW_SECONDS
                     result = review_one(db)
+                    for _ in range(_MAX_REVIEWS_PER_INVOCATION - 1):
+                        if result.get("state") != "review_completed" or time.monotonic() >= deadline:
+                            break
+                        print(json.dumps(result), flush=True)
+                        result = review_one(db)
             finally:
                 _PROCESS_IMPORT_LOCK.release()
             print(json.dumps(result), flush=True)
