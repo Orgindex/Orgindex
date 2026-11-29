@@ -1,4 +1,5 @@
 """Safety tests for the opt-in Bolagsverket archive-member worker."""
+import os
 import unittest
 from unittest.mock import Mock, patch
 from scripts import bv_member_worker as worker
@@ -13,6 +14,17 @@ def job():
 
 
 class WorkerTests(unittest.TestCase):
+    def setUp(self):
+        self.pilot = patch.dict(os.environ, {"BV_MEMBER_REVIEW_PILOT_URLS": URL})
+        self.pilot.start()
+        self.addCleanup(self.pilot.stop)
+
+    def test_no_allowlist_means_no_claim(self):
+        db = Mock()
+        with patch.dict(os.environ, {"BV_MEMBER_REVIEW_PILOT_URLS": ""}):
+            self.assertIsNone(worker.claim(db))
+        db.locked_transaction.assert_not_called()
+
     def test_claim_uses_one_locked_transaction_and_limits_parallelism(self):
         db = Mock()
         db.locked_transaction.return_value = [[], [job()]]
@@ -21,6 +33,8 @@ class WorkerTests(unittest.TestCase):
         calls, lock = db.locked_transaction.call_args.args
         self.assertEqual(len(calls), 2)
         self.assertIn("SKIP LOCKED", calls[1][0])
+        self.assertIn("m.source_url=ANY($3::text[])", calls[1][0])
+        self.assertEqual(calls[1][1][2], [URL])
         self.assertIn("m.archive_sha256=a.sha256", calls[1][0])
         self.assertIn("status<>'completed'", calls[1][0])
 
