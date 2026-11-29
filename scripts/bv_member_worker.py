@@ -7,6 +7,7 @@ source archives are immutable. All account inserts and job completion are atomic
 from __future__ import annotations
 
 import json
+import os
 import re
 
 from scripts.bv_memory import (
@@ -32,6 +33,7 @@ CLAIM_SQL = """WITH picked AS (
  JOIN public.orgindex_bv_quality_reviews q
    ON (q.source_url=m.source_url AND q.parser_version=m.parser_version)
  WHERE m.parser_version=$1 AND m.attempts<3
+   AND m.source_url=ANY($3::text[])
    AND m.archive_sha256=a.sha256 AND m.archive_sha256=q.archive_sha256
    AND (m.status='pending' OR
         (m.status='failed' AND (m.next_attempt_at IS NULL OR m.next_attempt_at<=now())) OR
@@ -131,9 +133,14 @@ RETURNING archive_member"""
 
 
 def claim(db):
+    # Explicit pilot scope; an unset or invalid allowlist must never run work.
+    allowed = [url.strip() for url in os.environ.get("BV_MEMBER_REVIEW_PILOT_URLS", "").split(",")
+               if url.strip()]
+    if not allowed or len(allowed) > 5 or any(not URL_PATTERN.fullmatch(url) for url in allowed):
+        return None
     # Expire exhausted leases and claim one member under the same lock.
     _, rows = db.locked_transaction([(EXPIRE_SQL, []),
-                                      (CLAIM_SQL, [PARSER_VERSION, MAX_CONCURRENT_IMPORTS])],
+                                      (CLAIM_SQL, [PARSER_VERSION, MAX_CONCURRENT_IMPORTS, allowed])],
                                      CLAIM_LOCK)
     return rows[0] if rows else None
 
