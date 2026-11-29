@@ -25,7 +25,6 @@ async function getAnnualAccounts(orgnr) {
           OR profit_after_financial_items IS NOT NULL
           OR total_assets IS NOT NULL OR equity IS NOT NULL)
    ORDER BY period_end DESC, period_start DESC
-   LIMIT 10
   `, [orgnr]);
   return rows;
  } catch (error) {
