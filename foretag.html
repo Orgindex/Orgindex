@@ -114,7 +114,13 @@
  }
  const axisLabelForPeriod = period => yearCounts.get(period.slice(0, 4)) === 1
   ? period.slice(0, 4) : labelForPeriod(period);
- const series = [
+ const hasIncome = rows.some(row => Number.isFinite(row[1]) || Number.isFinite(row[2]));
+ const balanceOnly = !hasIncome && rows.some(row => Number.isFinite(row[3]) || Number.isFinite(row[4]));
+ document.getElementById('financial-chart-heading').textContent = balanceOnly ? 'Tillgångar och eget kapital' : 'Omsättning och resultat';
+ const series = balanceOnly ? [
+  {column: 3, label: 'Summa tillgångar', color: '#28649a'},
+  {column: 4, label: 'Eget kapital', color: '#248b88'}
+ ] : [
   {column: 1, label: 'Nettoomsättning', color: '#28649a'},
   {column: 2, label: resultLabel, color: '#248b88'}
  ].filter(item => chartView === 'both' || (chartView === 'revenue' ? item.column === 1 : item.column === 2));
@@ -125,7 +131,7 @@
  const box = document.getElementById('financial-chart');
  box.className = 'chartbox';
  box.replaceChildren();
- if (!rows.some(row => Number.isFinite(row[1]) || Number.isFinite(row[2]))) {
+ if (!hasIncome && !balanceOnly) {
   box.textContent = 'Bokslutet saknar uppgifter om nettoomsättning och årets resultat.';
   return;
  }
@@ -144,7 +150,7 @@
   });
   viewControls.append(button);
  }
- box.append(viewControls);
+ if (!balanceOnly) box.append(viewControls);
  if (!amounts.length) {
   const missing = document.createElement('p');
   missing.textContent = 'Uppgifter saknas för valt diagram. Välj en annan vy.';
@@ -489,7 +495,7 @@ if (accounts.length) {
  const firstYear = Number(accounts[0].periodEnd.slice(0, 4)) - 9;
  const rows = accounts
   .filter(account => Number(account.periodEnd.slice(0, 4)) >= firstYear)
-  .map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit)])
+  .map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit), inMillions(account.totalAssets), inMillions(account.equity)])
   .reverse();
  showFinancial(rows, 'Bolagsverket', 'https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/nedladdningsbarafiler.2517.html', accounts[0]);
 } else if (d.orgnr === '5560094178') {
