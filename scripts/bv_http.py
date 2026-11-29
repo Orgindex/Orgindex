@@ -7,6 +7,7 @@ from http.server import BaseHTTPRequestHandler
 from urllib.parse import parse_qs, urlsplit
 
 from scripts.bv_memory import Database, ImportFailure, MAX_CONCURRENT_IMPORTS, import_one
+from scripts.bv_review import review_one
 
 
 # Fluid Compute can dispatch several cron requests into the same Python process.
@@ -43,6 +44,8 @@ class ImportHandler(BaseHTTPRequestHandler):
                 return self.respond(200, {"state": "busy_memory_guard"})
             try:
                 result = import_one(db)
+                if result.get("state") == "idle":
+                    result = review_one(db)
             finally:
                 _PROCESS_IMPORT_LOCK.release()
             print(json.dumps(result), flush=True)

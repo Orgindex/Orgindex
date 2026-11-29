@@ -5,6 +5,7 @@ import http.client
 from io import BytesIO
 import json
 import os
+from pathlib import Path
 import threading
 import unittest
 from unittest.mock import Mock, patch
@@ -183,6 +184,17 @@ class DatabasePayloadTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("BV_IMPORT_TEST_DSN"), "isolated Neon branch required")
 class ParallelImportIntegrationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        # Older isolated branches predate the review table now counted by
+        # CLAIM_SQL. Apply only its idempotent migration in the opted-in branch.
+        db = Database(os.environ["BV_IMPORT_TEST_DSN"])
+        migration = (Path(__file__).resolve().parents[1] / "scripts" /
+                     "bv_quality_reviews.sql").read_text()
+        for statement in migration.split(";"):
+            if statement.strip():
+                db.sql(statement)
+
     def test_parallel_claim_limit_and_stale_completion(self):
         db = Database(os.environ["BV_IMPORT_TEST_DSN"])
         originals = {row["source_url"]: row for row in db.sql(

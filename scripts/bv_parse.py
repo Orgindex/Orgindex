@@ -24,6 +24,16 @@ FIELDS = dict(zip(("Nettoomsattning", "Rorelseresultat",
                    "ResultatEfterFinansiellaPoster", "AretsResultat",
                    "Tillgangar", "EgetKapital", "MedelantaletAnstallda"), METRICS))
 FIELDS["MedelantalAnstallda"] = "employees"
+# Swedish taxonomy scope markers observed in company/group filings. The
+# lowercase spelling occurs in original XHTML filings; retain a narrow
+# allowlist rather than ignoring dimensions or accepting group contexts.
+COMPANY_SEGMENT_TAGS = frozenset(
+    "{http://www.taxonomier.se/se/fr/gen-base/2021-10-31}" + name
+    for name in ("RedovisningInformationJuridiskPersonSegment",
+                 "redovisninginformationjuridiskpersonsegment")
+)
+PUBLISHED_FINANCIAL_FIELDS = ("net_revenue", "profit_after_financial_items",
+                              "net_profit", "total_assets", "equity")
 # Verified ESEF sources include ZIPs above 64 MiB and XHTML above 96 MiB.
 MAX_INNER_BYTES = 128 * 1024 * 1024
 MAX_DOCUMENT_BYTES = 128 * 1024 * 1024
@@ -75,6 +85,30 @@ def _number(fact):
         return None
 
 
+def _company_context(context):
+    """Accept only unqualified contexts or an explicit legal-entity segment.
+
+    A recognised marker must be the sole, empty child of xbrli:entity/segment.
+    Group/general markers, scenarios, dimensions and mixed content remain out.
+    """
+    containers = [node for node in context.iter()
+                  if _local(node.tag) in ("segment", "scenario")]
+    if not containers:
+        return True
+    if len(containers) != 1:
+        return False
+    segment = containers[0]
+    entity = context.find("{" + XBRL + "}entity")
+    if (segment.tag != "{" + XBRL + "}segment"
+            or segment.getparent() is not entity or segment.attrib
+            or len(segment) != 1 or (segment.text or "").strip()):
+        return False
+    marker = segment[0]
+    return (marker.tag in COMPANY_SEGMENT_TAGS and not marker.attrib
+            and len(marker) == 0 and not (marker.text or "").strip()
+            and not (marker.tail or "").strip())
+
+
 def _document(content, orgnr, period_end, member, doc):
     parser = etree.XMLParser(resolve_entities=False, no_network=True, load_dtd=False)
     try:
@@ -87,7 +121,7 @@ def _document(content, orgnr, period_end, member, doc):
         identifier = re.sub(r"[-\s]", "", identifier)
         if identifier != orgnr:
             continue
-        if any(_local(e.tag) in ("segment", "scenario") for e in context.iter()):
+        if not _company_context(context):
             continue
         start = context.findtext(".//{" + XBRL + "}startDate")
         end = (context.findtext(".//{" + XBRL + "}endDate")
@@ -154,7 +188,11 @@ def _document(content, orgnr, period_end, member, doc):
         if len(values) > 1:
             conflicts.append(dict(archive_member=member, document=doc, field=field,
                                   precision=str(precision), values=sorted(str(v) for v in values)))
-    if chosen["net_revenue"] is None and chosen["net_profit"] is None:
+    partial = chosen["net_revenue"] is None and chosen["net_profit"] is None
+    # A valid company-period document with only conflicting amounts still
+    # supplies evidence to the archive merge. Dropping it here could leave
+    # another document's apparently unique value published incorrectly.
+    if not any(chosen[field] is not None for field in PUBLISHED_FINANCIAL_FIELDS) and not conflicts:
         return None, conflicts, "no_unambiguous_revenue_or_profit"
     row = dict(orgnr=orgnr, period_start=period_start, period_end=period_end,
                reporting_scope="company", currency="SEK", **chosen,
@@ -162,7 +200,9 @@ def _document(content, orgnr, period_end, member, doc):
                company_name=next(iter(names)) if len(names) == 1 else None,
                _precision={key: val[0] for key, val in facts.items()},
                _values={key: set(val[1]) for key, val in facts.items()})
-    reason = "conflicting_facts" if conflicts else "unsupported_facts:" + ",".join(sorted(set(unresolved))) if unresolved else None
+    reason = ("conflicting_facts" if conflicts else
+              "unsupported_facts:" + ",".join(sorted(set(unresolved))) if unresolved else
+              "partial_financial_facts" if partial else None)
     return row, conflicts, reason
 
 
@@ -278,28 +318,40 @@ def parse_archive(source):
                         rows[key] = row
                         continue
                     for field in METRICS:
-                        if row[field] is None:
+                        # A null chosen value can still represent conflicting
+                        # facts. Merge their evidence, not only chosen scalars,
+                        # so document order cannot hide a conflict.
+                        new_values = set(row["_values"].get(field, set()))
+                        if not new_values:
                             continue
                         new_precision = row["_precision"].get(field, -1000)
                         old_precision = previous["_precision"].get(field, -1000)
                         if new_precision > old_precision or field not in previous["_values"]:
-                            previous[field] = row[field]
+                            previous[field] = next(iter(new_values)) if len(new_values) == 1 else None
                             previous["_precision"][field] = new_precision
-                            previous["_values"][field] = set(row["_values"].get(field, {row[field]}))
-                        elif new_precision == old_precision and row[field] not in previous["_values"].get(field, set()):
-                            previous["_values"].setdefault(field, set()).add(row[field])
-                            conflicts.append(dict(archive_member=member.filename, document=row["source_document_id"],
-                                                  field=field, precision=str(new_precision),
-                                                  values=sorted(str(value) for value in previous["_values"][field])))
-                            previous[field] = None
-                            for doc, _, content in raw_documents:
-                                retain(member.filename, doc, "conflicting_documents", content)
+                            previous["_values"][field] = new_values
+                        elif new_precision == old_precision:
+                            merged_values = previous["_values"][field] | new_values
+                            previous["_values"][field] = merged_values
+                            previous[field] = next(iter(merged_values)) if len(merged_values) == 1 else None
+                            if len(merged_values) > 1:
+                                conflicts.append(dict(archive_member=member.filename, document=row["source_document_id"],
+                                                      field=field, precision=str(new_precision),
+                                                      values=sorted(str(value) for value in merged_values)))
+                                for doc, _, content in raw_documents:
+                                    retain(member.filename, doc, "conflicting_documents", content)
                     if not previous["company_name"] and row["company_name"]:
                         previous["company_name"] = row["company_name"]
+        published_rows = []
         for row in rows.values():
+            # Evidence-only rows participate in conflict resolution but must
+            # never become empty economic records in the public database.
+            if not any(row[field] is not None for field in PUBLISHED_FINANCIAL_FIELDS):
+                continue
             row.pop("_precision", None)
             row.pop("_values", None)
-        return dict(rows=list(rows.values()), report_count=report_count, skipped=skipped,
+            published_rows.append(row)
+        return dict(rows=published_rows, report_count=report_count, skipped=skipped,
                     conflicts=conflicts, ignored_attachments=ignored_attachments)
     except (zipfile.BadZipFile, RuntimeError, EOFError, NotImplementedError) as exc:
         raise ParseError("invalid_zip:" + type(exc).__name__) from exc
