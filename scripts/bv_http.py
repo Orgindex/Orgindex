@@ -70,6 +70,11 @@ class ImportHandler(BaseHTTPRequestHandler):
                             break
                         print(json.dumps(result), flush=True)
                         result = review_one(db)
+                    # Only when the ordinary archive import and quality review queues
+                    # are idle, allow one explicitly scoped member pilot per cron run.
+                    if (result.get("state") == "review_idle"
+                            and os.environ.get("BV_MEMBER_REVIEW_ENABLED") == "1"):
+                        result = run_member_one(db)
             finally:
                 _PROCESS_IMPORT_LOCK.release()
             print(json.dumps(result), flush=True)
