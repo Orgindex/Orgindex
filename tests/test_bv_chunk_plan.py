@@ -45,6 +45,27 @@ class BatchPlanningTests(unittest.TestCase):
         self.assertEqual(batches,[])
         self.assertEqual(blocked[0]["reason"],"unknown_or_invalid_size")
 
+    def test_queue_payload_preserves_blocked_and_pending(self):
+        batches, blocked = plan.plan_members([
+            row("a","no_unambiguous_revenue_or_profit",decoded=10),
+            row("b","no_unambiguous_revenue_or_profit",decoded=1000)])
+        with patch.object(plan,"MAX_DOCUMENT_BYTES",20):
+            batches, blocked = plan.plan_members([
+                row("a","no_unambiguous_revenue_or_profit",decoded=10),
+                row("b","no_unambiguous_revenue_or_profit",decoded=1000)])
+        records = plan.queue_records(batches,blocked)
+        self.assertEqual([r["status"] for r in records],["pending","blocked"])
+        self.assertEqual(records[1]["last_error"],"document_size_limit")
+        self.assertEqual(records[1]["source_documents"],1)
+        self.assertTrue(all("content" not in r for r in records))
+
+    def test_seed_sql_is_idempotent_and_sha_guarded(self):
+        self.assertIn("a.sha256=$3", plan.SEED_SQL)
+        self.assertIn("q.archive_sha256=$3", plan.SEED_SQL)
+        self.assertIn("ON CONFLICT", plan.SEED_SQL)
+        self.assertIn("DO NOTHING", plan.SEED_SQL)
+        self.assertNotIn("UPDATE public.orgindex_annual_accounts",plan.SEED_SQL)
+
     def test_sql_never_returns_content(self):
         self.assertIn("octet_length",plan.METADATA_SQL)
         self.assertIn("sha256=$2",plan.METADATA_SQL)
