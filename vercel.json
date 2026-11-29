@@ -16,22 +16,5 @@
       "includeFiles": "{scripts/*.py,data/bv-manifests/*.urls}"
     }
   },
-  "crons": [
-    {
-      "path": "/api/bolagsverket-import?worker=1",
-      "schedule": "* * * * *"
-    },
-    {
-      "path": "/api/bolagsverket-import-2",
-      "schedule": "* * * * *"
-    },
-    {
-      "path": "/api/bolagsverket-import-3",
-      "schedule": "* * * * *"
-    },
-    {
-      "path": "/api/contact-import",
-      "schedule": "* * * * *"
-    }
-  ]
+  "crons": []
 }
