@@ -48,7 +48,7 @@ def plan_members(metadata: list[dict]) -> tuple[list[list[dict]], list[dict]]:
                     type(r.get("content_bytes")) is int and r["content_bytes"] > 0
                     for r in rows)
         if not valid:
-            blocked.append(dict(archive_member=member, reason="unknown_or_invalid_size"))
+            blocked.append(dict(archive_member=member, reason="unknown_or_invalid_size", source_documents=len(rows)))
             continue
         size = sum(r["encoded_bytes"] for r in rows)
         decoded = sum(r["content_bytes"] for r in rows)
@@ -63,7 +63,7 @@ def plan_members(metadata: list[dict]) -> tuple[list[list[dict]], list[dict]]:
             reason = "member_entry_limit"
         if reason:
             blocked.append(dict(archive_member=member, reason=reason,
-                                encoded_bytes=size, decoded_bytes=decoded))
+                                encoded_bytes=size, decoded_bytes=decoded, source_documents=len(rows)))
             continue
         if (current and (encoded_total + size > MAX_ENCODED_BYTES or
                          decoded_total + decoded > MAX_DECODED_BYTES or
