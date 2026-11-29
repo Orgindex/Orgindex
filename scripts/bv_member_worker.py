@@ -108,14 +108,17 @@ COMMIT_SQL = """WITH owned AS MATERIALIZED (
 UPDATE public.orgindex_bv_member_reviews m
 SET status='completed',lease_until=NULL,next_attempt_at=NULL,
     inserted_rows=t.added,already_present_rows=t.existing,
-    completed_at=now(),updated_at=now(),last_error=NULL
+    completed_at=now(),updated_at=now(),last_error=NULL,
+    unresolved_documents=($8::jsonb->>'unresolved_documents')::int,
+    conflict_entries=($8::jsonb->>'conflict_entries')::int
 FROM owned o,totals t
 WHERE m.source_url=o.source_url AND m.parser_version=o.parser_version
  AND m.archive_member=o.archive_member
 RETURNING m.inserted_rows,m.already_present_rows"""
 
 FAIL_SQL = """UPDATE public.orgindex_bv_member_reviews
-SET status='failed',lease_until=NULL,updated_at=now(),last_error=$7,
+SET status=CASE WHEN $8::boolean THEN 'blocked' ELSE 'failed' END,
+    lease_until=NULL,updated_at=now(),last_error=$7,
     next_attempt_at=CASE WHEN $8::boolean OR attempts>=3 THEN NULL
       ELSE now()+(60*attempts)*interval '1 second' END
 WHERE source_url=$1 AND parser_version=$2 AND archive_member=$3
@@ -158,7 +161,7 @@ def run_one(db):
         rows, summary = parse_retained(payload)
         del payload, source
         saved = db.locked_transaction(
-            [(COMMIT_SQL, guards + [json_text(rows)])], COMMIT_LOCK)[0]
+            [(COMMIT_SQL, guards + [json_text(rows), json_text(summary)])], COMMIT_LOCK)[0]
         if not saved:
             raise ReviewFailure("member_lease_or_source_changed")
         return dict(state="member_completed", archive_member=guards[2],
