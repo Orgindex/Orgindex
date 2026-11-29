@@ -33,7 +33,7 @@ class BatchPlanningTests(unittest.TestCase):
         with patch.object(plan,"MAX_DOCUMENT_BYTES",16):
             batches,blocked=plan.plan_members([
                 row("a","no_unambiguous_revenue_or_profit",decoded=17),
-                row("b","no_unambiguous_revenue_or_profit")])
+                row("b","no_unambiguous_revenue_or_profit",decoded=10)])
         self.assertEqual(blocked[0]["archive_member"],"a")
         self.assertEqual(blocked[0]["reason"],"document_size_limit")
         self.assertEqual(batches[0][0]["archive_member"],"b")
