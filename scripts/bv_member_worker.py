@@ -40,6 +40,8 @@ CLAIM_SQL = """WITH picked AS (
                    WHERE status<>'completed')
    AND ((SELECT count(*) FROM public.orgindex_bv_member_reviews
          WHERE status='running' AND lease_until>now())
+        +(SELECT count(*) FROM public.orgindex_bv_quality_reviews
+          WHERE status='running' AND lease_until>now())
         +(SELECT count(*) FROM public.orgindex_bolagsverket_file_queue
           WHERE status='running' AND lease_until>now()))<$2::int
  ORDER BY m.source_url,m.archive_member
