@@ -9,6 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from scripts.bv_memory import Database, ImportFailure, MAX_CONCURRENT_IMPORTS, import_one
 from scripts.bv_review import review_one
+from scripts.bv_member_worker import run_one as run_member_one
 
 
 # Fluid Compute can dispatch several cron requests into the same Python process.
@@ -43,6 +44,20 @@ class ImportHandler(BaseHTTPRequestHandler):
                     GROUP BY 1,2 ORDER BY 1 DESC,2""")
                 return self.respond(200, {"queue": rows, "zip_storage": False,
                                           "max_concurrent_imports": MAX_CONCURRENT_IMPORTS})
+            # Opt-in pilot only: ordinary scheduled imports never run member jobs.
+            # Requires both a server-side feature flag and an explicit protected request.
+            query = parse_qs(urlsplit(self.path).query)
+            if query.get("member_review") == ["1"]:
+                if os.environ.get("BV_MEMBER_REVIEW_ENABLED") != "1":
+                    return self.respond(409, {"state": "member_review_disabled"})
+                if not _PROCESS_IMPORT_LOCK.acquire(blocking=False):
+                    return self.respond(200, {"state": "busy_memory_guard"})
+                try:
+                    result = run_member_one(db)
+                finally:
+                    _PROCESS_IMPORT_LOCK.release()
+                print(json.dumps(result), flush=True)
+                return self.respond(200, result)
             if not _PROCESS_IMPORT_LOCK.acquire(blocking=False):
                 return self.respond(200, {"state": "busy_memory_guard"})
             try:
