@@ -98,7 +98,45 @@ SELECT e.value->>'archive_member' AS archive_member,
        CASE WHEN jsonb_typeof(e.value->'content')='string'
          THEN octet_length(e.value->>'content') ELSE NULL END AS encoded_bytes,
        CASE WHEN jsonb_typeof(e.value->'content_bytes')='number'
-         THEN (e.value->>'content_bytes')::bigint ELSE NULL END AS content_bytes
+         THEN (e.value->>'content_bytes')::bigint
+         WHEN e.value->>'content_encoding' IS NULL
+              AND jsonb_typeof(e.value->'content')='string'
+         THEN octet_length(e.value->>'content')::bigint
+         ELSE NULL END AS content_bytes
 FROM entries e JOIN targets t
   ON e.value->>'archive_member' IS NOT DISTINCT FROM t.member
 ORDER BY archive_member,document"""
+
+def queue_records(batches: list[list[dict]], blocked: list[dict]) -> list[dict]:
+    """Produce immutable, retry-safe queue rows without document contents."""
+    ready = [dict(member, status="pending", last_error=None)
+             for batch in batches for member in batch]
+    excluded = [dict(archive_member=member["archive_member"],
+                     encoded_bytes=member.get("encoded_bytes", 0),
+                     decoded_bytes=member.get("decoded_bytes", 0),
+                     source_documents=member.get("source_documents", 1),
+                     status="blocked", last_error=member["reason"])
+                for member in blocked]
+    return ready + excluded
+
+
+# Require the matching review job and archive SHA; never override already queued
+# or completed members on repeated calls. Only bounded metadata is transmitted.
+SEED_SQL = """WITH owned AS (
+ SELECT q.source_url FROM public.orgindex_bv_quality_reviews q
+ JOIN public.orgindex_bv_archive_imports a USING(source_url)
+ WHERE q.source_url=$1 AND q.parser_version=$2
+   AND q.archive_sha256=$3 AND a.sha256=$3
+), added AS (
+ INSERT INTO public.orgindex_bv_member_reviews
+ (source_url,parser_version,archive_sha256,archive_member,status,
+  encoded_bytes,decoded_bytes,source_documents,last_error)
+ SELECT $1,$2,$3,r.archive_member,r.status,r.encoded_bytes,
+        r.decoded_bytes,r.source_documents,r.last_error
+ FROM jsonb_to_recordset($4::jsonb) AS r(
+   archive_member text,status text,encoded_bytes bigint,
+   decoded_bytes bigint,source_documents integer,last_error text)
+ WHERE EXISTS (SELECT 1 FROM owned)
+ ON CONFLICT (source_url,parser_version,archive_member) DO NOTHING
+ RETURNING 1
+) SELECT count(*)::int AS seeded FROM added"""
