@@ -10,7 +10,7 @@
 .financial-chart .chart-scroll,.financial-chart .chart-table-scroll{max-width:100%;overflow-x:auto}
 .financial-chart .chart-scroll svg{max-height:320px}
 .financial-chart .chart-scroll:focus-visible{outline:2px solid #28649a;outline-offset:3px}
-.financial-chart .chart-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 24px;margin:10px 0 16px;font-size:13px;color:#173e69}
+.financial-chart .chart-legend{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:8px 18px;margin:10px 0 8px;font-size:13px;color:#173e69}
 .financial-chart .chart-legend span{display:inline-flex;align-items:center;gap:7px}
 .financial-chart .chart-legend i{display:inline-block;width:11px;height:11px;border-radius:2px}
 .financial-chart details{font-size:13px;color:#52677e}
@@ -106,6 +106,13 @@
  note.append(source);
 
  const labelForPeriod = period => period.length === 4 ? period : period.slice(0, 7);
+ const yearCounts = new Map();
+ for (const [period] of rows) {
+  const year = period.slice(0, 4);
+  yearCounts.set(year, (yearCounts.get(year) || 0) + 1);
+ }
+ const axisLabelForPeriod = period => yearCounts.get(period.slice(0, 4)) === 1
+  ? period.slice(0, 4) : labelForPeriod(period);
  const series = [
   {column: 1, label: 'Nettoomsättning', color: '#28649a'},
   {column: 2, label: resultLabel, color: '#248b88'}
@@ -130,36 +137,39 @@
  };
  const unit = document.createElement('p');
  unit.className = 'chart-unit';
- unit.textContent = 'Belopp i tkr (1 000 kr)';
+ const min = Math.min(0, ...amounts);
+ const max = Math.max(0, ...amounts);
+ const useMillions = Math.max(-min, max) >= 1000;
+ const axisUnit = useMillions ? 'miljoner kronor' : 'tusen kronor';
+ const formatTick = value => formatAmount(useMillions ? value / 1000 : value);
+ unit.textContent = 'Belopp i ' + axisUnit;
  const scroll = document.createElement('div');
  scroll.className = 'chart-scroll';
  scroll.tabIndex = 0;
  scroll.setAttribute('role', 'region');
  scroll.setAttribute('aria-label', 'Bokslutsdiagram, senaste perioden till vänster');
- const width = Math.max(300, 100 + values.length * 68);
+ const width = Math.max(300, 82 + values.length * 49);
  const svg = svgElement('svg', {
   viewBox: '0 0 ' + width + ' 300', role: 'img',
-  'aria-label': 'Nettoomsättning och ' + resultLabel.toLocaleLowerCase('sv-SE') + ', tusentals kronor'
+  'aria-label': 'Nettoomsättning och ' + resultLabel.toLocaleLowerCase('sv-SE') + ', ' + axisUnit
  });
  svg.style.minWidth = values.length <= 3 ? '0' : width + 'px';
- const min = Math.min(0, ...amounts);
- const max = Math.max(0, ...amounts);
  const step = 10 ** Math.floor(Math.log10((max - min || 1) / 4));
  const tickSize = step * Math.ceil((max - min || 1) / (5 * step));
  const low = Math.floor(min / tickSize) * tickSize;
  const high = Math.max(low + tickSize, Math.ceil(max / tickSize) * tickSize);
  const y = value => 18 + (high - value) / (high - low) * 236;
- const chartLeft = Math.max(64, Math.max(formatAmount(low).length, formatAmount(high).length) * 7 + 12);
+ const chartLeft = Math.max(42, Math.max(formatTick(low).length, formatTick(high).length) * 7 + 12);
  const chartRight = width - 14;
  const chartWidth = chartRight - chartLeft;
  for (let i = 0; i <= Math.round((high - low) / tickSize); i++) {
   const tick = low + i * tickSize;
   svg.append(
    svgElement('line', {x1: chartLeft, x2: chartRight, y1: y(tick), y2: y(tick), stroke: '#e1e8ef'}),
-   svgElement('text', {x: chartLeft - 8, y: y(tick) + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#52677e'}, formatAmount(tick))
+   svgElement('text', {x: chartLeft - 8, y: y(tick) + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#52677e'}, formatTick(tick))
   );
  }
- svg.append(svgElement('line', {x1: chartLeft, x2: chartRight, y1: y(0), y2: y(0), stroke: '#8094a7'}));
+ svg.append(svgElement('line', {x1: chartLeft, x2: chartRight, y1: y(0), y2: y(0), stroke: '#52677e', 'stroke-width': 1.5}));
  const slotWidth = chartWidth / values.length;
  const barWidth = Math.min(32, slotWidth * 0.32);
  const barGap = Math.min(6, slotWidth * 0.08);
@@ -178,7 +188,7 @@
   });
   svg.append(svgElement('text', {
    x: center, y: 280, 'text-anchor': 'middle', 'font-size': 12, fill: '#173e69'
-  }, labelForPeriod(row[0])));
+  }, axisLabelForPeriod(row[0])));
  });
  scroll.append(svg);
  const legend = document.createElement('div');
@@ -191,7 +201,7 @@
   label.append(swatch, item.label);
   legend.append(label);
  }
- box.append(unit, scroll, legend);
+ box.append(legend, unit, scroll);
  const details = document.createElement('details');
  const detailSummary = document.createElement('summary');
  detailSummary.textContent = 'Visa exakta belopp per period';
