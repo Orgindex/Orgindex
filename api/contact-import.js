@@ -1,7 +1,7 @@
 const { timingSafeEqual } = require('node:crypto');
+const { SCB_SOURCE, normalisePhone } = require('../lib/scb-contacts');
 
 const SCB_URL = 'https://apiafr.scb.se/v1/juridiskaenheter/full';
-const SCB_SOURCE = 'https://www.scb.se/vara-tjanster/bestall-data-och-statistik/foretagsregistret/avgiftsfria-uppgifter-i-foretagsregistret/';
 const LOCK_ID = 728493;
 const PAGE_SIZE = 1000;
 const MAX_PAGES = 10;
@@ -30,18 +30,6 @@ function validOrgNr(value) {
     return s + Math.floor(v / 10) + v % 10;
   }, 0);
   return sum % 10 === 0 ? n : null;
-}
-
-function normalisePhone(value) {
-  if (typeof value !== 'string') return null;
-  const phone = value.trim().replace(/[\s\u00a0]+/g, ' ');
-  if (phone.length < 3 || phone.length > 64 || !/^[+0-9 ().-]+$/.test(phone)) return null;
-  // Remove an explicitly written optional Swedish trunk zero, not an inferred digit.
-  let number = phone.replace(/^(\+46|0046)\s*\(0\)/, '$1').replace(/[ ().-]/g, '');
-  if (number.startsWith('00')) number = '+' + number.slice(2);
-  if (/^0[1-9]\d{5,10}$/.test(number)) number = '+46' + number.slice(1);
-  if (!/^\+?[0-9]{3,15}$/.test(number) || /^\+?0+$/.test(number) || number.startsWith('+0')) return null;
-  return { phone, phone_uri: 'tel:' + number };
 }
 
 function integer(value) {

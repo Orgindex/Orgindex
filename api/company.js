@@ -1,5 +1,6 @@
 const { Pool } = require('pg');
 const { getCompanyContactInfo } = require('../lib/company-contacts');
+const { mergeScbPhone } = require('../lib/scb-contacts');
 const { industries } = require('../data/sni-2025.json');
 const verifiedParentCompanies = require('../data/verified-company-relationships.json');
 const verifiedBeneficialOwnership = require('../data/verified-beneficial-owners.json');
@@ -78,5 +79,5 @@ module.exports=async(req,res)=>{res.setHeader('Cache-Control','no-store');if(req
 try{const k=process.env.SCB_API_KEY;if(!k)return res.status(503).json({error:'Registret är inte konfigurerat'});const r=await fetch('https://apiafr.scb.se/v1/juridiskaenheter/16'+n+'/full',{headers:{'X-API-Key':k,Accept:'application/json'},signal:AbortSignal.timeout(10000)});if(r.status===404)return res.status(404).json({error:'Företaget hittades inte'});if(!r.ok)return res.status(502).json({error:'SCB är tillfälligt otillgängligt'});const raw=await r.json(),d=Array.isArray(raw)?raw[0]:raw;if(!d||d.orgNr!==n||typeof d.namn!=='string')return res.status(502).json({error:'Svaret kunde inte verifieras'});const a=d.postAdress||d.postadress||d.PostAdress||{};const clean=v=>typeof v==='string'?v.trim().slice(0,512):'';const industries = d.naringsgrenar || d.primarNaringsgren || [];
 const primary = Array.isArray(industries) ? industries.find(industry => industry?.rangordning === 1) || industries[0] : industries;
 const sni = clean(primary?.naringsgren);
-return res.json({name:d.namn,orgnr:n,sni,industryName:getIndustryName(sni),source:'SCB',address:clean(a.gatuadress||a.gatuAdress||a.Gatuadress),coAddress:clean(a.coAdress||a.CoAdress),postalCode:clean(a.postNr||a.postnr||a.PostNr),city:clean(a.postOrt||a.postort||a.PostOrt),latestEmployees:null,employeesStatus:'unavailable',contactInfo:await contactInfoPromise,parentCompany:verifiedParentCompanies[n]||null,beneficialOwnership:getBeneficialOwnership(n)});}catch{return res.status(502).json({error:'Kunde inte nå SCB'});}};
+return res.json({name:d.namn,orgnr:n,sni,industryName:getIndustryName(sni),source:'SCB',address:clean(a.gatuadress||a.gatuAdress||a.Gatuadress),coAddress:clean(a.coAdress||a.CoAdress),postalCode:clean(a.postNr||a.postnr||a.PostNr),city:clean(a.postOrt||a.postort||a.PostOrt),latestEmployees:null,employeesStatus:'unavailable',contactInfo:mergeScbPhone(n,d,await contactInfoPromise),parentCompany:verifiedParentCompanies[n]||null,beneficialOwnership:getBeneficialOwnership(n)});}catch{return res.status(502).json({error:'Kunde inte nå SCB'});}};
 
