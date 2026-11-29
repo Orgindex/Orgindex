@@ -31,7 +31,7 @@ module.exports = async (req,res) => {
          WHERE ($4='' OR lower(trim(d.city))=lower($4)) AND ($5 OR replace(d.sni,'.','')=ANY($1::text[])) AND c.orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$'
          AND (strpos(lower(c.name),lower($2))>0 OR c.orgnr=$3)
          ORDER BY c.orgnr LIMIT 50`, [codes,q,digits,city,!industry]) : {rows:[]};
-      return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false});
+      return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[industry,city].filter(Boolean).join(' · ')});
     }
     const query=numeric?
       "SELECT orgnr,name,source FROM orgindex_companies WHERE orgnr LIKE $1 || '%' AND orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$' ORDER BY orgnr LIMIT $2":
