@@ -122,10 +122,6 @@
   .filter(item => Number.isFinite(row[item.column]))
   .map(item => row[item.column] * 1000));
  const box = document.getElementById('financial-chart');
- if (!amounts.length) {
-  box.textContent = 'Uppgifter om omsättning och resultat saknas i boksluten.';
-  return;
- }
  box.className = 'chartbox';
  box.replaceChildren();
  const viewControls = document.createElement('div');
@@ -144,6 +140,12 @@
   viewControls.append(button);
  }
  box.append(viewControls);
+ if (!amounts.length) {
+  const missing = document.createElement('p');
+  missing.textContent = 'Uppgifter saknas för valt diagram. Välj en annan vy.';
+  box.append(missing);
+  return;
+ }
  const formatAmount = amount => amount.toLocaleString('sv-SE', {maximumFractionDigits: 2});
  const svgElement = (tag, attributes, content) => {
   const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
