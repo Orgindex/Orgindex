@@ -147,6 +147,9 @@
   return;
  }
  const formatAmount = amount => amount.toLocaleString('sv-SE', {maximumFractionDigits: 2});
+ const formatSeriesAmount = (amount, column) => column === 1
+  ? amount.toLocaleString('sv-SE', {maximumFractionDigits: 6}) + ' Mkr'
+  : formatAmount(amount * 1000000) + ' kr';
  const svgElement = (tag, attributes, content) => {
   const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
   for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
@@ -157,10 +160,11 @@
  unit.className = 'chart-unit';
  const min = Math.min(0, ...amounts);
  const max = Math.max(0, ...amounts);
- const useMillions = Math.max(-min, max) >= 1000;
- const axisUnit = useMillions ? 'miljoner kronor' : 'tusen kronor';
- const formatTick = value => formatAmount(useMillions ? value / 1000 : value);
- unit.textContent = 'Belopp i ' + axisUnit;
+ const showRevenue = chartView !== 'profit';
+ const axisUnit = showRevenue ? 'Mkr' : 'kr';
+ const formatTick = value => formatAmount(showRevenue ? value / 1000 : value * 1000);
+ unit.textContent = series.map(item => item.label + (item.column === 1 ? ' (Mkr)' : ' (kr)')).join(' · ') +
+  (chartView === 'both' ? ' · Diagrammets skala visas i Mkr' : '');
  const scroll = document.createElement('div');
  scroll.className = 'chart-scroll';
  scroll.tabIndex = 0;
@@ -169,7 +173,7 @@
  const width = Math.max(300, 82 + values.length * 49);
  const svg = svgElement('svg', {
   viewBox: '0 0 ' + width + ' 300', role: 'img',
-  'aria-label': 'Nettoomsättning och ' + resultLabel.toLocaleLowerCase('sv-SE') + ', ' + axisUnit
+  'aria-label': series.map(item => item.label).join(' och ') + ', skala i ' + axisUnit
  });
  svg.style.minWidth = values.length <= 3 ? '0' : width + 'px';
  const step = 10 ** Math.floor(Math.log10((max - min || 1) / 4));
@@ -197,11 +201,11 @@
    if (!Number.isFinite(row[item.column])) return;
    const amount = row[item.column] * 1000;
    const bar = svgElement('rect', {
-    x: center + (seriesIndex === 0 ? -barWidth - barGap / 2 : barGap / 2),
+    x: center + (series.length === 1 ? -barWidth / 2 : seriesIndex === 0 ? -barWidth - barGap / 2 : barGap / 2),
     y: Math.min(y(amount), y(0)), width: barWidth,
     height: Math.abs(y(amount) - y(0)), rx: 2, fill: item.color
    });
-   bar.append(svgElement('title', {}, labelForPeriod(row[0]) + ' · ' + item.label + ': ' + formatAmount(row[item.column] * 1000000) + ' kr'));
+   bar.append(svgElement('title', {}, labelForPeriod(row[0]) + ' · ' + item.label + ': ' + formatSeriesAmount(row[item.column], item.column)));
    svg.append(bar);
   });
   svg.append(svgElement('text', {
@@ -222,13 +226,13 @@
  box.append(legend, unit, scroll);
  const details = document.createElement('details');
  const detailSummary = document.createElement('summary');
- detailSummary.textContent = 'Visa exakta belopp per period';
+ detailSummary.textContent = 'Visa belopp per period';
  details.append(detailSummary);
  const tableScroll = document.createElement('div');
  tableScroll.className = 'chart-table-scroll';
  const table = document.createElement('table');
  const heading = table.createTHead().insertRow();
- for (const label of ['Periodslut', 'Nettoomsättning (kr)', resultLabel + ' (kr)']) {
+ for (const label of ['Periodslut', ...series.map(item => item.label + (item.column === 1 ? ' (Mkr)' : ' (kr)'))]) {
   const cell = document.createElement('th');
   cell.scope = 'col';
   cell.textContent = label;
@@ -240,7 +244,7 @@
   entry.insertCell().textContent = row[0];
   for (const item of series) {
    entry.insertCell().textContent = Number.isFinite(row[item.column])
-    ? formatAmount(row[item.column] * 1000000) : 'Uppgift saknas';
+    ? formatSeriesAmount(row[item.column], item.column) : 'Uppgift saknas';
   }
  }
  tableScroll.append(table);
@@ -477,7 +481,11 @@ const inMillions = value => {
  return Number.isFinite(amount) ? amount / 1000000 : null;
 };
 if (accounts.length) {
- const rows = accounts.map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit)]).reverse();
+ const firstYear = Number(accounts[0].periodEnd.slice(0, 4)) - 9;
+ const rows = accounts
+  .filter(account => Number(account.periodEnd.slice(0, 4)) >= firstYear)
+  .map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit)])
+  .reverse();
  showFinancial(rows, 'Bolagsverket', 'https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/nedladdningsbarafiler.2517.html', accounts[0]);
 } else if (d.orgnr === '5560094178') {
  showFinancial(financialRows.map(([year, revenue, profit]) => [String(year), revenue, profit]),
