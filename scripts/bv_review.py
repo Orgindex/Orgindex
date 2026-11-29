@@ -176,8 +176,13 @@ def _decode(entry, remaining):
         raise ReviewFailure("review_missing_content")
     maximum = min(MAX_DOCUMENT_BYTES, remaining)
     declared = entry.get("content_bytes")
-    if declared is not None and (type(declared) is not int or not 0<declared<=maximum):
-        raise ReviewFailure("review_content_size_invalid")
+    if declared is not None:
+        if type(declared) is not int or declared <= 0:
+            raise ReviewFailure("review_content_size_invalid")
+        if declared > MAX_DOCUMENT_BYTES:
+            raise ReviewFailure("review_document_size_limit")
+        if declared > remaining:
+            raise ReviewFailure("review_total_decoded_limit")
     try:
         if encoding == "gzip+base64":
             packed = base64.b64decode(content, validate=True)
@@ -272,6 +277,13 @@ def review_one(db):
             raise ReviewFailure("review_archive_changed")
         retained = sources[0].get("retained")
         if retained is None:
+            bounds = sources[0]
+            if int(bounds.get("entry_count") or 0) > MAX_ENTRIES:
+                raise ReviewFailure("review_source_entries_limit")
+            if int(bounds.get("member_count") or 0) > MAX_MEMBERS:
+                raise ReviewFailure("review_source_members_limit")
+            if int(bounds.get("encoded_bytes") or 0) > MAX_ENCODED_BYTES:
+                raise ReviewFailure("review_source_encoded_limit")
             raise ReviewFailure("review_source_limit")
         if isinstance(retained, str):
             retained = json.loads(retained)
