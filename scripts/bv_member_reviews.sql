@@ -17,6 +17,8 @@ CREATE TABLE IF NOT EXISTS public.orgindex_bv_member_reviews (
     last_error text,
     inserted_rows integer NOT NULL DEFAULT 0 CHECK (inserted_rows >= 0),
     already_present_rows integer NOT NULL DEFAULT 0 CHECK (already_present_rows >= 0),
+    unresolved_documents integer CHECK (unresolved_documents >= 0),
+    conflict_entries integer CHECK (conflict_entries >= 0),
     updated_at timestamptz NOT NULL DEFAULT now(),
     completed_at timestamptz,
     PRIMARY KEY (source_url,parser_version,archive_member),
