@@ -71,7 +71,7 @@
   <div><dt>Hemsida</dt><dd id="company-contact-website"><span class="contact-missing">Uppgift saknas</span></dd></div>
  </dl>
  <p class="contact-source" id="company-contact-source" hidden></p>
-</section></div></main><footer>© Orgindex.se</footer><script>if(new URLSearchParams(location.search).get('embed')==='1'){document.documentElement.classList.add('embedded');const report=()=>parent.postMessage({type:'orgindex-profile-size',height:document.querySelector('main').getBoundingClientRect().height},location.origin);new ResizeObserver(report).observe(document.body);addEventListener('load',report);}const financialRows=[[2016,33954,4384],[2017,35168,6536],[2018,38911,5488],[2019,40594,3357],[2020,40621,6464],[2021,43805,4110],[2022,42063,-236],[2023,40302,-3726],[2024,40272,1053],[2025,39878,1599]];function showFinancial(rows, sourceLabel, sourceUrl, latestAccount = null, resultLabel = 'Årets resultat') {
+</section></div></main><footer>© Orgindex.se</footer><script>if(new URLSearchParams(location.search).get('embed')==='1'){document.documentElement.classList.add('embedded');const report=()=>parent.postMessage({type:'orgindex-profile-size',height:document.querySelector('main').getBoundingClientRect().height},location.origin);new ResizeObserver(report).observe(document.body);addEventListener('load',report);}const financialRows=[[2016,33954,4384],[2017,35168,6536],[2018,38911,5488],[2019,40594,3357],[2020,40621,6464],[2021,43805,4110],[2022,42063,-236],[2023,40302,-3726],[2024,40272,1053],[2025,39878,1599]];function showFinancial(rows, sourceLabel, sourceUrl, latestAccount = null, resultLabel = 'Årets resultat', chartView = 'both') {
  const [period, revenue, profit] = rows[rows.length - 1];
  document.getElementById('latest-financial-year').textContent = 'Senaste bokslut ' + period.slice(0, 7);
  const summary = latestAccount || {
@@ -116,7 +116,7 @@
  const series = [
   {column: 1, label: 'Nettoomsättning', color: '#28649a'},
   {column: 2, label: resultLabel, color: '#248b88'}
- ];
+ ].filter(item => chartView === 'both' || (chartView === 'revenue' ? item.column === 1 : item.column === 2));
  const values = rows.slice().reverse();
  const amounts = values.flatMap(row => series
   .filter(item => Number.isFinite(row[item.column]))
@@ -128,6 +128,22 @@
  }
  box.className = 'chartbox';
  box.replaceChildren();
+ const viewControls = document.createElement('div');
+ viewControls.setAttribute('role', 'group');
+ viewControls.setAttribute('aria-label', 'Välj ekonomiskt diagram');
+ viewControls.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px;margin:12px 0';
+ for (const [view, label] of [['both', 'Båda'], ['revenue', 'Omsättning'], ['profit', resultLabel]]) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = label;
+  button.setAttribute('aria-pressed', String(chartView === view));
+  button.style.cssText = 'padding:8px 12px;border:1px solid #b9cad9;border-radius:8px;cursor:pointer;background:' + (chartView === view ? '#173e69;color:white' : '#fff;color:#173e69');
+  button.addEventListener('click', () => {
+   if (chartView !== view) showFinancial(rows, sourceLabel, sourceUrl, latestAccount, resultLabel, view);
+  });
+  viewControls.append(button);
+ }
+ box.append(viewControls);
  const formatAmount = amount => amount.toLocaleString('sv-SE', {maximumFractionDigits: 2});
  const svgElement = (tag, attributes, content) => {
   const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
