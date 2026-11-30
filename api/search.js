@@ -21,16 +21,23 @@ module.exports = async (req,res) => {
     const p=getPool();
     const digits=q.replace(/-/g,'');
     const numeric=/^\d{2,10}$/.test(digits)&&/^[\d-]+$/.test(q);
-    const limit=suggest?8:50;
+    const limit=suggest?8:100;
     if (!suggest && (industry || city)) {
       const codes = !industry ? [] : Object.hasOwn(aliases,industry) ? aliases[industry] : Object.entries(industries)
         .filter(([code,name]) => code.startsWith(industry.replace('.', '')) || name.toLocaleLowerCase('sv-SE').includes(industry))
         .map(([code]) => code);
+      const rankByRevenue = Boolean(industry && !city && !q);
       const {rows} = (!industry || codes.length) ? await p.query(
         `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_company_details d JOIN orgindex_companies c USING(orgnr)
+         ${rankByRevenue ? `LEFT JOIN LATERAL (
+           SELECT net_revenue FROM orgindex_annual_accounts
+           WHERE orgnr=c.orgnr AND reporting_scope='company' AND currency='SEK' AND net_revenue IS NOT NULL
+           ORDER BY period_end DESC, period_start DESC
+           LIMIT 1
+         ) latest ON true` : ''}
          WHERE ($4='' OR lower(trim(d.city))=lower($4)) AND ($5 OR replace(d.sni,'.','')=ANY($1::text[])) AND c.orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$'
          AND (strpos(lower(c.name),lower($2))>0 OR c.orgnr=$3)
-         ORDER BY c.orgnr LIMIT 50`, [codes,q,digits,city,!industry]) : {rows:[]};
+         ORDER BY ${rankByRevenue ? 'latest.net_revenue DESC NULLS LAST, ' : ''}c.orgnr LIMIT $6`, [codes,q,digits,city,!industry,limit]) : {rows:[]};
       return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[industry,city].filter(Boolean).join(' · ')});
     }
     const query=numeric?
