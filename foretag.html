@@ -36,7 +36,9 @@
 #beneficial-owners-status{margin:0;font-size:14px}
 @media(min-width:760px){.financial-header{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:12px;align-items:start}.financial-header>div:first-child,.financial-header>.source-note{grid-column:1/-1}.financial-header #latest-financial{margin-top:0}.financial-chart{min-width:0}}
 .period-coverage{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:8px 0 12px;font-size:13px;text-align:left}.period-coverage dt{font-weight:600}.period-coverage dd{margin:0}
-</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name"></h1><p id="number"></p></section><div class="financial-header" id="ekonomisk-utveckling">
+.copy-number{display:inline-grid;place-items:center;width:32px;height:32px;border:1px solid #b9cad9;border-radius:5px;background:white;color:inherit;font:inherit;cursor:pointer;vertical-align:middle}
+#copy-number-status{font-size:13px}
+</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name"></h1><p><span id="number"></span> <button type="button" class="copy-number" aria-label="Kopiera organisationsnumret" title="Kopiera organisationsnumret"><span aria-hidden="true">⧉</span></button> <span id="copy-number-status" role="status"></span></p></section><div class="financial-header" id="ekonomisk-utveckling">
  <div><h2>Ekonomisk utveckling</h2></div>
  <article class="card financial-chart" aria-labelledby="financial-chart-heading">
   <h3 id="financial-chart-heading">Omsättning och resultat</h3>
@@ -289,7 +291,18 @@
  details.append(tableScroll);
  box.append(details);
 }
-(async()=>{const s=document.getElementById('status');const n=new URLSearchParams(location.search).get('orgnr')||'';try{if(!/^\d{6}-?\d{4}$/.test(n))throw Error('Ogiltigt organisationsnummer');const r=await fetch('/api/company?orgnr='+encodeURIComponent(n), {cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error||'Kunde inte hämta företaget');const nr=d.orgnr.slice(0,6)+'-'+d.orgnr.slice(6);document.getElementById('name').textContent=d.name;document.getElementById('number').textContent='Organisationsnummer: '+nr;document.getElementById('orgnr').textContent=nr;
+(async()=>{const s=document.getElementById('status');const n=new URLSearchParams(location.search).get('orgnr')||'';try{if(!/^\d{6}-?\d{4}$/.test(n))throw Error('Ogiltigt organisationsnummer');const r=await fetch('/api/company?orgnr='+encodeURIComponent(n), {cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error||'Kunde inte hämta företaget');const nr=d.orgnr.slice(0,6)+'-'+d.orgnr.slice(6);document.getElementById('name').textContent=d.name;document.getElementById('number').textContent='Organisationsnummer: '+nr;
+document.querySelector('.copy-number').addEventListener('click', async () => {
+ const status = document.getElementById('copy-number-status');
+ status.textContent = '';
+ try {
+  await navigator.clipboard.writeText(nr);
+  status.textContent = 'Kopierat';
+ } catch {
+  status.textContent = 'Kunde inte kopiera';
+ }
+});
+document.getElementById('orgnr').textContent=nr;
 const industryCode = typeof d.sni === 'string' ? d.sni.replace('.', '').trim() : '';
 const industry = d.industryName || (/^\d{5}$/.test(industryCode) && industryCode !== '00000'
  ? 'SNI ' + industryCode : 'Uppgift saknas');
