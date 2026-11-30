@@ -156,12 +156,22 @@
   box.append(viewControls);
   const coverage = document.createElement('dl');
   coverage.className = 'period-coverage';
+  const chartYears = [...yearCounts.keys()].map(Number);
+  const firstYear = Math.min(...chartYears);
+  const lastYear = Math.max(...chartYears);
+  const yearRange = firstYear === lastYear ? String(firstYear) : firstYear + '–' + lastYear;
   for (const item of series) {
-   const periods = rows.filter(row => Number.isFinite(row[item.column])).map(row => axisLabelForPeriod(row[0]));
+   const yearsWithValues = new Set(rows.filter(row => Number.isFinite(row[item.column]))
+    .map(row => Number(row[0].slice(0, 4))));
+   const missingYears = [];
+   for (let year = firstYear; year <= lastYear; year++) {
+    if (!yearsWithValues.has(year)) missingYears.push(year);
+   }
    const term = document.createElement('dt');
    term.textContent = item.label;
    const detail = document.createElement('dd');
-   detail.textContent = periods.length ? periods.join(', ') : 'Uppgift saknas';
+   detail.textContent = !yearsWithValues.size ? 'Uppgift saknas'
+    : missingYears.length ? yearRange + ' · Saknas: ' + missingYears.join(', ') : yearRange;
    coverage.append(term, detail);
   }
   box.append(coverage);
