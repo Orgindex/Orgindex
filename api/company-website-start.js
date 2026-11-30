@@ -5,7 +5,7 @@ const queue = new QueueClient();
 module.exports = async function startCompanyWebsiteRefresh(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ error: 'method_not_allowed' });
-  const secret = process.env.CRON_SECRET;
+  const secret = process.env.ORGINDEX_WEBSITE_START_SECRET || process.env.CRON_SECRET;
   const provided = Buffer.from(req.headers.authorization || '');
   const expected = Buffer.from('Bearer ' + secret);
   if (!secret || provided.length !== expected.length || !timingSafeEqual(provided, expected)) {
