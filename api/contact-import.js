@@ -8,6 +8,7 @@ const MAX_PAGES = 10;
 const RUN_BUDGET_MS = 45000;
 const SQL_CLEANUP_RESERVE_MS = 25000;
 const PAGE_PACING_MS = 500;
+const REFRESH_INTERVAL_MS = 48 * 60 * 60 * 1000;
 
 class ImportError extends Error {
   constructor(code, status = 0, retryAfter = null) {
@@ -153,6 +154,14 @@ WITH incoming AS (
 SELECT count(*)::integer AS matched, count(phone)::integer AS phone_rows FROM saved
 `;
 
+const RESTART_SQL = `
+UPDATE public.orgindex_contact_import_state
+SET cursor_id=0, done=false, pages=0, scanned_rows=0, matched_rows=0, phone_rows=0,
+    last_error=NULL, next_attempt_at=now(), updated_at=now()
+WHERE id=1 AND done
+RETURNING *
+`;
+
 const ADVANCE_SQL = `
 UPDATE public.orgindex_contact_import_state
 SET cursor_id=$1, done=$2, pages=pages+1, scanned_rows=scanned_rows+$3,
@@ -245,6 +254,10 @@ function createHandler(deps = {}) {
       state = (await client.query('SELECT * FROM public.orgindex_contact_import_state WHERE id=1')).rows[0];
       if (!state) throw new ImportError('contact_state_not_initialized');
       if (req.query?.status === '1') return res.status(200).json({ status: 'ok', state: publicState(state) });
+      if (req.method === 'POST' && state.done &&
+          now() - new Date(state.updated_at).getTime() >= REFRESH_INTERVAL_MS) {
+        state = (await client.query(RESTART_SQL)).rows[0];
+      }
       if (state.done || new Date(state.next_attempt_at).getTime() > now()) {
         committing = true;
         await client.query('COMMIT');
@@ -323,5 +336,5 @@ module.exports = createHandler();
 module.exports._test = {
   validOrgNr, normalisePhone, marketingBlock, parsePage, sourcePageUrl,
   retryAfterMs, retryDelayMs, authorised, applyPage, createHandler,
-  UPSERT_SQL, ADVANCE_SQL, PAGE_SIZE, MAX_PAGES, RUN_BUDGET_MS,
+  UPSERT_SQL, ADVANCE_SQL, RESTART_SQL, PAGE_SIZE, MAX_PAGES, RUN_BUDGET_MS,
 };

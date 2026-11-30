@@ -112,6 +112,10 @@ class FakeClient {
       const rows = JSON.parse(values[0]);
       return { rows: [{ matched: rows.length, phone_rows: rows.filter(x => x.phone !== null).length }] };
     }
+    if (sql === t.RESTART_SQL) {
+      this.pending = { ...initialState(), updated_at: new Date(start).toISOString() };
+      return { rows: [{ ...this.pending }] };
+    }
     if (sql === t.ADVANCE_SQL) {
       const [next, done, scanned, matched, phones, previous] = values;
       if (this.options.cursorChanged || Number(this.pending.cursor_id) !== previous) return { rowCount: 0, rows: [] };
@@ -286,4 +290,17 @@ test('an uncertain failed final commit is not claimed as a saved retry or comple
   assert.equal(out.res.body.state, null);
   assert.equal(out.res.body.pages_this_run, 0);
   assert.equal(out.client.ended, true);
+});
+
+test('only a processing POST restarts a completed SCB scan after two days', async () => {
+  const state = { done: true, cursor_id: '9000', pages: '9', updated_at: new Date(start - 172800000).toISOString() };
+  const refreshed = await run({ method: 'POST', state });
+  assert.equal(refreshed.res.code, 200);
+  assert.equal(new URL(refreshed.fetchCalls[0].url).searchParams.has('cursorId'), false);
+  assert.equal(Number(refreshed.client.state.pages), 1);
+  for (const options of [
+    { method: 'GET', state },
+    { method: 'POST', state, query: { status: '1' } },
+    { method: 'POST', state: { ...state, updated_at: new Date(start - 172799999).toISOString() } },
+  ]) assert.equal((await run(options)).fetchCalls.length, 0);
 });
