@@ -5,6 +5,7 @@ const { publicHttpUrl } = require('../lib/company-contacts');
 
 const queue = new QueueClient();
 const topic = 'orgindex-swedish-company-websites';
+const refreshDelaySeconds = 300;
 const source = 'https://query.wikidata.org/sparql';
 const query = 'SELECT ?item ?orgnr ?website WHERE { ?item wdt:P6460 ?orgnr; wdt:P856 ?website. FILTER(isIRI(?website)) }';
 
@@ -41,7 +42,7 @@ const upsert = `
   WHERE existing.website_url IS NULL
 `;
 
-async function refresh({ day }) {
+async function refresh({ day }, metadata) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) throw new Error('Invalid refresh date');
   const params = new URLSearchParams({ query, format: 'json' });
   const response = await fetch(source + '?' + params, {
@@ -58,14 +59,12 @@ async function refresh({ day }) {
   } finally {
     await client.end();
   }
-  const tomorrow = new Date();
-  tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
-  const nextDay = tomorrow.toISOString().slice(0, 10);
-  await queue.send(topic, { day: nextDay }, {
-    idempotencyKey: nextDay,
-    delaySeconds: 86400,
+  await queue.send(topic, { day: new Date().toISOString().slice(0, 10) }, {
+    idempotencyKey: 'next:' + metadata.messageId,
+    delaySeconds: refreshDelaySeconds,
     retentionSeconds: 172800,
   });
+  console.info(JSON.stringify({ source: 'Wikidata', nextCheckSeconds: refreshDelaySeconds }));
 }
 
 module.exports = queue.handleNodeCallback(refresh);

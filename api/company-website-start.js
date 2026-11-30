@@ -12,7 +12,7 @@ module.exports = async function startCompanyWebsiteRefresh(req, res) {
     return res.status(401).json({ error: 'unauthorised' });
   }
   const day = new Date().toISOString().slice(0, 10);
-  await queue.send('orgindex-swedish-company-websites', { day }, { idempotencyKey: day });
+  await queue.send('orgindex-swedish-company-websites', { day }, { idempotencyKey: 'start:' + (process.env.VERCEL_DEPLOYMENT_ID || day) });
   if (req.query?.imports === '1') {
     await Promise.all(['accounts', 'phones'].map(kind => queue.send(
       'orgindex-company-imports', { kind }, { idempotencyKey: 'start:' + day + ':' + kind },
