@@ -7,6 +7,17 @@ const aliases = {
   flyttfirma:['49420'], frisör:['96210'], restaurang:['56110','56120'], tandläkare:['86230'],
   trädgård:['81300'], transport:['49410'], vitvaror:['27510','27520'], vitvaruindustri:['27510','27520']
 };
+const sizeRanges = {
+  'revenue-1-10': ['revenue', 1000000, 10000000],
+  'revenue-10-25': ['revenue', 10000000, 25000000],
+  'revenue-25-100': ['revenue', 25000000, 100000000],
+  'revenue-100-plus': ['revenue', 100000000, null],
+  'employees-0': ['employees', 0, 0],
+  'employees-1-5': ['employees', 1, 5],
+  'employees-5-20': ['employees', 5, 20],
+  'employees-20-50': ['employees', 20, 50],
+  'employees-50-plus': ['employees', 50, null],
+};
 let pool;
 const getPool = () => pool || (pool = new Pool({connectionString:process.env.DATABASE_URL,max:2,connectionTimeoutMillis:5000,idleTimeoutMillis:10000,statement_timeout:8000}));
 module.exports = async (req,res) => {
@@ -16,28 +27,48 @@ module.exports = async (req,res) => {
   const industry=typeof req.query.industry==='string'?req.query.industry.trim().toLowerCase():'';
   const city=typeof req.query.city==='string'?req.query.city.trim():'';
   const suggest=req.query.suggest==='1';
+  const size = req.query.size ?? '';
+  if (size !== '' && (typeof size !== 'string' || !Object.hasOwn(sizeRanges, size))) {
+    return res.status(400).json({error:'Välj en giltig bolagsstorlek'});
+  }
+  const [metric, minimum, maximum] = sizeRanges[size] ?? [null, null, null];
   if((((!industry&&!city)||suggest)&&q.length<2)||q.length>100||industry.length>100||city.length>100) return res.status(400).json({error:'Ange minst två tecken i företagsnamnet'});
   try {
     const p=getPool();
     const digits=q.replace(/-/g,'');
     const numeric=/^\d{2,10}$/.test(digits)&&/^[\d-]+$/.test(q);
     const limit=suggest?8:100;
-    if (!suggest && (industry || city)) {
+    if (!suggest && (industry || city || metric)) {
       const codes = !industry ? [] : Object.hasOwn(aliases,industry) ? aliases[industry] : Object.entries(industries)
         .filter(([code,name]) => code.startsWith(industry.replace('.', '')) || name.toLocaleLowerCase('sv-SE').includes(industry))
         .map(([code]) => code);
       const rankByRevenue = Boolean(industry && !q);
+      const needsRevenue = rankByRevenue || metric === 'revenue';
+      const rangeFilter = metric === 'revenue'
+        ? 'AND latest.net_revenue >= $7 AND ($8::numeric IS NULL OR latest.net_revenue < $8)'
+        : metric === 'employees'
+          ? 'AND staff.employees >= $7 AND ($8::numeric IS NULL OR staff.employees <= $8)'
+          : '';
+      const values = [codes,q,digits,city,!industry,limit];
+      if (metric) values.push(minimum, maximum);
       const {rows} = (!industry || codes.length) ? await p.query(
-        `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_company_details d JOIN orgindex_companies c USING(orgnr)
-         ${rankByRevenue ? `LEFT JOIN LATERAL (
+        `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_companies c LEFT JOIN orgindex_company_details d USING(orgnr)
+         ${needsRevenue ? `LEFT JOIN LATERAL (
            SELECT net_revenue FROM orgindex_annual_accounts
            WHERE orgnr=c.orgnr AND reporting_scope='company' AND currency='SEK' AND net_revenue IS NOT NULL
            ORDER BY period_end DESC, period_start DESC
            LIMIT 1
          ) latest ON true` : ''}
+         ${metric === 'employees' ? `LEFT JOIN LATERAL (
+           SELECT employees FROM orgindex_annual_accounts
+           WHERE orgnr=c.orgnr AND reporting_scope='company'
+           ORDER BY period_end DESC, period_start DESC, imported_at DESC
+           LIMIT 1
+         ) staff ON true` : ''}
          WHERE ($4='' OR lower(trim(d.city))=lower($4)) AND ($5 OR replace(d.sni,'.','')=ANY($1::text[])) AND c.orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$'
          AND (strpos(lower(c.name),lower($2))>0 OR c.orgnr=$3)
-         ORDER BY ${rankByRevenue ? 'latest.net_revenue DESC NULLS LAST, ' : ''}c.orgnr LIMIT $6`, [codes,q,digits,city,!industry,limit]) : {rows:[]};
+         ${rangeFilter}
+         ORDER BY ${rankByRevenue ? 'latest.net_revenue DESC NULLS LAST, ' : ''}c.orgnr LIMIT $6`, values) : {rows:[]};
       return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[industry,city].filter(Boolean).join(' · ')});
     }
     const query=numeric?
