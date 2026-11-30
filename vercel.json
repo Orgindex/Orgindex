@@ -23,6 +23,15 @@
           "topic": "orgindex-swedish-company-websites"
         }
       ]
+    },
+    "api/company-import-worker.js": {
+      "maxDuration": 350,
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "orgindex-company-imports"
+        }
+      ]
     }
   },
   "crons": []

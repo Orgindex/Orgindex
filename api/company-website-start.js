@@ -13,5 +13,10 @@ module.exports = async function startCompanyWebsiteRefresh(req, res) {
   }
   const day = new Date().toISOString().slice(0, 10);
   await queue.send('orgindex-swedish-company-websites', { day }, { idempotencyKey: day });
+  if (req.query?.imports === '1') {
+    await Promise.all(['accounts', 'phones'].map(kind => queue.send(
+      'orgindex-company-imports', { kind }, { idempotencyKey: 'start:' + day + ':' + kind },
+    )));
+  }
   return res.status(202).json({ state: 'queued', day });
 };
