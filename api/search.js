@@ -26,7 +26,7 @@ module.exports = async (req,res) => {
       const codes = !industry ? [] : Object.hasOwn(aliases,industry) ? aliases[industry] : Object.entries(industries)
         .filter(([code,name]) => code.startsWith(industry.replace('.', '')) || name.toLocaleLowerCase('sv-SE').includes(industry))
         .map(([code]) => code);
-      const rankByRevenue = Boolean(industry && !city && !q);
+      const rankByRevenue = Boolean(industry && !q);
       const {rows} = (!industry || codes.length) ? await p.query(
         `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_company_details d JOIN orgindex_companies c USING(orgnr)
          ${rankByRevenue ? `LEFT JOIN LATERAL (
