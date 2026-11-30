@@ -14,6 +14,15 @@
     "api/bolagsverket-import-3.py": {
       "maxDuration": 300,
       "includeFiles": "{scripts/*.py,data/bv-manifests/*.urls}"
+    },
+    "api/company-website-worker.js": {
+      "maxDuration": 90,
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "orgindex-swedish-company-websites"
+        }
+      ]
     }
   },
   "crons": []

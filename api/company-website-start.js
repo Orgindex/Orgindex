@@ -1,0 +1,17 @@
+const { timingSafeEqual } = require('node:crypto');
+const { QueueClient } = require('@vercel/queue');
+const queue = new QueueClient();
+
+module.exports = async function startCompanyWebsiteRefresh(req, res) {
+  res.setHeader('Cache-Control', 'no-store');
+  if (req.method !== 'POST') return res.status(405).json({ error: 'method_not_allowed' });
+  const secret = process.env.CRON_SECRET;
+  const provided = Buffer.from(req.headers.authorization || '');
+  const expected = Buffer.from('Bearer ' + secret);
+  if (!secret || provided.length !== expected.length || !timingSafeEqual(provided, expected)) {
+    return res.status(401).json({ error: 'unauthorised' });
+  }
+  const day = new Date().toISOString().slice(0, 10);
+  await queue.send('orgindex-swedish-company-websites', { day }, { idempotencyKey: day });
+  return res.status(202).json({ state: 'queued', day });
+};
