@@ -7,7 +7,8 @@
 .financial-header #latest-financial{min-width:0;width:100%;margin-top:16px;padding:16px 20px}
 .financial-chart h3{margin:0 0 6px;font-size:18px}
 .financial-chart .chart-unit{font-size:12px;line-height:1.4;margin:0 0 8px}
-.financial-chart .chart-scroll,.financial-chart .chart-table-scroll{max-width:100%;overflow-x:auto}
+.financial-chart .chart-scroll{max-width:100%}
+.financial-chart .chart-table-scroll{max-width:100%;overflow-x:auto}
 .financial-chart .chart-scroll svg{max-height:320px}
 .financial-chart .chart-scroll:focus-visible{outline:2px solid #28649a;outline-offset:3px}
 .financial-chart .chart-legend{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:8px 18px;margin:10px 0 8px;font-size:13px;color:#173e69}
@@ -203,7 +204,6 @@
   (chartView === 'both' && showRevenue ? ' · Diagrammets skala visas i Mkr' : '');
  const scroll = document.createElement('div');
  scroll.className = 'chart-scroll';
- scroll.tabIndex = 0;
  scroll.setAttribute('role', 'region');
  scroll.setAttribute('aria-label', 'Bokslutsdiagram, senaste perioden till vänster');
  const width = Math.max(300, 82 + values.length * 49);
@@ -211,7 +211,6 @@
   viewBox: '0 0 ' + width + ' 300', role: 'img',
   'aria-label': series.map(item => item.label).join(' och ') + ', skala i ' + axisUnit
  });
- svg.style.minWidth = values.length <= 3 ? '0' : width + 'px';
  const step = 10 ** Math.floor(Math.log10((max - min || 1) / 4));
  const tickSize = step * Math.ceil((max - min || 1) / (5 * step));
  const low = Math.floor(min / tickSize) * tickSize;
