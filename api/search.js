@@ -1,7 +1,7 @@
 const { Pool } = require('pg');
 const { industries } = require('../data/sni-2025.json');
 const aliases = {
-  elektriker:['43210'], snickare:['43320'], byggfirma:['41000'], vvs:['43221','43222','43223'],
+  elektriker:['43210'], snickare:['43320'], snikare:['43320'], byggfirma:['41000'], vvs:['43221','43222','43223'],
   värmepumpar:['43221','43223'], målare:['43341'], fastighetsbolag:['68201','68202','68203','68209'],
   bilverkstad:['95311','95312'], redovisning:['69201'], städning:['81210'],
   flyttfirma:['49420'], frisör:['96210'], restaurang:['56110','56120'], tandläkare:['86230'],
