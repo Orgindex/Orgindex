@@ -41,12 +41,47 @@ module.exports = async (req,res) => {
   });
   const filtersRevenue = ranges.some(range => range.metric === 'revenue');
   const filtersEmployees = ranges.some(range => range.metric === 'employees');
-  if((((!industry&&!city)||suggest)&&q.length<2)||q.length>100||industry.length>100||city.length>100) return res.status(400).json({error:'Ange minst två tecken i företagsnamnet'});
+  const sizeOnly = ranges.length > 0 && !industry && !city && !q && !suggest;
+  if((((!industry&&!city&&!sizeOnly)||suggest)&&q.length<2)||q.length>100||industry.length>100||city.length>100) return res.status(400).json({error:'Ange minst två tecken i företagsnamnet'});
   try {
     const p=getPool();
     const digits=q.replace(/-/g,'');
     const numeric=/^\d{2,10}$/.test(digits)&&/^[\d-]+$/.test(q);
     const limit=suggest?8:100;
+    if (sizeOnly) {
+      const values = [];
+      function rangeFilter(metric, column, upperBound) {
+        const conditions = ranges.filter(range => range.metric === metric).map(range => {
+          const minimum = '$' + values.push(range.minimum);
+          if (range.maximum === null) return `${column} >= ${minimum}`;
+          const maximum = '$' + values.push(range.maximum);
+          return `(${column} >= ${minimum} AND ${column} ${upperBound} ${maximum})`;
+        });
+        return conditions.length ? '(' + conditions.join(' OR ') + ')' : 'true';
+      }
+      const revenueFilter = rangeFilter('revenue', 'net_revenue', '<');
+      const employeeFilter = rangeFilter('employees', 'employees', '<=');
+      const {rows} = await p.query(`
+        WITH metrics AS (
+          SELECT orgnr,
+            (array_agg(net_revenue ORDER BY period_end DESC, period_start DESC)
+              FILTER (WHERE currency='SEK' AND net_revenue IS NOT NULL))[1] AS net_revenue,
+            (array_agg(employees ORDER BY period_end DESC, period_start DESC))[1] AS employees
+          FROM orgindex_annual_accounts
+          WHERE reporting_scope='company' AND orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$'
+          GROUP BY orgnr
+        ), top_companies AS MATERIALIZED (
+          SELECT orgnr, net_revenue FROM metrics
+          WHERE ${revenueFilter} AND ${employeeFilter}
+            AND EXISTS (SELECT 1 FROM orgindex_companies c WHERE c.orgnr=metrics.orgnr)
+          ORDER BY net_revenue DESC NULLS LAST, orgnr LIMIT 100
+        )
+        SELECT c.orgnr,c.name,c.source,d.sni
+        FROM top_companies t JOIN orgindex_companies c USING (orgnr)
+        LEFT JOIN orgindex_company_details d USING (orgnr)
+        ORDER BY t.net_revenue DESC NULLS LAST, c.orgnr`, values);
+      return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:'Vald bolagsstorlek'});
+    }
     if (!suggest && (industry || city || ranges.length)) {
       const codes = !industry ? [] : Object.hasOwn(aliases,industry) ? aliases[industry] : Object.entries(industries)
         .filter(([code,name]) => code.startsWith(industry.replace('.', '')) || name.toLocaleLowerCase('sv-SE').includes(industry))
