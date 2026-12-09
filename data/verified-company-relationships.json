@@ -38,5 +38,21 @@
     "sourceUrl": "https://www.goteborgenergi.se/om-oss/vilka-vi-ar",
     "verifiedAt": "2026-12-09",
     "childName": "Göteborg Energi Gothnet AB"
+  },
+  "5593463358": {
+    "name": "Svedholm Enterprises AB",
+    "orgnr": "5593321390",
+    "sourceName": "Allabolag / UC",
+    "sourceUrl": "https://www.allabolag.se/foretag/svedholm-fastighetsteknik-ab/g%C3%B6teborg/-/2KI7BY6I0000",
+    "verifiedAt": "2026-12-09",
+    "childName": "Svedholm Fastighetsteknik AB"
+  },
+  "5590377098": {
+    "name": "Svedholm Fastighetsteknik AB",
+    "orgnr": "5593463358",
+    "sourceName": "Allabolag / UC",
+    "sourceUrl": "https://www.allabolag.se/foretag/gipshuset-ab/g%C3%B6teborg/fastighetsbolag-lokaler/2KGD6KQI5YDUJ",
+    "verifiedAt": "2026-12-09",
+    "childName": "Gipshuset AB"
   }
 }
