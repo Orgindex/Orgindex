@@ -4,34 +4,39 @@
     "orgnr": "5593321390",
     "sourceName": "Allabolag / UC",
     "sourceUrl": "https://www.allabolag.se/foretag/svensk-kylservice-g%C3%B6teborg-ab/g%C3%B6teborg/byggm%C3%A4stare/2K2AF1CI5YDDT",
-    "verifiedAt": "2026-11-28"
+    "verifiedAt": "2026-11-28",
+    "childName": "Svensk Kylservice Göteborg AB"
   },
   "5565724696": {
     "name": "Göteborg Energi AB",
     "orgnr": "5563626794",
     "sourceName": "Göteborg Energi – koncernföretag",
     "sourceUrl": "https://www.goteborgenergi.se/om-oss/vilka-vi-ar",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "childName": "Göteborg Energi Din El AB"
   },
   "5563792729": {
     "name": "Göteborg Energi AB",
     "orgnr": "5563626794",
     "sourceName": "Göteborg Energi – koncernföretag",
     "sourceUrl": "https://www.goteborgenergi.se/om-oss/vilka-vi-ar",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "childName": "Göteborg Energi Nät AB"
   },
   "5560292202": {
     "name": "Göteborg Energi AB",
     "orgnr": "5563626794",
     "sourceName": "Göteborg Energi – koncernföretag",
     "sourceUrl": "https://www.goteborgenergi.se/om-oss/vilka-vi-ar",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "childName": "Göteborg Energi Gasnät AB"
   },
   "5564064748": {
     "name": "Göteborg Energi AB",
     "orgnr": "5563626794",
     "sourceName": "Göteborg Energi – koncernföretag",
     "sourceUrl": "https://www.goteborgenergi.se/om-oss/vilka-vi-ar",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "childName": "Göteborg Energi Gothnet AB"
   }
 }
