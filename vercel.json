@@ -34,5 +34,30 @@
       ]
     }
   },
-  "crons": []
+  "crons": [],
+  "rewrites": [
+    {
+      "source": "/bolag/5561592048",
+      "destination": "/seo-pilot-pages/5561592048.html"
+    },
+    {
+      "source": "/bolag/5566733472",
+      "destination": "/seo-pilot-pages/5566733472.html"
+    },
+    {
+      "source": "/bolag/5568257850",
+      "destination": "/seo-pilot-pages/5568257850.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/seo-pilot-pages/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
 }
