@@ -1,12 +1,6 @@
 const { Pool } = require('pg');
 const { industries } = require('../data/sni-2025.json');
-const aliases = {
-  elektriker:['43210'], snickare:['43320'], snikare:['43320'], byggfirma:['41000'], vvs:['43221','43222','43223'],
-  värmepumpar:['43221','43223'], målare:['43341'], fastighetsbolag:['68201','68202','68203','68209'],
-  bilverkstad:['95311','95312'], redovisning:['69201'], städning:['81210'],
-  flyttfirma:['49420'], frisör:['96210'], restaurang:['56110','56120'], tandläkare:['86230'],
-  trädgård:['81300'], transport:['49410'], vitvaror:['27510','27520'], vitvaruindustri:['27510','27520']
-};
+const { resolveIndustryCodes } = require('../lib/search-industry');
 const sizeRanges = {
   'revenue-1-10': ['revenue', 1000000, 10000000],
   'revenue-10-25': ['revenue', 10000000, 25000000],
@@ -43,14 +37,11 @@ module.exports = async (req,res) => {
   const filtersEmployees = ranges.some(range => range.metric === 'employees');
   if((((!industry&&!city)||suggest)&&q.length<2)||q.length>100||industry.length>100||city.length>100) return res.status(400).json({error:'Ange minst två tecken i företagsnamnet'});
   try {
-    const p=getPool();
     const digits=q.replace(/-/g,'');
     const numeric=/^\d{2,10}$/.test(digits)&&/^[\d-]+$/.test(q);
     const limit=suggest?8:100;
     if (!suggest && (industry || city || ranges.length)) {
-      const codes = !industry ? [] : Object.hasOwn(aliases,industry) ? aliases[industry] : Object.entries(industries)
-        .filter(([code,name]) => code.startsWith(industry.replace('.', '')) || name.toLocaleLowerCase('sv-SE').includes(industry))
-        .map(([code]) => code);
+      const codes = resolveIndustryCodes(industry);
       const rankByRevenue = Boolean(industry && !q);
       const needsRevenue = rankByRevenue || filtersRevenue;
       const revenueFilter = filtersRevenue ? `AND EXISTS (
@@ -65,7 +56,7 @@ module.exports = async (req,res) => {
       )` : '';
       const values = [codes,q,digits,city,!industry,limit];
       if (ranges.length) values.push(JSON.stringify(ranges));
-      const {rows} = (!industry || codes.length) ? await p.query(
+      const {rows} = (!industry || codes.length) ? await getPool().query(
         `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_companies c LEFT JOIN orgindex_company_details d USING(orgnr)
          ${needsRevenue ? `LEFT JOIN LATERAL (
            SELECT net_revenue FROM orgindex_annual_accounts
@@ -86,6 +77,7 @@ module.exports = async (req,res) => {
          ORDER BY ${rankByRevenue ? 'latest.net_revenue DESC NULLS LAST, ' : ''}c.orgnr LIMIT $6`, values) : {rows:[]};
       return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[industry,city].filter(Boolean).join(' · ')});
     }
+    const p=getPool();
     const query=numeric?
       "SELECT orgnr,name,source FROM orgindex_companies WHERE orgnr LIKE $1 || '%' AND orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$' ORDER BY orgnr LIMIT $2":
       "SELECT orgnr,name,source FROM orgindex_companies WHERE lower(name) LIKE '%' || replace(replace(replace(lower($1),'!','!!'),'%','!%'),'_','!_') || '%' ESCAPE '!' AND orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$' ORDER BY CASE WHEN lower(name)=lower($1) THEN 0 WHEN strpos(lower(name),lower($1))=1 THEN 1 ELSE 2 END,length(name),name,orgnr LIMIT $2";
