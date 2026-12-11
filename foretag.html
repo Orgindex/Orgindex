@@ -42,7 +42,37 @@
 #number{color:#173e69;font-weight:700}
 .copy-number{display:inline-grid;place-items:center;width:32px;height:32px;border:1px solid #b9cad9;border-radius:5px;background:white;color:inherit;font:inherit;cursor:pointer;vertical-align:middle}
 #copy-number-status{font-size:13px}
-</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name"></h1><p><strong id="number"></strong> <button type="button" class="copy-number" aria-label="Kopiera organisationsnumret" title="Kopiera organisationsnumret"><span aria-hidden="true">⧉</span></button> <span id="copy-number-status" role="status"></span></p></section><div class="financial-header" id="ekonomisk-utveckling">
+.company-overview{padding:18px 22px}
+.company-overview h2{margin:0 0 8px;font-size:20px}
+.contact-links[hidden]{display:none}
+.company-overview .contact-links{margin:0;gap:8px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.company-overview .contact-links a{min-height:44px;display:inline-flex;align-items:center;max-width:100%;font-weight:650}
+.company-overview .contact-links .contact-missing{font-size:14px}
+.company-overview-financial{margin-top:12px;padding-top:12px;border-top:1px solid #e1e8ef}
+.company-overview-financial h3{margin:0 0 8px;font-size:15px}
+.company-overview-financial dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px 18px;margin:0}
+.company-overview-financial dd{margin:3px 0 0;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.overview-details{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.company-profile-title{overflow-wrap:anywhere}
+#profile .company-profile-title + p{margin-block:0}
+@media(max-width:480px){.company-overview{padding:14px}.company-overview h2{font-size:18px}.company-overview-financial dd{font-size:16px}}
+</style></head><body><header><a href="/">Orgindex</a></header><main><a href="/">← Till företagssökningen</a><p id="status" role="status">Hämtar företagsuppgifter…</p><div id="profile" hidden><section class="card"><span class="tag">Företagsinformation</span><h1 id="name" class="company-profile-title"></h1><p><strong id="number"></strong> <button type="button" class="copy-number" aria-label="Kopiera organisationsnumret" title="Kopiera organisationsnumret"><span aria-hidden="true">⧉</span></button> <span id="copy-number-status" role="status"></span></p></section><section class="card company-overview" aria-labelledby="company-overview-heading">
+ <h2 id="company-overview-heading">Företaget i korthet</h2>
+ <dl class="contact-links" id="company-quick-contact">
+  <div><dt>Telefon</dt><dd id="company-contact-phone"><span class="contact-missing">Uppgift saknas</span></dd></div>
+  <div><dt>Hemsida</dt><dd id="company-contact-website"><span class="contact-missing">Uppgift saknas</span></dd></div>
+ </dl>
+ <p class="contact-source" id="company-contact-source" hidden></p>
+ <div class="company-overview-financial" id="company-overview-financial" hidden>
+  <h3 id="company-overview-period"></h3>
+  <dl>
+   <div><dt class="label">Nettoomsättning</dt><dd id="company-overview-revenue"></dd></div>
+   <div><dt class="label">Årets resultat</dt><dd id="company-overview-profit"></dd></div>
+  </dl>
+  <p class="source-note" id="company-overview-source"></p>
+  <a class="overview-details" href="#ekonomisk-utveckling">Se diagram och fler bokslutstal</a>
+ </div>
+</section><div class="financial-header" id="ekonomisk-utveckling">
  <div><h2>Ekonomisk utveckling</h2></div>
  <article class="card financial-chart" aria-labelledby="financial-chart-heading">
   <h3 id="financial-chart-heading">Omsättning och resultat</h3>
@@ -79,12 +109,13 @@
  <p class="ownership-source" id="beneficial-owners-source" hidden></p>
 </section><h2 id="contact-heading">Kontaktuppgifter</h2><section class="card" aria-labelledby="contact-heading">
  <p id="postal-address">Postadress ännu inte tillgänglig.</p>
- <dl class="contact-links" id="company-contact-details">
-  <div><dt>Telefon</dt><dd id="company-contact-phone"><span class="contact-missing">Uppgift saknas</span></dd></div>
-  <div><dt>Hemsida</dt><dd id="company-contact-website"><span class="contact-missing">Uppgift saknas</span></dd></div>
- </dl>
- <p class="contact-source" id="company-contact-source" hidden></p>
-</section></div></main><footer>© Orgindex.se</footer><script>if(new URLSearchParams(location.search).get('embed')==='1'){document.documentElement.classList.add('embedded');const report=()=>parent.postMessage({type:'orgindex-profile-size',height:document.querySelector('main').getBoundingClientRect().height},location.origin);new ResizeObserver(report).observe(document.body);addEventListener('load',report);}const financialRows=[[2016,33954,4384],[2017,35168,6536],[2018,38911,5488],[2019,40594,3357],[2020,40621,6464],[2021,43805,4110],[2022,42063,-236],[2023,40302,-3726],[2024,40272,1053],[2025,39878,1599]];function showFinancial(rows, sourceLabel, sourceUrl, latestAccount = null, resultLabel = 'Årets resultat', chartView = 'both') {
+ <dl class="contact-links" id="company-contact-details" hidden></dl>
+</section><section class="card company-structure" id="related-companies" aria-labelledby="related-companies-title" hidden>
+ <h2 id="related-companies-title">Liknande företag</h2>
+ <p class="source-note"></p>
+ <ul hidden></ul>
+ <a class="related-search" rel="nofollow"></a>
+</section></div></main><footer>© Orgindex.se</footer><script src="/related-companies.js"></script><script>if(new URLSearchParams(location.search).get('embed')==='1'){document.documentElement.classList.add('embedded');const report=()=>parent.postMessage({type:'orgindex-profile-size',height:document.querySelector('main').getBoundingClientRect().height},location.origin);new ResizeObserver(report).observe(document.body);addEventListener('load',report);}const financialRows=[[2016,33954,4384],[2017,35168,6536],[2018,38911,5488],[2019,40594,3357],[2020,40621,6464],[2021,43805,4110],[2022,42063,-236],[2023,40302,-3726],[2024,40272,1053],[2025,39878,1599]];function showFinancial(rows, sourceLabel, sourceUrl, latestAccount = null, resultLabel = 'Årets resultat', chartView = 'both') {
  const [period, revenue, profit] = rows[rows.length - 1];
  document.getElementById('latest-financial-year').textContent = 'Senaste bokslut ' + period.slice(0, 7);
  const summary = latestAccount || {
@@ -299,6 +330,31 @@
  details.append(tableScroll);
  box.append(details);
 }
+function exactOverviewAmount(value) {
+ const input = typeof value === 'string' ? value.trim()
+  : typeof value === 'number' && Number.isFinite(value) ? String(value) : '';
+ const parts = /^(-?)(\d+)(?:\.(\d+))?$/.exec(input);
+ if (!parts) return 'Uppgift saknas';
+ const fraction = (parts[3] || '').replace(/0+$/, '');
+ const integer = BigInt(parts[2]);
+ const signed = parts[1] && (integer !== 0n || fraction) ? '−' : '';
+ return signed + integer.toLocaleString('sv-SE') + (fraction ? ',' + fraction : '') + ' kr';
+}
+function showCompanyOverview(account, sourceLabel, sourceUrl) {
+ if (!account || !/^\d{4}-\d{2}-\d{2}$/.test(account.periodEnd || '')) return;
+ const end = account.periodEnd;
+ const start = /^\d{4}-\d{2}-\d{2}$/.test(account.periodStart || '') ? account.periodStart : '';
+ const heading = document.getElementById('company-overview-period');
+ heading.textContent = 'Senaste bokslut: ' + end;
+ if (start) heading.title = 'Räkenskapsperiod ' + start + '–' + end;
+ document.getElementById('company-overview-revenue').textContent = exactOverviewAmount(account.netRevenue);
+ document.getElementById('company-overview-profit').textContent = exactOverviewAmount(account.netProfit);
+ const sourceLink = document.createElement('a');
+ sourceLink.href = sourceUrl;
+ sourceLink.textContent = sourceLabel;
+ document.getElementById('company-overview-source').append('Källa: ', sourceLink, ' · Bolaget, ej koncernen · SEK');
+ document.getElementById('company-overview-financial').hidden = false;
+}
 (async()=>{const s=document.getElementById('status');const n=new URLSearchParams(location.search).get('orgnr')||'';try{if(!/^\d{6}-?\d{4}$/.test(n))throw Error('Ogiltigt organisationsnummer');const r=await fetch('/api/company?orgnr='+encodeURIComponent(n), {cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.error||'Kunde inte hämta företaget');const nr=d.orgnr.slice(0,6)+'-'+d.orgnr.slice(6);document.getElementById('name').textContent=d.name;document.getElementById('number').textContent='Organisationsnummer: '+nr;
 document.querySelector('.copy-number').addEventListener('click', async () => {
  const status = document.getElementById('copy-number-status');
@@ -331,6 +387,7 @@ const displayCity = city && city === city.toLocaleUpperCase('sv-SE')
  ? city.toLocaleLowerCase('sv-SE').replace(/(^|[ -])\p{L}/gu, letter => letter.toLocaleUpperCase('sv-SE'))
  : city;
 document.getElementById('company-city').textContent = displayCity || 'Uppgift saknas';
+window.orgindexRelated?.render(d, displayCity, document);
 const employment = d.latestEmployees;
 const employeeValue = document.getElementById('company-employees');
 const employeeNote = document.getElementById('company-employees-note');
@@ -525,6 +582,7 @@ for (const [label, value] of [
  description.textContent = value;
  item.append(term, description);
  contactDetails.append(item);
+ contactDetails.hidden = false;
 }
 const contactSources = Array.isArray(contact.sources) ? contact.sources : [];
 const validSources = contactSources.filter(source =>
@@ -558,12 +616,14 @@ const inMillions = value => {
  return Number.isFinite(amount) ? amount / 1000000 : null;
 };
 if (accounts.length) {
+ const accountsSource = 'https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/nedladdningsbarafiler.2517.html';
+ showCompanyOverview(accounts[0], 'Bolagsverket', accountsSource);
  const firstYear = Number(accounts[0].periodEnd.slice(0, 4)) - 9;
  const rows = accounts
   .filter(account => Number(account.periodEnd.slice(0, 4)) >= firstYear)
   .map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit), inMillions(account.totalAssets), inMillions(account.equity), inMillions(account.profitAfterFinancialItems)])
   .reverse();
- showFinancial(rows, 'Bolagsverket', 'https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/nedladdningsbarafiler.2517.html', accounts[0]);
+ showFinancial(rows, 'Bolagsverket', accountsSource, accounts[0]);
 } else if (d.orgnr === '5560094178') {
  showFinancial(financialRows.map(([year, revenue, profit]) => [String(year), revenue, profit]),
   'Electrolux årsredovisningar', 'https://www.electroluxgroup.com/en/annual-reports-27641/', null, 'Årets resultat');

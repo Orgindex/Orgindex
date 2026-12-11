@@ -1,6 +1,6 @@
 const { Pool } = require('pg');
 const { industries } = require('../data/sni-2025.json');
-const { resolveIndustryCodes } = require('../lib/search-industry');
+const { resolveIndustryCodes, resolveFreeTextIndustryQuery } = require('../lib/search-industry');
 const sizeRanges = {
   'revenue-1-10': ['revenue', 1000000, 10000000],
   'revenue-10-25': ['revenue', 10000000, 25000000],
@@ -40,9 +40,10 @@ module.exports = async (req,res) => {
     const digits=q.replace(/-/g,'');
     const numeric=/^\d{2,10}$/.test(digits)&&/^[\d-]+$/.test(q);
     const limit=suggest?8:100;
-    if (!suggest && (industry || city || ranges.length)) {
-      const codes = resolveIndustryCodes(industry);
-      const rankByRevenue = Boolean(industry && !q);
+    const inferred = !suggest && !industry && !numeric && q
+      ? resolveFreeTextIndustryQuery(q, city) : null;
+    const searchFiltered = async (term, name, number, codes = resolveIndustryCodes(term), exactNameOnly = false, targetCity = city) => {
+      const rankByRevenue = Boolean(term && !name);
       const needsRevenue = rankByRevenue || filtersRevenue;
       const revenueFilter = filtersRevenue ? `AND EXISTS (
         SELECT 1 FROM jsonb_to_recordset($7::jsonb) AS band(metric text, minimum numeric, maximum numeric)
@@ -54,9 +55,9 @@ module.exports = async (req,res) => {
         WHERE metric='employees' AND staff.employees >= minimum
           AND (maximum IS NULL OR staff.employees <= maximum)
       )` : '';
-      const values = [codes,q,digits,city,!industry,limit];
+      const values = [codes,name,number,targetCity,!term,limit];
       if (ranges.length) values.push(JSON.stringify(ranges));
-      const {rows} = (!industry || codes.length) ? await getPool().query(
+      const {rows} = (!term || codes.length) ? await getPool().query(
         `SELECT c.orgnr,c.name,c.source,d.sni FROM orgindex_companies c LEFT JOIN orgindex_company_details d USING(orgnr)
          ${needsRevenue ? `LEFT JOIN LATERAL (
            SELECT net_revenue FROM orgindex_annual_accounts
@@ -71,11 +72,38 @@ module.exports = async (req,res) => {
            LIMIT 1
          ) staff ON true` : ''}
          WHERE ($4='' OR lower(trim(d.city))=lower($4)) AND ($5 OR replace(d.sni,'.','')=ANY($1::text[])) AND c.orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$'
-         AND (strpos(lower(c.name),lower($2))>0 OR c.orgnr=$3)
+         AND ${exactNameOnly
+           ? "(replace(lower(c.name),'.','')=replace(lower($2),'.','') AND lower(c.name)=lower($2) AND $3::text='')"
+           : "(strpos(lower(c.name),lower($2))>0 OR c.orgnr=$3)"}
          ${revenueFilter}
          ${employeeFilter}
          ORDER BY ${rankByRevenue ? 'latest.net_revenue DESC NULLS LAST, ' : ''}c.orgnr LIMIT $6`, values) : {rows:[]};
-      return res.json({companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[industry,city].filter(Boolean).join(' · ')});
+      return {companies:rows.map(({sni,...c})=>({...c,industry:industries[(sni||'').replace('.','')]})),suggested:false,coverage:[term,targetCity].filter(Boolean).join(' · ')};
+    };
+    if (inferred) {
+      // The normalized equality opens the existing index; verify the exact name too.
+      const exact = city || ranges.length
+        ? await searchFiltered('', q, '', [], true)
+        : await getPool().query(
+          "SELECT orgnr,name,source FROM orgindex_companies WHERE replace(lower(name),'.','')=replace(lower($1),'.','') AND lower(name)=lower($1) AND orgnr ~ '^[0-9]{2}[2-9][0-9]{7}$' ORDER BY orgnr LIMIT $2",
+          [q,limit]
+        );
+      if (exact.companies?.length) return res.json(exact);
+      if (exact.rows?.length) return res.json({
+        companies:exact.rows.map(c=>({...c,industry:null})),
+        suggested:false,coverage:'Företagsregister – namn och organisationsnummer'
+      });
+      try {
+        const result = await searchFiltered(inferred.term, '', '', inferred.codes, false, inferred.city);
+        if (result.companies.length) {
+          return res.json({...result,coverage:'Bransch: '+result.coverage,inferredIndustry:inferred.term});
+        }
+      } catch (error) {
+        console.warn('Inferred industry search unavailable',error.code||error.name);
+      }
+    }
+    if (!suggest && (industry || city || ranges.length)) {
+      return res.json(await searchFiltered(industry, q, digits));
     }
     const p=getPool();
     const query=numeric?
