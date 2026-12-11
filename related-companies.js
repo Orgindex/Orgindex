@@ -91,53 +91,96 @@
  const personSafeOrgnr = /^[0-9]{2}[2-9][0-9]{7}$/;
  const safeCity = /^[\p{L}\p{M}][\p{L}\p{M} .'-]{0,59}$/u;
  const catchAll = /(?:^|[^\p{L}])(?:övrig\p{L}*|annan|annat|diverse|ospecificerad\p{L}*)(?=$|[^\p{L}])/iu;
- function getRelated(company, displayCity) {
+ const groupSize = 5; // Four suggestions even if the current company is on the shortlist.
+ const indexPath = '/related-index/v1/';
+ function normalizeCity(value) {
+  return typeof value === 'string' ? value.normalize('NFC').trim().replace(/ +/g, ' ').toLocaleLowerCase('sv-SE') : '';
+ }
+ function normalizeCode(value) {
+  return typeof value === 'string' ? value.trim().replace('.', '') : '';
+ }
+ function isUsefulIndustry(label) {
+  return typeof label === 'string' && Boolean(label.trim()) && !catchAll.test(label);
+ }
+ function shardFor(key) {
+  let hash = 2166136261;
+  for (let i = 0; i < key.length; i++) hash = Math.imul(hash ^ key.charCodeAt(i), 16777619);
+  return (hash & 255).toString(16).padStart(2, '0');
+ }
+ function selectPeers(group, ownId) {
+  const seen = new Set([ownId]);
+  const peers = [];
+  for (const candidate of Array.isArray(group) ? group : []) {
+   if (!Array.isArray(candidate)) continue;
+   const [id, name, canonical] = candidate;
+   if (typeof id !== 'string' || !personSafeOrgnr.test(id) || seen.has(id) ||
+       typeof name !== 'string' || !name.trim()) continue;
+   seen.add(id);
+   peers.push({ id, name, href: canonical === 1 ? '/bolag/' + id : '/foretag.html?orgnr=' + id });
+   if (peers.length === groupSize - 1) break;
+  }
+  return peers;
+ }
+ function getRelated(company, displayCity, groups = examples) {
   const orgnr = company?.orgnr;
-  const primary = typeof company?.sni === 'string' ? company.sni.trim().replace('.', '') : '';
-  const city = typeof displayCity === 'string' ? displayCity.trim() : '';
-  if (!personSafeOrgnr.test(orgnr) || !/^[0-9]{5}$/.test(primary) ||
+  const primary = normalizeCode(company?.sni);
+  const city = typeof displayCity === 'string' ? displayCity.normalize('NFC').trim().replace(/ +/g, ' ') : '';
+  if (typeof orgnr !== 'string' || !personSafeOrgnr.test(orgnr) || !/^[0-9]{5}$/.test(primary) ||
       primary === '00000' || !safeCity.test(city)) return null;
   const override = Object.hasOwn(secondary, orgnr) && secondary[orgnr].primary === primary ? secondary[orgnr] : null;
   const label = override?.label || (typeof company.industryName === 'string' ? company.industryName.trim() : '');
-  if (!label || catchAll.test(label)) return null;
+  if (!isUsefulIndustry(label)) return null;
   const code = override?.code || primary;
-  const group = examples[code + '|' + city.toLocaleLowerCase('sv-SE')];
-  const seen = new Set([orgnr]);
-  const peers = [];
-  for (const [id, name] of group || []) {
-   if (!personSafeOrgnr.test(id) || seen.has(id) || !name.trim()) continue;
-   seen.add(id);
-   peers.push({ id, name });
-   if (peers.length === 4) break;
-  }
+  const key = code + '|' + normalizeCity(city);
+  const group = Object.hasOwn(groups, key) ? groups[key] : [];
   const params = new URLSearchParams({ bransch: code, ort: city, liknande: orgnr });
-  return { city, label, peers, href: '/?' + params + '#sok', secondary: Boolean(override) };
+  return { key, city, label, peers: selectPeers(group, orgnr), href: '/?' + params + '#sok', secondary: Boolean(override) };
  }
- function render(company, displayCity, document) {
+ function basis(related) {
+  return (related.secondary ? 'Sekundär registrerad bransch: ' : 'Registrerad bransch: ') +
+   related.label + '. Bransch och postort kommer från SCB. Kontrollera vilka tjänster som erbjuds hos företagen.';
+ }
+ const moreLabel = peers => peers.length ? 'Sök fler företag i branschen' : 'Sök företag i branschen på samma ort';
+
+ async function render(company, displayCity, document, load = globalThis.fetch) {
   const section = document.getElementById('related-companies');
   if (!section || document.documentElement.classList.contains('embedded')) return;
   const related = getRelated(company, displayCity);
   if (!related) return;
-  const title = section.querySelector('h2');
-  title.textContent = 'Liknande företag i ' + related.city;
-  const basis = section.querySelector('p');
-  basis.textContent = (related.secondary ? 'Sekundär registrerad bransch: ' : 'Registrerad bransch: ') +
-   related.label + '. Bransch och postort kommer från SCB. Kontrollera vilka tjänster som erbjuds hos företagen.';
+  section.querySelector('h2').textContent = 'Liknande företag i ' + related.city;
+  section.querySelector('p').textContent = basis(related);
   const list = section.querySelector('ul');
-  list.hidden = related.peers.length === 0;
-  for (const { id, name } of related.peers) {
-   const item = document.createElement('li');
-   const link = document.createElement('a');
-   link.href = '/foretag.html?orgnr=' + encodeURIComponent(id);
-   link.textContent = name;
-   item.append(link);
-   list.append(item);
-  }
   const more = section.querySelector('.related-search');
   more.href = related.href;
-  more.textContent = related.peers.length ? 'Sök fler företag i branschen' : 'Sök företag i branschen på samma ort';
+  function show(peers) {
+   const items = peers.map(({ name, href }) => {
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = name;
+    item.append(link);
+    return item;
+   });
+   list.replaceChildren(...items);
+   list.hidden = !items.length;
+   more.textContent = moreLabel(peers);
+  }
+  show(related.peers);
   section.hidden = false;
+  try {
+   // One small cacheable CDN asset shared by many company pages. Never query the database here.
+   const response = await load(indexPath + shardFor(related.key) + '.json', { signal: AbortSignal.timeout(3500) });
+   if (!response.ok) return;
+   const payload = await response.json();
+   if (!payload || payload.version !== 1 || !payload.groups || typeof payload.groups !== 'object') return;
+   // An authoritative snapshot replaces pilot suggestions, including empty groups.
+   show(getRelated(company, displayCity, payload.groups).peers);
+  } catch {
+   // A missing or unavailable snapshot must not affect the rest of the company page.
+  }
  }
- if (typeof module !== 'undefined') module.exports = { getRelated, render };
+ if (typeof module !== 'undefined') module.exports = {
+  basis, getRelated, groupSize, indexPath, isUsefulIndustry, moreLabel, normalizeCity, normalizeCode, render, shardFor,
+ };
  else root.orgindexRelated = { render };
 })(typeof window !== 'undefined' ? window : null);
