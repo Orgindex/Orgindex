@@ -3,3 +3,4 @@ Disallow:
 
 Sitemap: https://www.orgindex.se/sitemap.xml
 Sitemap: https://www.orgindex.se/sitemap-bolag.xml
+Sitemap: https://www.orgindex.se/sitemap-bolag-extra.xml

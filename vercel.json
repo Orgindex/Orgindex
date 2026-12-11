@@ -34,6 +34,9 @@
           "topic": "orgindex-company-imports"
         }
       ]
+    },
+    "api/company-seo-extra.js": {
+      "includeFiles": "lib/orgindex-seo-extra-data/*.b64"
     }
   },
   "crons": [],
@@ -441,6 +444,22 @@
     {
       "source": "/bolag/:orgnr(\\d{10})",
       "destination": "/seo-company-pages/:orgnr.html"
+    },
+    {
+      "source": "/bolag/foretag/:orgnr(\\d{10})",
+      "destination": "/api/company-seo-extra?orgnr=:orgnr"
+    },
+    {
+      "source": "/sitemap-bolag-extra-1.xml",
+      "destination": "/api/company-seo-extra?part=1"
+    },
+    {
+      "source": "/sitemap-bolag-extra-2.xml",
+      "destination": "/api/company-seo-extra?part=2"
+    },
+    {
+      "source": "/sitemap-bolag-extra-3.xml",
+      "destination": "/api/company-seo-extra?part=3"
     }
   ],
   "headers": [
@@ -455,6 +474,24 @@
     },
     {
       "source": "/seo-company-pages/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/api/company-seo-extra",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/lib/orgindex-seo-extra-data/:path*",
       "headers": [
         {
           "key": "X-Robots-Tag",

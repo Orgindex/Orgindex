@@ -10,7 +10,7 @@ const { industries } = require('../data/sni-2025.json');
 const root = path.join(__dirname, '..');
 const staticFiles = [
  'index.html', 'foretag.html', 'related-companies.js', 'favicon.ico', 'favicon.svg', 'robots.txt', 'sitemap.xml',
- 'sitemap-bolag.xml',
+ 'sitemap-bolag.xml', 'sitemap-bolag-extra.xml',
 ];
 const seoFolders = ['seo-pilot-pages', 'seo-company-pages'];
 const allowedCodes = Object.keys(industries).filter(code => /^\d{5}$/.test(code) && code !== '00000' &&
