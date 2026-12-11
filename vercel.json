@@ -435,11 +435,24 @@
     {
       "source": "/bolag/5569834285",
       "destination": "/seo-pilot-pages/5569834285.html"
+    },
+    {
+      "source": "/bolag/:orgnr(\\d{10})",
+      "destination": "/seo-company-pages/:orgnr.html"
     }
   ],
   "headers": [
     {
       "source": "/seo-pilot-pages/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/seo-company-pages/:path*",
       "headers": [
         {
           "key": "X-Robots-Tag",
