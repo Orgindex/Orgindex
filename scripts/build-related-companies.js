@@ -140,7 +140,11 @@ async function writeSnapshot(output, pages, snapshot) {
    }
   }
  }
- return { groups: count, enriched, bytes: sizes.reduce((a,b) => a+b, 0), largestShard: Math.max(...sizes) };
+ const publishedProfiles = pages.size;
+ const profilesWithScb = new Set(snapshot.profiles.filter(p => typeof p.city === 'string').map(p => p.orgnr)).size;
+ const coverage = { publishedProfiles, profilesWithScb, enrichedFiles: enriched };
+ console.log('Related companies coverage ' + JSON.stringify(coverage));
+ return { groups: count, enriched, publishedProfiles, profilesWithScb, bytes: sizes.reduce((a,b) => a+b, 0), largestShard: Math.max(...sizes) };
 }
 
 async function main() {
