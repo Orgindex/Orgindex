@@ -145,7 +145,7 @@ async function writeSnapshot(output, pages, snapshot) {
 
 async function main() {
  const output = path.join(root, 'public');
- await fs.rm(path.join(output, indexPath), { recursive: true, force: true });
+ // Preserve any existing generated index until a fresh snapshot is ready.
  const pages = await copySite(root, output);
  if (!process.env.DATABASE_URL) {
   console.warn('Related companies: DATABASE_URL not configured; serving the existing pilot and search links.');
