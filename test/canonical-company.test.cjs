@@ -137,3 +137,21 @@ test('contact TTL and field-level suppression exclude older snapshots and source
   assert.equal(after.phoneUrl,null);assert.equal(after.website,null);assert.deepEqual(after.sources,[]);
  }
 });
+
+test('build refresh requests exactly two same-origin public endpoints and fails closed on identity mismatch',async ()=>{
+ const {refresh}=require('../scripts/refresh-canonical-pilot.cjs');
+ const calls=[];
+ const actual=new Date('2026-12-13T20:20Z').getTime();
+ const fetcher=async (url,options)=>{
+   const u=new URL(url); calls.push(u.href);
+   assert.equal(u.origin,'https://www.orgindex.se');
+   assert.equal(u.pathname,'/api/company');
+   assert.equal(options.redirect,'error');
+   return Response.json(fixture[0]); // Exact for Qualis, wrong legal ID for EMJO.
+ };
+ const x=await refresh(fetcher,actual);
+ assert.equal(calls.length,2);
+ assert.deepEqual(Object.keys(x.profiles),['5568257850']);
+ assert.equal(x.profiles['5568257850'].contactInfo.phoneUrl,'tel:0101234560');
+ assert.equal(Date.parse(x.contactExpiresAt)-actual,6*60*60*1000);
+});

@@ -7,3 +7,6 @@ __pycache__/
 node_modules/
 
 /public/
+
+# Preview-only public contact cache; must never enter Git history.
+/lib/orgindex-canonical-pilot/generated-preview.json*

@@ -1,6 +1,6 @@
 {
   "installCommand": "if [ \"$VERCEL_ENV\" = preview ]; then npm ci --ignore-scripts; else npm install; fi",
-  "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then DATABASE_URL= node scripts/build-related-companies.js; else node scripts/build-related-companies.js; fi",
+  "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then DATABASE_URL= node scripts/build-related-companies.js && node scripts/refresh-canonical-pilot.cjs; else node scripts/build-related-companies.js; fi",
   "outputDirectory": "public",
   "functions": {
     "api/bolagsverket-import.py": {
@@ -37,7 +37,7 @@
       ]
     },
     "api/company-canonical-pilot.js": {
-      "includeFiles": "{foretag.html,seo-pilot-pages/5568257850.html,lib/orgindex-seo-extra-data/00.b64}"
+      "includeFiles": "{foretag.html,seo-pilot-pages/5568257850.html,lib/orgindex-seo-extra-data/00.b64,lib/orgindex-canonical-pilot/generated-preview.json}"
     },
     "api/company-seo-extra.js": {
       "includeFiles": "lib/orgindex-seo-extra-data/*.b64"

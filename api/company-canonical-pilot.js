@@ -34,6 +34,20 @@ function contactFor(snapshot, now, suppression = {}) {
   };
 }
 
+let generated;
+function launchContact(id, now, suppression) {
+  if (generated === undefined) {
+    // Connector data is generated for this Preview build only and never committed.
+    try {
+      const file = readFileSync(join(__dirname,'../lib/orgindex-canonical-pilot/generated-preview.json'),'utf8');
+      generated = Buffer.byteLength(file) <= 64 * 1024 ? JSON.parse(file) : null;
+    } catch { generated = null; }
+  }
+  const record=generated?.version===1 && Object.hasOwn(generated.profiles || {},id) ? generated.profiles[id] : null;
+  if (!record) return {phone:null,phoneUrl:null,website:null,sources:[]};
+  return contactFor({...generated,profile:record}, now, suppression);
+}
+
 function readSuppression(env, id) {
   // A malformed flag fails closed for contact data; private flag contents are not reflected.
   if (!env.ORGINDEX_PILOT_CONTACT_SUPPRESSION) return {};
@@ -78,7 +92,7 @@ function handler(req, res, env = process.env, now = Date.now()) {
     const snapshot = snapshots[id], route = paths[id];
     if (snapshot.version !== 1 || snapshot.route !== route) throw Error('Unexpected snapshot');
     template ||= readFileSync(join(__dirname,'../foretag.html'),'utf8');
-    const d = {...snapshot.profile, contactInfo:contactFor(snapshot, now, readSuppression(env,id))};
+    const d = {...snapshot.profile, contactInfo:launchContact(id, now, readSuppression(env,id))};
     const related = extra.relatedPeers(id);
     const peers = related && d.sni.replace(/\./g,'') === related.sni &&
       d.city.toLocaleLowerCase('sv-SE') === related.town.toLocaleLowerCase('sv-SE') ? related.peers : [];
