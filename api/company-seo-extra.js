@@ -21,6 +21,20 @@ function load(key) {
   return cache.get(key);
 }
 
+// Small rollout: both entries have primary SNI 43.320 and postal town Lerum.
+const relatedPilot = new Map([
+  ['5569430720', ['5569296469', 'Lerum Byggservice AB']],
+  ['5569296469', ['5569430720', 'Lerum Bygg och Snickerier AB']]
+]);
+
+function relatedSection(id) {
+  const match = relatedPilot.get(id);
+  if (!match) return '';
+  const [peer, name] = match;
+  return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
+    '<p>Byggnadssnickeriarbeten · Lerum</p><ul><li><a href="' + base + peer + '">' + esc(name) + '</a></li></ul></section>';
+}
+
 function companyPage(id, [name, city, date, revenue, profit]) {
   const title = esc(name);
   const cityLabel = city ? ' · Ort: ' + esc(city) : '';
@@ -33,7 +47,7 @@ function companyPage(id, [name, city, date, revenue, profit]) {
     '<h2>Verifierat bokslut</h2><p>Räkenskapsperioden slutade <time datetime="' + date + '">' + date + '</time>.</p>' +
     '<dl><dt>Nettoomsättning</dt><dd>' + fmt.format(BigInt(revenue)) + ' kr</dd><dt>Årets resultat</dt><dd>' + fmt.format(BigInt(profit)) + ' kr</dd></dl>' +
     '<p>Källa: Bolagsverket. Uppgifterna avser bolaget, inte koncernen.</p>' +
-    '<p><a href="/foretag.html?orgnr=' + id + '">Se diagram och fler företagsuppgifter</a></p></main></body></html>';
+    '<p><a href="/foretag.html?orgnr=' + id + '">Se diagram och fler företagsuppgifter</a></p>' + relatedSection(id) + '</main></body></html>';
 }
 
 module.exports = (req, res) => {
