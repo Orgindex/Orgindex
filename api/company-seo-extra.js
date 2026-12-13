@@ -42,17 +42,23 @@ const initialPeers = new Map([
   ['5569296469', '5569430720']
 ]);
 
-function relatedSection(id) {
+function relatedPeers(id) {
   const match = relatedById.get(id);
-  if (!match) return '';
+  if (!match) return null;
   const [sni, town, all] = match;
   const offset = all.findIndex(([orgnr]) => orgnr === id);
   const preferred = initialPeers.get(id);
   const peers = [...all.slice(offset + 1), ...all.slice(0, offset)];
   const first = peers.find(([peer]) => peer === preferred);
   const chosen = first ? [first, ...peers.filter(([peer]) => peer !== preferred)] : peers;
-  const items = chosen.slice(0, 4).map(([peer, name, extra]) =>
-    '<li><a href="' + (extra ? base : '/bolag/') + peer + '">' + esc(name) + '</a></li>').join('');
+  return {sni, town, peers: chosen.slice(0, 4).map(([peer, name, extra]) => [(extra ? base : '/bolag/') + peer, name])};
+}
+
+function relatedSection(id) {
+  const match = relatedPeers(id);
+  if (!match) return '';
+  const {sni, town, peers} = match;
+  const items = peers.map(([href, name]) => '<li><a href="' + href + '">' + esc(name) + '</a></li>').join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
     '<p>' + esc(relatedLabels[sni]) + ' · ' + esc(town) + '</p><ul>' + items + '</ul></section>';
 }
@@ -104,3 +110,5 @@ module.exports = (req, res) => {
     return msg(503, 'Sidan kunde inte öppnas just nu');
   }
 };
+
+module.exports.relatedPeers = relatedPeers;
