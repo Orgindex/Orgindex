@@ -153,10 +153,12 @@
   const more = section.querySelector('.related-search');
   more.href = related.href;
   function show(peers) {
-   const items = peers.map(({ name, href }) => {
+   const items = peers.map(({ id, name }) => {
     const item = document.createElement('li');
     const link = document.createElement('a');
-    link.href = href;
+    // In the full profile, keep users in the full profile experience.
+    // The static SEO renderer still consumes getRelated() canonical links.
+    link.href = '/foretag.html?orgnr=' + encodeURIComponent(id);
     link.textContent = name;
     item.append(link);
     return item;
