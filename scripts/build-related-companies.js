@@ -147,12 +147,19 @@ async function writeSnapshot(output, pages, snapshot) {
  return { groups: count, enriched, publishedProfiles, profilesWithScb, bytes: sizes.reduce((a,b) => a+b, 0), largestShard: Math.max(...sizes) };
 }
 
+// Release #36 had 8,227 enriched files. Require 95% of that known-good coverage.
+// Adjust on purpose when the older directory is replaced, not on transient outages.
+const minProductionEnriched = Math.ceil(8_227 * 0.95);
+
 async function main() {
+ const requireSnapshot = process.env.VERCEL_ENV === 'production' ||
+  process.env.REQUIRE_RELATED_SNAPSHOT === '1';
  const output = path.join(root, 'public');
- // Preserve any existing generated index until a fresh snapshot is ready.
+ // Vercel publishes this directory only when the build exits successfully.
  const pages = await copySite(root, output);
  if (!process.env.DATABASE_URL) {
-  console.warn('Related companies: DATABASE_URL not configured; serving the existing pilot and search links.');
+  if (requireSnapshot) throw new Error('Production related-company snapshot requires DATABASE_URL');
+  console.warn('Related companies: DATABASE_URL not configured; previewing base pages only.');
   return;
  }
  const { Client } = require('pg');
@@ -162,12 +169,16 @@ async function main() {
   await client.connect();
   snapshot = await readSnapshot(client, [...pages.keys()]);
  } catch (error) {
-  console.warn('Related companies: snapshot unavailable (' + (error.code || error.name) + '); serving the existing pilot and search links.');
+  if (requireSnapshot) throw new Error('Required related-company snapshot unavailable (' + (error.code || error.name) + ')');
+  console.warn('Related companies: snapshot unavailable (' + (error.code || error.name) + '); previewing base pages only.');
   return;
  } finally {
   await client.end().catch(() => {});
  }
  const stats = await writeSnapshot(output, pages, snapshot);
+ if (requireSnapshot && stats.enriched < minProductionEnriched) {
+  throw new Error(`Related-company coverage below release floor: ${stats.enriched} < ${minProductionEnriched}`);
+ }
  console.log('Related companies snapshot ' + JSON.stringify(stats));
 }
 
