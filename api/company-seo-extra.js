@@ -21,18 +21,32 @@ function load(key) {
   return cache.get(key);
 }
 
-// Small rollout: both entries have primary SNI 43.320 and postal town Lerum.
-const relatedPilot = new Map([
-  ['5569430720', ['5569296469', 'Lerum Byggservice AB']],
-  ['5569296469', ['5569430720', 'Lerum Bygg och Snickerier AB']]
+// Verified primary SNI 43.320, postal town Lerum, and public canonical SEO URLs.
+// Keep the original pilot pair linked in both directions as the group expands.
+const lerum43320 = Object.freeze([
+  ["5564323292","Servicekompaniet i Lerum AB"],
+  ["5566184486","MATS HUS I GÖTEBORG AB"],
+  ["5568275670","Pictor & Penslarna AB"],
+  ["5569209447","Almedals Bygg AB"],
+  ["5569296469","Lerum Byggservice AB"],
+  ["5569430720","Lerum Bygg och Snickerier AB"]
+]);
+const initialPeers = new Map([
+  ['5569430720', '5569296469'],
+  ['5569296469', '5569430720']
 ]);
 
 function relatedSection(id) {
-  const match = relatedPilot.get(id);
-  if (!match) return '';
-  const [peer, name] = match;
+  const offset = lerum43320.findIndex(([orgnr]) => orgnr === id);
+  if (offset < 0) return '';
+  const preferred = initialPeers.get(id);
+  const candidates = [...lerum43320.slice(offset + 1), ...lerum43320.slice(0, offset)];
+  const first = candidates.find(([peer]) => peer === preferred);
+  const chosen = first ? [first, ...candidates.filter(([peer]) => peer !== preferred)] : candidates;
+  const items = chosen.slice(0, 4).map(([peer, name]) =>
+    '<li><a href="' + base + peer + '">' + esc(name) + '</a></li>').join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
-    '<p>Byggnadssnickeriarbeten · Lerum</p><ul><li><a href="' + base + peer + '">' + esc(name) + '</a></li></ul></section>';
+    '<p>Byggnadssnickeriarbeten · Lerum</p><ul>' + items + '</ul></section>';
 }
 
 function companyPage(id, [name, city, date, revenue, profit]) {
