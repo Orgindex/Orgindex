@@ -147,11 +147,54 @@ test('build refresh requests exactly two same-origin public endpoints and fails 
    assert.equal(u.origin,'https://www.orgindex.se');
    assert.equal(u.pathname,'/api/company');
    assert.equal(options.redirect,'error');
-   return Response.json(fixture[0]); // Exact for Qualis, wrong legal ID for EMJO.
+   return Response.json(fakeContactRaw()); // Exact for Qualis, wrong legal ID for EMJO.
  };
  const x=await refresh(fetcher,actual);
  assert.equal(calls.length,2);
  assert.deepEqual(Object.keys(x.profiles),['5568257850']);
  assert.equal(x.profiles['5568257850'].contactInfo.phoneUrl,'tel:0101234560');
  assert.equal(Date.parse(x.contactExpiresAt)-actual,6*60*60*1000);
+});
+
+const previewObservation=Date.parse('2026-12-13T20:20Z');
+const fakeContactRaw=()=>({...fixture[0],contactInfo:{...fixture[0].contactInfo,sources:[{url:'https://example.com/',name:'Example',checkedAt:'2026-12-12',fields:['phone','website']}]}});
+test('fresh fetch does not rehabilitate a bundled fallback',async ()=>{
+ const {publishedContact,refresh}=require('../scripts/refresh-canonical-pilot.cjs');
+ const raw=fakeContactRaw(), id=raw.orgnr, fallback={[id]:{phone:'old fallback'}};
+ assert.equal(publishedContact(raw,id,previewObservation,fallback),null);
+ let touched=false;
+ const x=await refresh(async url=>{
+   if(new URL(url).searchParams.get('orgnr')===id)touched=true;
+   throw Object.assign(Error('simulated store failure'),{name:'TimeoutError'});
+ },previewObservation,fallback);
+ assert.equal(touched,false);
+ assert.equal(x.version,2);
+ assert.deepEqual(Object.keys(x.profiles),[]);
+});
+test('website survives a withdrawn phone without inheriting a stale phone or source field',()=>{
+ const {publishedContact}=require('../scripts/refresh-canonical-pilot.cjs');
+ const raw=fakeContactRaw(), id=raw.orgnr;
+ raw.contactInfo.phone=null;
+ raw.contactInfo.phoneUrl=null;
+ const x=publishedContact(raw,id,previewObservation,{});
+ assert.equal(x.contactInfo.phoneUrl,null);
+ assert.equal(x.contactInfo.website,'https://example.com/');
+ assert.deepEqual(x.contactInfo.sources[0].fields,['website']);
+ assert.deepEqual(x.fieldEvidenceDate,{website:'2026-12-12'});
+ raw.contactInfo.sources[0].checkedAt='2026-10-12';
+ const stale=publishedContact(raw,id,previewObservation,{});
+ assert.equal(stale.contactInfo.website,null);
+ assert.deepEqual(stale.contactInfo.sources,[]);
+});
+test('contact expiry is exclusive and a newly evidenced build can recover',()=>{
+ const {publishedContact}=require('../scripts/refresh-canonical-pilot.cjs');
+ const raw=fakeContactRaw(), id=raw.orgnr;
+ const record=publishedContact(raw,id,previewObservation,{});
+ const end=previewObservation+6*60*60*1000;
+ const display={profile:record, observedAt:new Date(previewObservation).toISOString(), contactExpiresAt:new Date(end).toISOString()};
+ assert.ok(pilot.contactFor(display,end-1).phoneUrl);
+ assert.equal(pilot.contactFor(display,end).phoneUrl,null);
+ assert.equal(pilot.contactFor(display,end+1).website,null);
+ const next=publishedContact(raw,id,end+1,{});
+ assert.ok(pilot.contactFor({profile:next,observedAt:new Date(end).toISOString(),contactExpiresAt:new Date(end+6*60*60*1000).toISOString()},end+1).website);
 });
