@@ -21,32 +21,40 @@ function load(key) {
   return cache.get(key);
 }
 
-// Verified primary SNI 43.320, postal town Lerum, and public canonical SEO URLs.
-// Keep the original pilot pair linked in both directions as the group expands.
-const lerum43320 = Object.freeze([
-  ["5564323292","Servicekompaniet i Lerum AB"],
-  ["5566184486","MATS HUS I GÖTEBORG AB"],
-  ["5568275670","Pictor & Penslarna AB"],
-  ["5569209447","Almedals Bygg AB"],
-  ["5569296469","Lerum Byggservice AB"],
-  ["5569430720","Lerum Bygg och Snickerier AB"]
-]);
+// Bounded snapshot generated from primary SCB industry + exact postal town,
+// intersected with both published sitemap routes and checked against public canonical URLs.
+// Static SEO pages can be destinations here; their own HTML is built separately.
+const relatedLabels = Object.freeze({"43120":"Mark- och grundarbeten","43210":"Elinstallationer","43320":"Byggnadssnickeriarbeten"});
+const relatedGroups = [
+  ["43120","Gråbo",[["5566463039","ANNESJÖNS ENTREPRENAD AKTIEBOLAG",1],["5567758981","Gråbo Trädgårdstjänst Aktiebolag",1],["5593844698","Glarea AB",1],["5593937476","Greynest service AB",1]]],
+  ["43120","Lerum",[["5566781752","Entreprenadteknik i Göteborg AB",0],["5567566012","Aspenäs Entreprenad AB",1],["5591399265","Lerums Schakt AB",1],["5591542633","Öxeryds Entreprenad AB",1],["5591984710","Nicoletti Entreprenad AB",1],["5593776528","Emjo Schakt AB",1]]],
+  ["43210","Alingsås",[["5594395567","Optimus Ekonomi och elkonsult i Alingsås AB",0],["5561553370","ELEKTRO-VÄRME DAHLSTRÖM AB",1],["5591053433","Dan Karlsson el i väst AB",1],["5592938269","BEVAM EL och VA besiktningar AB",1],["5592960529","Närsbo Entreprenad AB",1],["5593543373","Eltrix AB",1]]],
+  ["43210","Göteborg",[["5592378862","Göteborgs Eltjänst AB",0],["5594187329","TS El-service AB",0],["5560986456","Elektrotekniska Belysningsbyrån i Norden AB",1],["5562090851","EL-TEAM JOHANSSON OCH BJURSTRÖM AKTIEBOLAG",1],["5563005734","Westman El i Göteborg AB",1],["5563230936","FRÖLUNDA EL & TELE AKTIEBOLAG",1],["5563353324","GÖTEBORGS EL & RÖRJOUR AKTIEBOLAG",1],["5564332756","ELCAB INSTALLATION AKTIEBOLAG",1],["5564350964","NYBERG & KARLSONS ELEKTRISKA AKTIEBOLAG",1],["5566013826","HULTMANS EL AKTIEBOLAG",1],["5566685052","SPM Väst AB",1],["5567670871","El- & Styrbolaget i Partille AB",1],["5568693344","Wikenborg & Serrano Elinstallationer AB",1],["5569548091","Ernst Rosén Bredband AB",1],["5590660733","Effektbolagen i Väst AB",1],["5590799572","Lyckholms Elektriska AB",1]]],
+  ["43210","Lerum",[["5566191044","PROTECH WEST AB",1],["5569225229","Lite Electric AB",1]]],
+  ["43320","Floda",[["5568672553","Precise Kök & Bygg AB",1],["5590457270","Vippens Bygg AB",1]]],
+  ["43320","Gråbo",[["5566788930","Martin Jendman Bygg & Inredning AB",0],["5569617409","SNP Bygg & Anläggning AB",1],["5591512461","D V E Bygg & Entreprenad i Gråbo AB",1],["5592409469","Elit Kök & Montage 82 AB",1],["5595086652","Moby Entreprenad AB",1]]],
+  ["43320","Lerum",[["5564323292","Servicekompaniet i Lerum AB",1],["5566184486","MATS HUS I GÖTEBORG AB",1],["5568275670","Pictor & Penslarna AB",1],["5569209447","Almedals Bygg AB",1],["5569296469","Lerum Byggservice AB",1],["5569430720","Lerum Bygg och Snickerier AB",1]]]
+];
+const relatedById = new Map(relatedGroups.flatMap(group => group[2]
+  .filter(([, , extra]) => extra === 1).map(([id]) => [id, group])));
 const initialPeers = new Map([
   ['5569430720', '5569296469'],
   ['5569296469', '5569430720']
 ]);
 
 function relatedSection(id) {
-  const offset = lerum43320.findIndex(([orgnr]) => orgnr === id);
-  if (offset < 0) return '';
+  const match = relatedById.get(id);
+  if (!match) return '';
+  const [sni, town, all] = match;
+  const offset = all.findIndex(([orgnr]) => orgnr === id);
   const preferred = initialPeers.get(id);
-  const candidates = [...lerum43320.slice(offset + 1), ...lerum43320.slice(0, offset)];
-  const first = candidates.find(([peer]) => peer === preferred);
-  const chosen = first ? [first, ...candidates.filter(([peer]) => peer !== preferred)] : candidates;
-  const items = chosen.slice(0, 4).map(([peer, name]) =>
-    '<li><a href="' + base + peer + '">' + esc(name) + '</a></li>').join('');
+  const peers = [...all.slice(offset + 1), ...all.slice(0, offset)];
+  const first = peers.find(([peer]) => peer === preferred);
+  const chosen = first ? [first, ...peers.filter(([peer]) => peer !== preferred)] : peers;
+  const items = chosen.slice(0, 4).map(([peer, name, extra]) =>
+    '<li><a href="' + (extra ? base : '/bolag/') + peer + '">' + esc(name) + '</a></li>').join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
-    '<p>Byggnadssnickeriarbeten · Lerum</p><ul>' + items + '</ul></section>';
+    '<p>' + esc(relatedLabels[sni]) + ' · ' + esc(town) + '</p><ul>' + items + '</ul></section>';
 }
 
 function companyPage(id, [name, city, date, revenue, profit]) {
