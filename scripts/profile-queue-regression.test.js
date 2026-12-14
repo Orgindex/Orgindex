@@ -34,3 +34,20 @@ test('contradictory duplicate href and labelled block held',()=>{
  assert.equal(parse(good+'<p>Telefon: <a href="tel:069120580">0317245428</a></p>'),null);
  assert.ok(parse('<p>Telefon: <a href="tel:069120580">0691-205 80</a></p>'));
 });
+
+test('bounded first-party contact navigation rejects unsafe and ambiguous links',()=>{
+ const {contactLinks}=require('../lib/profile-queue-source');
+ const base='https://example.se/';
+ assert.deepEqual(contactLinks('<a href="/sida/kontakta-oss">Kontakta oss</a>',base),['https://example.se/sida/kontakta-oss']);
+ assert.deepEqual(contactLinks('<a href="/en/contact"><span>Contact us</span></a>',base),['https://example.se/en/contact']);
+ assert.deepEqual(contactLinks('<a href="https://www.example.se/kontakt">Kontakt</a>',base),['https://www.example.se/kontakt']);
+ for(const href of ['https://evil.se/kontakt','//127.0.0.1/contact','http://example.se/contact','https://example.se:8443/contact','/contact?redirect=https://evil.se'])assert.deepEqual(contactLinks('<a href="'+href+'">Kontakt</a>',base),[]);
+ for(const x of ['<!--<a href="/kontakt">Kontakt</a>-->','<a data-href="/kontakt">Kontakt</a>','<a href="/one">Kontaktperson</a>','<a href="/one">Kontakt</a><a href="/two">Contact</a><a href="/three">Kundservice</a>'])assert.deepEqual(contactLinks(x,base),[]);
+});
+test('resolver uses actual contact navigation, still requires exact orgnr and caps page requests',async()=>{
+ const r={...row,website_url:'https://example.se/',website_source_url:'https://example.se/'};
+ const calls=[];const nav='<a href="/sida/kontakta-oss">Kontakta oss</a>';
+ const result=await resolveKnown(r,async u=>{calls.push(u);return u===r.website_url?nav:u.endsWith('/sida/kontakta-oss')?html:''});
+ assert.deepEqual(calls,[r.website_url,'https://example.se/sida/kontakta-oss']);assert.ok(evidence(r,result));
+ const misses=[];assert.equal(await resolveKnown(r,async u=>{misses.push(u);return u===r.website_url?nav:html.replace('556957-9757','556959-2057')}),null);assert.ok(misses.length<=4);
+});
