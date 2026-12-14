@@ -1,6 +1,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const {createHash} = require('node:crypto');
 const {readCanonicalContacts} = require('../scripts/read-canonical-contact-pilot.cjs');
 const n = Date.parse('2026-12-14T01:00Z');
 const id = '5593776528';
@@ -39,5 +40,36 @@ test('failed lookup, unexpected id and duplicate roll back, no snapshot',async()
     const db=fake(rows);
     await assert.rejects(readCanonicalContacts(db,n));
     assert.equal(db.calls.at(-1)[0],'ROLLBACK');
+  }
+});
+
+test('build adapter cannot connect outside Preview or without a configured connection', async () => {
+  const {refreshPreviewContacts} = require('../scripts/read-canonical-contact-pilot.cjs');
+  const reject = () => { throw Error('Must not connect'); };
+  assert.equal(await refreshPreviewContacts({VERCEL_ENV:'production',DATABASE_URL:'fixture'},reject,n),null);
+  assert.equal(await refreshPreviewContacts({VERCEL_ENV:'preview'},reject,n),null);
+});
+
+test('build adapter checks actual database branch before reading contacts and always closes', async () => {
+  const {refreshPreviewContacts} = require('../scripts/read-canonical-contact-pilot.cjs');
+  for (const branch of ['br-wrong', null, 'br-fixture']) {
+    const db = fake([row]), q = db.query;
+    let closed = 0;
+    db.query = async (sql,args) => {
+      if(sql.includes('current_setting')) return {rows:[{branch}]};
+      return q(sql,args);
+    };
+    db.connect = async () => {};
+    db.end = async () => { closed++; };
+    const f = refreshPreviewContacts({VERCEL_ENV:'preview',DATABASE_URL:'fixture'},opts => {
+      assert.equal(opts.connectionTimeoutMillis,4000);
+      return db;
+    },n,createHash('sha256').update('br-fixture').digest('hex'));
+    if(branch==='br-fixture') assert.equal((await f).profiles[id].contactInfo.phoneUrl,'tel:+46101234567');
+    else {
+      await assert.rejects(f,/identity mismatch/);
+      assert.equal(db.calls.some(([sql])=>sql.includes('WHERE orgnr')),false);
+    }
+    assert.equal(closed,1);
   }
 });

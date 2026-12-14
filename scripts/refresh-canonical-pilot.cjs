@@ -81,8 +81,20 @@ async function refresh(fetcher = fetch, now = Date.now(), fallback = bundledCont
   };
 }
 
+module.exports = {readProfile, refresh, publishedContact, publicationCheck};
 if (require.main === module && process.env.VERCEL_ENV === 'preview') {
-  refresh().then(async data => {
+  // Lazy import prevents the reusable contact validator from creating a module cycle.
+  const {refreshPreviewContacts} = require('./read-canonical-contact-pilot.cjs');
+  const {Client} = require('pg');
+  const start = () => refreshPreviewContacts(process.env, opts => new Client(opts)).then(data => {
+    if (data) return data;
+    throw Error('Preview database not configured');
+  }).catch(() => {
+    // Refuse to revive public-API or bundled contact data after a failed authority check.
+    console.warn('Canonical preview: authoritative contact snapshot unavailable; no contacts rendered');
+    return {version:3, profiles:{}};
+  });
+  start().then(async data => {
     await fs.writeFile(output+'.tmp',JSON.stringify(data)+'\n',{mode:0o600});
     await fs.rename(output+'.tmp',output);
     console.log('Canonical preview contact snapshots ready: '+Object.keys(data.profiles).length);
@@ -91,4 +103,3 @@ if (require.main === module && process.env.VERCEL_ENV === 'preview') {
     process.exitCode = 1;
   });
 }
-module.exports = {readProfile, refresh, publishedContact, publicationCheck};

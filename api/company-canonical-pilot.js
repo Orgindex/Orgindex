@@ -14,7 +14,7 @@ const paths = Object.freeze({
 });
 let template;
 const HOUR = 3600000;
-const publicationCheck = 'preview-no-bundled-contact-and-dated-field-source';
+const publicationCheck = 'neon-read-only-contact-v1';
 const date = value => typeof value === 'string' ? Date.parse(value) : NaN;
 
 function contactFor(snapshot, now, suppression = {}) {
@@ -44,7 +44,7 @@ function launchContact(id, now, suppression) {
       generated = Buffer.byteLength(file) <= 64 * 1024 ? JSON.parse(file) : null;
     } catch { generated = null; }
   }
-  const record=generated?.version===2 && Object.hasOwn(generated.profiles || {},id) ? generated.profiles[id] : null;
+  const record=generated?.version===3 && Object.hasOwn(generated.profiles || {},id) ? generated.profiles[id] : null;
   if (record?.publicationCheck !== publicationCheck) return {phone:null,phoneUrl:null,website:null,sources:[]};
   const dated = field => /^\d{4}-\d{2}-\d{2}$/.test(record.fieldEvidenceDate?.[field] || '');
   return contactFor({...generated,profile:record}, now, {

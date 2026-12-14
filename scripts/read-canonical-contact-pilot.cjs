@@ -1,10 +1,12 @@
 'use strict';
 
+const {createHash} = require('node:crypto');
 const {contactInfoFromRow} = require('../lib/company-contacts');
 const {publishedContact} = require('./refresh-canonical-pilot.cjs');
 const ids = Object.freeze(['5568257850', '5593776528']);
 const allowed = new Set(ids);
 const day = 864e5;
+const previewBranchFingerprint = '6ccc3aaabae6cc79c31b980938fa92a3ff1fbce457623eeb9b7bb539f142ced3';
 
 // Preview-only preflight. There is no fallback to packaged or cached contact data.
 const contactQuery = `
@@ -28,10 +30,15 @@ function evidence(row, now) {
   return {...record, publicationCheck: 'neon-read-only-contact-v1'};
 }
 
-async function readCanonicalContacts(client, now = Date.now()) {
+async function readCanonicalContacts(client, now = Date.now(), expectedBranch = null) {
   await client.query('BEGIN READ ONLY');
   try {
     await client.query("SET LOCAL statement_timeout = '4s'");
+    if (expectedBranch !== null) {
+      const identity = await client.query("SELECT current_setting('neon.branch_id', true) AS branch");
+      if (identity.rows?.length !== 1 || typeof identity.rows[0].branch !== 'string' ||
+          createHash('sha256').update(identity.rows[0].branch).digest('hex') !== expectedBranch) throw Error('Preview database identity mismatch');
+    }
     const {rows} = await client.query(contactQuery, [ids]);
     if (!Array.isArray(rows) || rows.length > ids.length) throw Error('Unexpected contact snapshot size');
     const profiles = {};
@@ -47,4 +54,15 @@ async function readCanonicalContacts(client, now = Date.now()) {
     throw error;
   }
 }
-module.exports = {readCanonicalContacts};
+async function refreshPreviewContacts(env, makeClient, now = Date.now(), expectedBranch = previewBranchFingerprint) {
+  if (env.VERCEL_ENV !== 'preview') return null;
+  if (!env.DATABASE_URL) return null;
+  const client = makeClient({connectionString:env.DATABASE_URL, connectionTimeoutMillis:4000, query_timeout:5000});
+  try {
+    await client.connect();
+    return await readCanonicalContacts(client, now, expectedBranch);
+  } finally {
+    await client.end().catch(() => {});
+  }
+}
+module.exports = {readCanonicalContacts, refreshPreviewContacts};
