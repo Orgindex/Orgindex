@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node scripts/build-related-companies.js",
+  "buildCommand": "DATABASE_URL= node scripts/build-related-companies.js",
   "outputDirectory": "public",
   "functions": {
     "api/bolagsverket-import.py": {
@@ -513,5 +513,6 @@
         }
       ]
     }
-  ]
+  ],
+  "installCommand": "npm ci --ignore-scripts"
 }
