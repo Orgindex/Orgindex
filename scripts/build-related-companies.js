@@ -90,7 +90,7 @@ function enrichSeoPage(source, profile, groups) {
  }, profile.city.toLocaleLowerCase('sv-SE').replace(/(^|[ -])\p{L}/gu, part => part.toLocaleUpperCase('sv-SE')), groups);
  if (!related?.peers.length || !source.includes('</main>')) return source;
  // This is plain HTML. Search engines do not need to fetch JavaScript to see the links.
- const list = related.peers.map(peer => `<li><a href="${html(peer.href)}">${html(peer.name)}</a></li>`).join('');
+ const list = related.peers.map(peer => `<li><a href="/foretag.html?orgnr=${html(peer.id)}">${html(peer.name)}</a></li>`).join('');
  const block = `<section aria-labelledby="related-companies-title"><h2 id="related-companies-title">Liknande företag i ${html(related.city)}</h2><p>${html(basis(related))}</p><ul>${list}</ul><p><a rel="nofollow" href="${html(related.href)}">${html(moreLabel(related.peers))}</a></p></section>`;
  return source.replace('</main>', () => block + '</main>');
 }
