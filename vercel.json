@@ -46,9 +46,32 @@
           "topic": "orgindex-profile-queue-preview"
         }
       ]
+    },
+    "api/profile-queue-continuous-preview.js": {
+      "maxDuration": 90,
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "orgindex-profile-queue-continuous-preview"
+        }
+      ]
+    },
+    "api/profile-queue-worker.js": {
+      "maxDuration": 90,
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "orgindex-profile-queue-v1"
+        }
+      ]
     }
   },
-  "crons": [],
+  "crons": [
+    {
+      "path": "/api/profile-queue-start",
+      "schedule": "*/5 * * * *"
+    }
+  ],
   "rewrites": [
     {
       "source": "/bolag/5561592048",
