@@ -6,11 +6,15 @@ const {render} = require('../lib/canonical-company.cjs');
 const extra = require('./company-seo-extra');
 const snapshots = Object.freeze({
   '5568257850': require('../lib/orgindex-canonical-pilot/5568257850.json'),
+  '5566781752': require('../lib/orgindex-canonical-pilot/5566781752.json'),
+  '5591542633': require('../lib/orgindex-canonical-pilot/5591542633.json'),
   '5593776528': require('../lib/orgindex-canonical-pilot/5593776528.json'),
 });
 const paths = Object.freeze({
   '5568257850': '/bolag/5568257850',
   '5593776528': '/bolag/foretag/5593776528',
+  '5566781752': '/bolag/5566781752',
+  '5591542633': '/bolag/foretag/5591542633',
 });
 let template;
 const HOUR = 3600000;
@@ -86,11 +90,11 @@ function handler(req, res, env = process.env, now = Date.now()) {
   // Do not change any production route in this preview branch. If invoked there,
   // serve the corresponding pre-pilot implementation without a contact snapshot.
   if (env.VERCEL_ENV !== 'preview') {
-    if (id === '5593776528') return extra({method:req.method, query:{orgnr:id}}, res);
+    if (id === '5593776528' || id === '5591542633') return extra({method:req.method, query:{orgnr:id}}, res);
     try {
       res.statusCode = 200;
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
-      return res.end(req.method === 'HEAD' ? undefined : readFileSync(join(__dirname,'../seo-pilot-pages/5568257850.html'),'utf8'));
+      return res.end(req.method === 'HEAD' ? undefined : readFileSync(join(__dirname,id === '5566781752' ? '../seo-company-pages/5566781752.html' : '../seo-pilot-pages/5568257850.html'),'utf8'));
     } catch { return end(503,'text/plain','Sidan kunde inte öppnas just nu'); }
   }
   try {
@@ -98,9 +102,10 @@ function handler(req, res, env = process.env, now = Date.now()) {
     if (snapshot.version !== 1 || snapshot.route !== route) throw Error('Unexpected snapshot');
     template ||= readFileSync(join(__dirname,'../foretag.html'),'utf8');
     const d = {...snapshot.profile, contactInfo:launchContact(id, now, readSuppression(env,id))};
-    const related = extra.relatedPeers(id);
-    const peers = related && d.sni.replace(/\./g,'') === related.sni &&
-      d.city.toLocaleLowerCase('sv-SE') === related.town.toLocaleLowerCase('sv-SE') ? related.peers : [];
+    const group = ['5593776528','5566781752','5591542633'];
+    const exact = p => p?.sni?.replace(/\./g,'') === '43120' && p?.city?.trim().toLocaleLowerCase('sv-SE') === 'lerum' && p?.annualAccounts?.some(a=>a.netRevenue != null && a.netProfit != null);
+    if (group.includes(id) && !exact(d)) throw Error('Ineligible exact-match preview');
+    const peers = group.includes(id) ? group.filter(peer=>peer!==id && exact(snapshots[peer].profile)).map(peer=>[paths[peer],snapshots[peer].profile.name]) : [];
     return end(200, 'text/html', render(template, route, d, peers).html);
   } catch(error) {
     console.error('Orgindex canonical pilot unavailable:', error.name);

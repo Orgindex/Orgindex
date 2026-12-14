@@ -1,6 +1,6 @@
 {
   "installCommand": "npm ci --ignore-scripts",
-  "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then DATABASE_URL= node scripts/build-related-companies.js && node scripts/refresh-canonical-pilot.cjs; else node scripts/build-related-companies.js; fi",
+  "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then DATABASE_URL= node scripts/build-related-companies.js && DATABASE_URL= node scripts/refresh-canonical-pilot.cjs; else node scripts/build-related-companies.js; fi",
   "outputDirectory": "public",
   "functions": {
     "api/bolagsverket-import.py": {
@@ -37,7 +37,7 @@
       ]
     },
     "api/company-canonical-pilot.js": {
-      "includeFiles": "{foretag.html,seo-pilot-pages/5568257850.html,lib/orgindex-seo-extra-data/00.b64,lib/orgindex-canonical-pilot/generated-preview.json}"
+      "includeFiles": "{foretag.html,seo-pilot-pages/5568257850.html,seo-company-pages/5566781752.html,lib/orgindex-seo-extra-data/00.b64,lib/orgindex-canonical-pilot/generated-preview.json}"
     },
     "api/company-seo-extra.js": {
       "includeFiles": "lib/orgindex-seo-extra-data/*.b64"
@@ -446,12 +446,20 @@
       "destination": "/seo-pilot-pages/5569834285.html"
     },
     {
+      "source": "/bolag/5566781752",
+      "destination": "/api/company-canonical-pilot?pilot=5566781752"
+    },
+    {
       "source": "/bolag/:orgnr(\\d{10})",
       "destination": "/seo-company-pages/:orgnr.html"
     },
     {
       "source": "/bolag/foretag/5593776528",
       "destination": "/api/company-canonical-pilot?pilot=5593776528"
+    },
+    {
+      "source": "/bolag/foretag/5591542633",
+      "destination": "/api/company-canonical-pilot?pilot=5591542633"
     },
     {
       "source": "/bolag/foretag/:orgnr(\\d{10})",

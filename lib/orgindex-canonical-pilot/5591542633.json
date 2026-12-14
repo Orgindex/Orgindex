@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "route": "/bolag/foretag/5591542633",
+  "profile": {
+    "name": "Öxeryds Entreprenad AB",
+    "orgnr": "5591542633",
+    "source": "SCB",
+    "address": "KULLERSTENSVÄGEN 26",
+    "coAddress": "",
+    "postalCode": "44392",
+    "city": "LERUM",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "2018-04-03",
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "11867655",
+        "netProfit": "717692",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "8834533",
+        "equity": "1901209"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "8551465",
+        "netProfit": "264308",
+        "profitAfterFinancialItems": "339651",
+        "totalAssets": "2851783",
+        "equity": "1183517"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "7386468",
+        "netProfit": "1989",
+        "profitAfterFinancialItems": "-180381",
+        "totalAssets": "2891054",
+        "equity": "919209"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "6422432",
+        "netProfit": "100507",
+        "profitAfterFinancialItems": "230222",
+        "totalAssets": "3026877",
+        "equity": "917221"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "5191192",
+        "netProfit": "174690",
+        "profitAfterFinancialItems": "268380",
+        "totalAssets": "2576446",
+        "equity": "816714"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "4245977",
+        "netProfit": "315911",
+        "profitAfterFinancialItems": "719195",
+        "totalAssets": "2687245",
+        "equity": "642024"
+      }
+    ],
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "employeesStatus": "missing"
+  }
+}

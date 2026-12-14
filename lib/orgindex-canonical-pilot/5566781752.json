@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "route": "/bolag/5566781752",
+  "profile": {
+    "name": "Entreprenadteknik i Göteborg AB",
+    "orgnr": "5566781752",
+    "source": "SCB",
+    "address": "BRÄNNÅS BACKE 29",
+    "coAddress": "",
+    "postalCode": "44339",
+    "city": "LERUM",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "2005-03-16",
+    "annualAccounts": [
+      {
+        "periodStart": "2025-09-01",
+        "periodEnd": "2026-08-31",
+        "netRevenue": "3841494",
+        "netProfit": "105559",
+        "profitAfterFinancialItems": "-29543",
+        "totalAssets": "5800976",
+        "equity": "3538564"
+      },
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "9412384",
+        "netProfit": "853734",
+        "profitAfterFinancialItems": "1237001",
+        "totalAssets": "8282130",
+        "equity": "4133006"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "8463390",
+        "netProfit": "-382679",
+        "profitAfterFinancialItems": "-2635190",
+        "totalAssets": "7752463",
+        "equity": "3279271"
+      }
+    ],
+    "latestEmployees": {
+      "periodStart": "2025-09-01",
+      "periodEnd": "2026-08-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "employeesStatus": "available"
+  }
+}
