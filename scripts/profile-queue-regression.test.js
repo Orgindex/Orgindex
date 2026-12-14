@@ -30,6 +30,7 @@ test('explicit switchboard text and phone link agree before accepting the page',
  for(const conflict of [
   '<a href="tel:01373330">Telefon: 0317245428</a>',
   '<p>Växel: <a href="tel:01373330">031-7245428</a></p>',
+  '<a href="tel:01373330xxx">Telefon: 0317245428</a>',
   '<p>Telefon: 031-7245428</p>',
   '<p>Växel: 031-7245428</p>'
  ]) assert.equal(parse(org+labelled+conflict),null,conflict);
