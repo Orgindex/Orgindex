@@ -20,3 +20,17 @@ test('network retry does not discard other parallel work; invalid IDs advance cu
  assert.deepEqual(r.receipts.map(x=>x.status),['retry','saved','invalid']);assert.equal(r.saved,1);assert.equal(r.cursor,'5569592058');
 });
 test('database save failure propagates for transaction rollback',async()=>{await assert.rejects(runBatch({cursor:'0000000000',pending:[]},{load:async()=>[row],resolve:async()=>parse(html),save:async()=>{throw Error('db failure')},publicRead:async()=>null,recordVerified:async()=>false}),/db failure/)});
+
+test('explicit switchboard text and phone link agree before accepting the page',()=>{
+ const org='<p>Org. 556957-9757</p>';
+ const labelled='<p><strong>Växel:</strong> <a href="tel:01373330">013-73330</a></p>';
+ assert.equal(parse(org+labelled).phone,'01373330');
+ assert.equal(parse(org+'<p>Växel: 013-73330</p>').phone,'013-73330');
+ assert.equal(parse(org+labelled+'<p>Telefon: 013-73330</p>').phone,'01373330');
+ for(const conflict of [
+  '<a href="tel:01373330">Telefon: 0317245428</a>',
+  '<p>Växel: <a href="tel:01373330">031-7245428</a></p>',
+  '<p>Telefon: 031-7245428</p>',
+  '<p>Växel: 031-7245428</p>'
+ ]) assert.equal(parse(org+labelled+conflict),null,conflict);
+});
