@@ -1,0 +1,16 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {officialComplete}=require('../lib/profile-queue-service');
+const expected={orgnr:'5563998995',phone:'+461172096',website:'https://example.se/',phone_source_url:'https://example.se/kontakt',website_source_url:'https://example.se/'};
+const a={periodStart:'2025-07-01',periodEnd:'2026-06-30',netRevenue:'1185772',netProfit:'107822'};
+const account={...a,orgnr:expected.orgnr,source:'Bolagsverket',reporting_scope:'company',currency:'SEK'};
+const p={orgnr:expected.orgnr,contactInfo:{phone:expected.phone,website:expected.website,sources:[{url:expected.phone_source_url,fields:['phone']},{url:expected.website_source_url,fields:['website']}]},annualAccounts:[a]};
+const check=(name,profile,exp,rows,want)=>test(name,()=>assert.equal(officialComplete(profile,exp,rows),want));
+check('official same period',p,expected,[account],true);
+for(const [field,value] of Object.entries({orgnr:'5562269745',source:'other',reporting_scope:'group',currency:'EUR',periodStart:'2025-01-01',periodEnd:'2025-12-31',netRevenue:'1185773',netProfit:'107823'}))check('wrong '+field,p,expected,[{...account,[field]:value}],false);
+check('missing official record',p,expected,[],false);
+check('missing phone source',{...p,contactInfo:{...p.contactInfo,sources:[p.contactInfo.sources[1]]}},expected,[account],false);
+check('wrong website source',{...p,contactInfo:{...p.contactInfo,sources:[p.contactInfo.sources[0],{url:'https://other.se/',fields:['website']}]}},expected,[account],false);
+check('outside window',{...p,annualAccounts:[a,{periodEnd:'2036-06-30'}]},expected,[account],false);
+check('zero profit',{...p,annualAccounts:[{...a,netProfit:'0'}]},expected,[{...account,netProfit:'0'}],true);
+check('negative profit',{...p,annualAccounts:[{...a,netProfit:'-123'}]},expected,[{...account,netProfit:'-123'}],true);
