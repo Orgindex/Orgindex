@@ -51,8 +51,8 @@ function relatedSection(id) {
   const peers = [...all.slice(offset + 1), ...all.slice(0, offset)];
   const first = peers.find(([peer]) => peer === preferred);
   const chosen = first ? [first, ...peers.filter(([peer]) => peer !== preferred)] : peers;
-  const items = chosen.slice(0, 4).map(([peer, name, extra]) =>
-    '<li><a href="' + (extra ? base : '/bolag/') + peer + '">' + esc(name) + '</a></li>').join('');
+  const items = chosen.slice(0, 4).map(([peer, name]) =>
+    '<li><a href="/foretag.html?orgnr=' + peer + '">' + esc(name) + '</a></li>').join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
     '<p>' + esc(relatedLabels[sni]) + ' · ' + esc(town) + '</p><ul>' + items + '</ul></section>';
 }
