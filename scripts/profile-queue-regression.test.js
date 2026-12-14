@@ -23,3 +23,14 @@ test('database save failure propagates for transaction rollback',async()=>{await
 
 // Explicit contact formats and conflicting display/URI regression cases.
 for(const [label,html,want] of [["org dot + explicit tel","<p>Org. 556534-8793</p><a href=\"tel:069120580\">Tel. 0691-205 80</a>",true],["mismatched visible vs href","<p>Organisationsnummer: 556534-8793</p><a href=\"tel:069120580\">Telefon: 0317245428</a>",false],["same normalized visible vs href","<p>Organisationsnummer: 556534-8793</p><a href=\"tel:+4669120580\">Telefon: 0691-205 80</a>",true],["standalone switchboard","<p>Org. 556534-8793</p><p>Växel: 0691-205 80</p>",true],["plain explicit mobile held","<p>Org. 556534-8793</p><p>Växel: 0701234567</p>",false],["person-labelled block held","<p>Org. 556534-8793</p><p>Anna Andersson Växel: 0691-205 80</p>",false],["two switchboards held","<p>Org. 556534-8793</p><p>Växel: 0691-205 80</p><p>Växel: 0317245428</p>",false],["conflicting general phone held","<p>Org. 556534-8793</p><p>Växel: 0691-205 80</p><p>Telefon: 0317245428</p>",false],["same general and switchboard","<p>Org. 556534-8793</p><p>Växel: 0691-205 80</p><p>Telefon: 069120580</p>",true],["wrong org held","<p>Org. 556534-9757</p><p>Växel: 0691-205 80</p>",false],["multiple org held","<p>Org. 556534-8793</p><p>Org nr 556957-9757</p><p>Växel: 0691-205 80</p>",false],["multiple links held","<p>Organisationsnummer: 556534-8793</p><a href=\"tel:069120580\">Telefon</a><a href=\"tel:0317245428\">Kontakt</a>",false],["existing explicit link","<p>Organisationsnummer: 556534-8793</p><a href=\"tel:069120580\">Telefon: 069120580</a>",true],["conflict hold","<p>Org. 556534-8793</p><p>Bolaget är nedlagd</p><p>Växel: 0691-205 80</p>",false]])test(label,()=>{const e=extract(html,'5565348793','https://example.se/kontakt','https://example.se/');assert.equal(!!(e&&!e.conflict),want)});
+
+// A duplicate correct tel link must not conceal a contradictory visible number.
+test('contradictory duplicate href and labelled block held',()=>{
+ const org='<p>Org. 556534-8793</p>';
+ const good='<a href="tel:069120580">Telefon: 0691-205 80</a>';
+ const parse=x=>extract(org+x,'5565348793','https://example.se/kontakt','https://example.se/');
+ assert.ok(parse(good));
+ assert.equal(parse(good+'<a href="tel:069120580">Telefon: 0317245428</a>'),null);
+ assert.equal(parse(good+'<p>Telefon: <a href="tel:069120580">0317245428</a></p>'),null);
+ assert.ok(parse('<p>Telefon: <a href="tel:069120580">0691-205 80</a></p>'));
+});
