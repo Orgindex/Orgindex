@@ -88,7 +88,7 @@ test('dynamic profile reads exactly one static shard, renders safe text and does
  assert.equal(page.section.hidden,false);
  assert.equal(page.els.ul.children.length,1);
  assert.equal(page.els.ul.children[0].children[0].textContent,name);
- assert.equal(page.els.ul.children[0].children[0].href,'/bolag/5569430720');
+ assert.equal(page.els.ul.children[0].children[0].href,'/foretag.html?orgnr=5569430720');
  assert.match(page.els['.related-search'].href,/ort=Lerum/);
 });
 

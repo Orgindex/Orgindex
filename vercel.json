@@ -1,5 +1,5 @@
 {
-  "installCommand": "if [ \"$VERCEL_ENV\" = preview ]; then npm ci --ignore-scripts; else npm install; fi",
+  "installCommand": "npm ci --ignore-scripts",
   "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then DATABASE_URL= node scripts/build-related-companies.js && node scripts/refresh-canonical-pilot.cjs; else node scripts/build-related-companies.js; fi",
   "outputDirectory": "public",
   "functions": {
