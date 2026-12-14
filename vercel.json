@@ -43,7 +43,7 @@
       "experimentalTriggers": [
         {
           "type": "queue/v2beta",
-          "topic": "orgindex-profile-queue-v1"
+          "topic": "orgindex-profile-queue-v2"
         }
       ]
     }
