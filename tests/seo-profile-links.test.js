@@ -58,11 +58,11 @@ test('input validation and HTML escaping', () => {
  assert.match(html,/A &lt; B &amp; &quot;C&quot;/);
 });
 
-test('all 100,148 repository sitemap URLs are unique with exact canonical route', async () => {
+test('all 100,158 repository sitemap URLs are unique with exact canonical route', async () => {
  const routes=await repositoryManifest();
- assert.equal(routes.size,100148);
+ assert.equal(routes.size,100158);
  assert.equal([...routes.values()].filter(x=>/^\/bolag\/\d{10}$/.test(x)).length,10000);
- assert.equal([...routes.values()].filter(x=>/^\/bolag\/foretag\/\d{10}$/.test(x)).length,90148);
+ assert.equal([...routes.values()].filter(x=>/^\/bolag\/foretag\/\d{10}$/.test(x)).length,90158);
  assert.equal(routes.get('5561592048'),route('5561592048'));
  assert.equal(routes.get('5569430720'),route('5569430720',true));
  assert.doesNotThrow(()=>handler.validateRelatedRoutes(routes));
