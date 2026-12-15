@@ -9502,5 +9502,986 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568587215": {
+    "orgnr": "5568587215",
+    "name": "Coach & Consulting Sverige AB",
+    "source": "SCB",
+    "address": "RUSSINGRÄND 21",
+    "coAddress": "",
+    "postalCode": "17557",
+    "city": "JÄRFÄLLA",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2011-07-05",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "354675",
+        "netProfit": "-18083",
+        "profitAfterFinancialItems": "-18083",
+        "totalAssets": "229860",
+        "equity": "159105"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "271338",
+        "netProfit": "-102559",
+        "profitAfterFinancialItems": "-102559",
+        "totalAssets": "289548",
+        "equity": "177189"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "643675",
+        "netProfit": "-226514",
+        "profitAfterFinancialItems": "-326514",
+        "totalAssets": "424074",
+        "equity": "329747"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "1121189",
+        "netProfit": "92417",
+        "profitAfterFinancialItems": "116710",
+        "totalAssets": "885417",
+        "equity": "606261"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "1072623",
+        "netProfit": "237798",
+        "profitAfterFinancialItems": "403108",
+        "totalAssets": "844826",
+        "equity": "513844"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "761678",
+        "netProfit": "137514",
+        "profitAfterFinancialItems": "175045",
+        "totalAssets": "476678",
+        "equity": "276046"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-307 02 40",
+      "phoneUrl": "tel:+46703070240",
+      "website": "https://www.coachconsulting.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.coachconsulting.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.coachconsulting.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568584725": {
+    "orgnr": "5568584725",
+    "name": "Öfverströms Bygg AB",
+    "source": "SCB",
+    "address": "ÖVRE KVARNGATAN 32",
+    "coAddress": "",
+    "postalCode": "50453",
+    "city": "BORÅS",
+    "sni": "43320",
+    "industryName": "Byggnadssnickeriarbeten",
+    "registrationDate": "2011-07-04",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolag ska bedriva byggnadsverksamhet samt äga och förvalta fast och lös egendom samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1328311",
+        "netProfit": "389670",
+        "profitAfterFinancialItems": "493541",
+        "totalAssets": "571040",
+        "equity": "304335"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2134525",
+        "netProfit": "56888",
+        "profitAfterFinancialItems": "56888",
+        "totalAssets": "187477",
+        "equity": "-85335"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1604160",
+        "netProfit": "-60919",
+        "profitAfterFinancialItems": "-60919",
+        "totalAssets": "112637",
+        "equity": "-142223"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "971782",
+        "netProfit": "488",
+        "profitAfterFinancialItems": "4928",
+        "totalAssets": "140035",
+        "equity": "-81304"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1403566",
+        "netProfit": "55905",
+        "profitAfterFinancialItems": "55905",
+        "totalAssets": "92448",
+        "equity": "-81792"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1604664",
+        "netProfit": "-36359",
+        "profitAfterFinancialItems": "-36359",
+        "totalAssets": "75644",
+        "equity": "-137697"
+      }
+    ],
+    "contactInfo": {
+      "phone": "033257498",
+      "phoneUrl": "tel:+4633257498",
+      "website": "https://www.ofverstrombygg.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.ofverstrombygg.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.ofverstrombygg.nu/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568580772": {
+    "orgnr": "5568580772",
+    "name": "FluidMind IT AB",
+    "source": "SCB",
+    "address": "SIKLÖJEVÄGEN 9",
+    "coAddress": "",
+    "postalCode": "13531",
+    "city": "TYRESÖ",
+    "sni": "62201",
+    "industryName": "Datakonsultverksamhet",
+    "registrationDate": "2011-07-01",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1621078",
+        "netProfit": "563865",
+        "profitAfterFinancialItems": "694324",
+        "totalAssets": "945256",
+        "equity": "680136"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "730447",
+        "netProfit": "-1365",
+        "profitAfterFinancialItems": "-1365",
+        "totalAssets": "302560",
+        "equity": "116271"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "423111",
+        "netProfit": "-36578",
+        "profitAfterFinancialItems": "-36578",
+        "totalAssets": "210949",
+        "equity": "117636"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "708783",
+        "netProfit": "-9357",
+        "profitAfterFinancialItems": "-9357",
+        "totalAssets": "281762",
+        "equity": "154214"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "660928",
+        "netProfit": "-15518",
+        "profitAfterFinancialItems": "-15518",
+        "totalAssets": "266842",
+        "equity": "163571"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "858376",
+        "netProfit": "1655",
+        "profitAfterFinancialItems": "2363",
+        "totalAssets": "279424",
+        "equity": "179089"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "808757",
+        "netProfit": "26728",
+        "profitAfterFinancialItems": "34319",
+        "totalAssets": "261913",
+        "equity": "207434"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0850781456",
+      "phoneUrl": "tel:+46850781456",
+      "website": "https://poolskyddspecialisten.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://poolskyddspecialisten.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://poolskyddspecialisten.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568549660": {
+    "orgnr": "5568549660",
+    "name": "Minc & Partners AB",
+    "source": "SCB",
+    "address": "ULVSUNDAVÄGEN 10",
+    "coAddress": "",
+    "postalCode": "16733",
+    "city": "BROMMA",
+    "sni": "69102",
+    "industryName": "Juridiska byråers verksamhet m.m.",
+    "registrationDate": "2011-06-07",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva juridisk och ekonomisk konsultativ rådgivning och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "912955",
+        "netProfit": "401661",
+        "profitAfterFinancialItems": "407529",
+        "totalAssets": "1277770",
+        "equity": "761185"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "575518",
+        "netProfit": "182512",
+        "profitAfterFinancialItems": "229864",
+        "totalAssets": "509333",
+        "equity": "350558"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "325774",
+        "netProfit": "50140",
+        "profitAfterFinancialItems": "84282",
+        "totalAssets": "467593",
+        "equity": "315829"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "375326",
+        "netProfit": "97615",
+        "profitAfterFinancialItems": "125886",
+        "totalAssets": "374553",
+        "equity": "265662"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "149818",
+        "netProfit": "6858",
+        "profitAfterFinancialItems": "9539",
+        "totalAssets": "221382",
+        "equity": "168047"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "110030",
+        "netProfit": "-6474",
+        "profitAfterFinancialItems": "-6474",
+        "totalAssets": "191537",
+        "equity": "161190"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0812112990",
+      "phoneUrl": "tel:+46812112990",
+      "website": "https://mincpartners.com/se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://mincpartners.com/se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://mincpartners.com/se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568535396": {
+    "orgnr": "5568535396",
+    "name": "Eurogroom AB",
+    "source": "SCB",
+    "address": "ÄNGARYDSGATAN 8 A",
+    "coAddress": "",
+    "postalCode": "57340",
+    "city": "TRANÅS",
+    "sni": "46499",
+    "industryName": "Partihandel med övriga hushållsvaror",
+    "registrationDate": "2011-05-20",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva export av reservdelar och förbrukningsmaterial inom grafisk industri, försäljning av produkter inom djurnäringen samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "4388049",
+        "netProfit": "24903",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "4911629",
+        "netProfit": "7293",
+        "profitAfterFinancialItems": "-49363",
+        "totalAssets": "2204561",
+        "equity": "691441"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "5272419",
+        "netProfit": "142163",
+        "profitAfterFinancialItems": "238366",
+        "totalAssets": "2772677",
+        "equity": "684149"
+      }
+    ],
+    "contactInfo": {
+      "phone": "014010445",
+      "phoneUrl": "tel:+4614010445",
+      "website": "https://eurogroom.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://eurogroom.se/info/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://eurogroom.se/info/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568443070": {
+    "orgnr": "5568443070",
+    "name": "Söderslätts Redovisningstjänst AB",
+    "source": "SCB",
+    "address": "KANTYXEGATAN 3",
+    "coAddress": "",
+    "postalCode": "21376",
+    "city": "MALMÖ",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2011-03-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1302449",
+        "netProfit": "289404",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "877860",
+        "equity": "483171"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1268654",
+        "netProfit": "275496",
+        "profitAfterFinancialItems": "449318",
+        "totalAssets": "761272",
+        "equity": "403768"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1245215",
+        "netProfit": "254415",
+        "profitAfterFinancialItems": "415556",
+        "totalAssets": "664550",
+        "equity": "128271"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1626569",
+        "netProfit": "307733",
+        "profitAfterFinancialItems": "388221",
+        "totalAssets": "535358",
+        "equity": "372356"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1311808",
+        "netProfit": "202060",
+        "profitAfterFinancialItems": "254482",
+        "totalAssets": "517760",
+        "equity": "264623"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1182105",
+        "netProfit": "204409",
+        "profitAfterFinancialItems": "260521",
+        "totalAssets": "378845",
+        "equity": "142563"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "591809",
+        "netProfit": "217724",
+        "profitAfterFinancialItems": "217724",
+        "totalAssets": "133466",
+        "equity": "38154"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0736922421",
+      "phoneUrl": "tel:+46736922421",
+      "website": "https://xn--sderslttsredovisningstjnst-lhcr21c.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://xn--sderslttsredovisningstjnst-lhcr21c.se/kontakta-oss/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://xn--sderslttsredovisningstjnst-lhcr21c.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568409246": {
+    "orgnr": "5568409246",
+    "name": "Sunbirdie AB",
+    "source": "SCB",
+    "address": "BOX 7557",
+    "coAddress": "",
+    "postalCode": "10393",
+    "city": "STOCKHOLM",
+    "sni": "79900",
+    "industryName": "Turist- och bokningsverksamhet",
+    "registrationDate": "2011-02-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-07-01",
+      "periodEnd": "2024-06-30",
+      "count": "2.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "7771932",
+        "netProfit": "-3515790",
+        "profitAfterFinancialItems": "-3515790",
+        "totalAssets": "1108217",
+        "equity": "-5662648"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "9588877",
+        "netProfit": "-232709",
+        "profitAfterFinancialItems": "-232709",
+        "totalAssets": "3290293",
+        "equity": "-2146858"
+      }
+    ],
+    "contactInfo": {
+      "phone": "084580000",
+      "phoneUrl": "tel:+4684580000",
+      "website": "https://www.sunbirdie.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.sunbirdie.se/om-sunbirdie/impressum-se",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.sunbirdie.se/om-sunbirdie/impressum-se",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568383680": {
+    "orgnr": "5568383680",
+    "name": "Friare Liv AB",
+    "source": "SCB",
+    "address": "MJÖSJÖLIDVÄGEN 477",
+    "coAddress": "",
+    "postalCode": "94640",
+    "city": "SVENSBYN",
+    "sni": "85599",
+    "industryName": "Annan övrig utbildning",
+    "registrationDate": "2011-01-14",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva kursverksamhet i personlig utveckling, medling, samt bedriva förlagsverksamhet och bokhandel. Bolaget ska också bedriva utveckling av litteratur och pedagogiska hjälpmedel samt därmed förenlig verksamhet. Utöver detta ska bolaget också bedriva fastighetsförvaltning samt kapitalplacering.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2412106",
+        "netProfit": "34499",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2861793",
+        "netProfit": "-97870",
+        "profitAfterFinancialItems": "-157050",
+        "totalAssets": "1389179",
+        "equity": "601010"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2589689",
+        "netProfit": "175222",
+        "profitAfterFinancialItems": "201500",
+        "totalAssets": "1379314",
+        "equity": "798880"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "3071731",
+        "netProfit": "74918",
+        "profitAfterFinancialItems": "77022",
+        "totalAssets": "1870548",
+        "equity": "1098658"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2802563",
+        "netProfit": "200686",
+        "profitAfterFinancialItems": "283805",
+        "totalAssets": "2245714",
+        "equity": "1523740"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "3291980",
+        "netProfit": "838690",
+        "profitAfterFinancialItems": "1063655",
+        "totalAssets": "2375020",
+        "equity": "1723055"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0911241144",
+      "phoneUrl": "tel:+46911241144",
+      "website": "https://www.friareliv.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.friareliv.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.friareliv.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568317050": {
+    "orgnr": "5568317050",
+    "name": "Svensk Hemslöjd AB",
+    "source": "SCB",
+    "address": "NORRLANDSGATAN 20",
+    "coAddress": "",
+    "postalCode": "11143",
+    "city": "STOCKHOLM",
+    "sni": "47789",
+    "industryName": "Övrig specialiserad detaljhandel",
+    "registrationDate": "2010-12-10",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är försäljning och utställningsverksamhet av hemslöjd, konsthantverk och slöjdnära produkter och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "8730051",
+        "netProfit": "139232",
+        "profitAfterFinancialItems": "257217",
+        "totalAssets": "3815889",
+        "equity": "2152755"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "8459203",
+        "netProfit": "50067",
+        "profitAfterFinancialItems": "92960",
+        "totalAssets": "3588945",
+        "equity": "2013523"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08232115",
+      "phoneUrl": "tel:+468232115",
+      "website": "https://svenskhemslojd.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://svenskhemslojd.com/about/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://svenskhemslojd.com/about/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568199755": {
+    "orgnr": "5568199755",
+    "name": "LCA Redovisning AB",
+    "source": "SCB",
+    "address": "BOX 86",
+    "coAddress": "",
+    "postalCode": "24724",
+    "city": "DALBY",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2010-09-28",
+    "employeesStatus": "available",
+    "businessDescription": "Konsultverksamhet inom redovisning, beskattning och bokslut samt därmed förenlig verksamhet",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "880811",
+        "netProfit": "57149",
+        "profitAfterFinancialItems": "92877",
+        "totalAssets": "600304",
+        "equity": "361703"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "840802",
+        "netProfit": "46121",
+        "profitAfterFinancialItems": "78606",
+        "totalAssets": "547112",
+        "equity": "379555"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "734169",
+        "netProfit": "26738",
+        "profitAfterFinancialItems": "39541",
+        "totalAssets": "567469",
+        "equity": "333433"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "679007",
+        "netProfit": "29965",
+        "profitAfterFinancialItems": "51507",
+        "totalAssets": "506278",
+        "equity": "381695"
+      }
+    ],
+    "contactInfo": {
+      "phone": "046200101",
+      "phoneUrl": "tel:+4646200101",
+      "website": "https://www.lcaredovisning.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.lcaredovisning.se/kontakt.html",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.lcaredovisning.se/kontakt.html",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
