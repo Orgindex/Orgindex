@@ -13,8 +13,8 @@ function request(query,method='GET'){
  const res={set statusCode(v){result.status=v},setHeader(k,v){result.headers[k.toLowerCase()]=v},end(v){result.body=v}};
  handler({method,query},res);return result;
 }
-test('exactly 98 verified snapshots, matched sitemap, all public routes render',()=>{
- assert.equal(ready.ids.length,98);
+test('exactly 108 verified snapshots, matched sitemap, all public routes render',()=>{
+ assert.equal(ready.ids.length,108);
  const r=request({ready:'1'});
  assert.equal(r.status,200);assert.equal(r.headers['x-robots-tag'],undefined);
  assert.match(r.headers['cache-control'],/s-maxage=86400/);
