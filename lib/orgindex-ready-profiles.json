@@ -20750,6 +20750,33 @@
     },
     "annualAccounts": [
       {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "779881",
+        "netProfit": "659",
+        "profitAfterFinancialItems": "-58246",
+        "totalAssets": "1245634",
+        "equity": "570044"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "504470",
+        "netProfit": "119694",
+        "profitAfterFinancialItems": "201201",
+        "totalAssets": "811556",
+        "equity": "569385"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "461232",
+        "netProfit": "81833",
+        "profitAfterFinancialItems": "133613",
+        "totalAssets": "770548",
+        "equity": "449691"
+      },
+      {
         "periodStart": "2022-01-01",
         "periodEnd": "2022-12-31",
         "netRevenue": "476387",
@@ -20766,6 +20793,15 @@
         "profitAfterFinancialItems": "189812",
         "totalAssets": "556845",
         "equity": "308265"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "483582",
+        "netProfit": "80430",
+        "profitAfterFinancialItems": "102628",
+        "totalAssets": "361083",
+        "equity": "193292"
       }
     ],
     "contactInfo": {
