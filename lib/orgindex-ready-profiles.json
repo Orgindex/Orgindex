@@ -18550,5 +18550,887 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568925944": {
+    "orgnr": "5568925944",
+    "name": "Bygg & Svets Hjo AB",
+    "source": "SCB",
+    "address": "GULDKROKSGATAN 2",
+    "coAddress": "",
+    "postalCode": "54431",
+    "city": "HJO",
+    "sni": "41000",
+    "industryName": "Byggande av bostadshus och andra byggnader",
+    "registrationDate": "2012-05-08",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2024-08-31",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "15036462",
+        "netProfit": "206243",
+        "profitAfterFinancialItems": "274803",
+        "totalAssets": "2674826",
+        "equity": "592270"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "11946954",
+        "netProfit": "104221",
+        "profitAfterFinancialItems": "104221",
+        "totalAssets": "1755137",
+        "equity": "471790"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "9120959",
+        "netProfit": "16598",
+        "profitAfterFinancialItems": "-148577",
+        "totalAssets": "1944550",
+        "equity": "430069"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "6924843",
+        "netProfit": "475825",
+        "profitAfterFinancialItems": "846786",
+        "totalAssets": "2124630",
+        "equity": "663472"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-375 75 59",
+      "phoneUrl": "tel:+46703757559",
+      "website": "https://www.byggsvetshjo.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.byggsvetshjo.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.byggsvetshjo.se/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5592555758": {
+    "orgnr": "5592555758",
+    "name": "Budgethost AB",
+    "source": "SCB",
+    "address": "HULTA 6535",
+    "coAddress": "",
+    "postalCode": "24295",
+    "city": "HÖRBY",
+    "sni": "62201",
+    "industryName": "Datakonsultverksamhet",
+    "registrationDate": "2020-05-12",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1094870",
+        "netProfit": "28589",
+        "profitAfterFinancialItems": "28589",
+        "totalAssets": "134600",
+        "equity": "-26051"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1377430",
+        "netProfit": "-5582",
+        "profitAfterFinancialItems": "-5582",
+        "totalAssets": "170877",
+        "equity": "-54640"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1185505",
+        "netProfit": "-83390",
+        "profitAfterFinancialItems": "-83390",
+        "totalAssets": "97698",
+        "equity": "-49058"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "944675",
+        "netProfit": "31549",
+        "profitAfterFinancialItems": "31549",
+        "totalAssets": "105780",
+        "equity": "34332"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1037064",
+        "netProfit": "-73698",
+        "profitAfterFinancialItems": "-73698",
+        "totalAssets": "107021",
+        "equity": "2784"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0415300060",
+      "phoneUrl": "tel:+46415300060",
+      "website": "https://budgethost.io/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://budgethost.io/privacy-policy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://budgethost.io/privacy-policy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5590425665": {
+    "orgnr": "5590425665",
+    "name": "BRT Lekplatsbesiktningar AB",
+    "source": "SCB",
+    "address": "LINVÄGEN 49",
+    "coAddress": "",
+    "postalCode": "75752",
+    "city": "UPPSALA",
+    "sni": "71121",
+    "industryName": "Teknisk konsultverksamhet inom bygg- och anläggningsteknik",
+    "registrationDate": "2015-12-17",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1401241",
+        "netProfit": "1034681",
+        "profitAfterFinancialItems": "1303094",
+        "totalAssets": "1751278",
+        "equity": "1364570"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1332722",
+        "netProfit": "982889",
+        "profitAfterFinancialItems": "1235706",
+        "totalAssets": "1643142",
+        "equity": "1229889"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1736493",
+        "netProfit": "1314355",
+        "profitAfterFinancialItems": "1654638",
+        "totalAssets": "2010483",
+        "equity": "1447000"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1439457",
+        "netProfit": "1057316",
+        "profitAfterFinancialItems": "1331790",
+        "totalAssets": "3428993",
+        "equity": "2932645"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1372961",
+        "netProfit": "1003633",
+        "profitAfterFinancialItems": "1264045",
+        "totalAssets": "2691336",
+        "equity": "2235329"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "935009",
+        "netProfit": "692848",
+        "profitAfterFinancialItems": "881540",
+        "totalAssets": "1825281",
+        "equity": "1431696"
+      }
+    ],
+    "contactInfo": {
+      "phone": "018104110",
+      "phoneUrl": "tel:+4618104110",
+      "website": "https://brtlekplatsbesiktningar.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://brtlekplatsbesiktningar.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://brtlekplatsbesiktningar.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-08",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567551402": {
+    "orgnr": "5567551402",
+    "name": "Brottmålsadvokaterna i Stockholm AB",
+    "source": "SCB",
+    "address": "FLEMINGGATAN 68",
+    "coAddress": "",
+    "postalCode": "11245",
+    "city": "STOCKHOLM",
+    "sni": "69101",
+    "industryName": "Advokatbyråverksamhet",
+    "registrationDate": "2008-04-03",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är uteslutande att driva advokatverksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1013081",
+        "netProfit": "520820",
+        "profitAfterFinancialItems": "659944",
+        "totalAssets": "1246990",
+        "equity": "959932"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "920744",
+        "netProfit": "407751",
+        "profitAfterFinancialItems": "516685",
+        "totalAssets": "1048175",
+        "equity": "839112"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1621426",
+        "netProfit": "354925",
+        "profitAfterFinancialItems": "401874",
+        "totalAssets": "861234",
+        "equity": "581361"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2204666",
+        "netProfit": "-122338",
+        "profitAfterFinancialItems": "-122338",
+        "totalAssets": "1087405",
+        "equity": "926436"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2303521",
+        "netProfit": "-73922",
+        "profitAfterFinancialItems": "-73922",
+        "totalAssets": "1359654",
+        "equity": "1048774"
+      }
+    ],
+    "contactInfo": {
+      "phone": "086505400",
+      "phoneUrl": "tel:+4686505400",
+      "website": "https://www.brottmalsadvokaterna.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.brottmalsadvokaterna.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.brottmalsadvokaterna.se/kontakta-oss/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-08",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568512494": {
+    "orgnr": "5568512494",
+    "name": "Boxmedia AB",
+    "source": "SCB",
+    "address": "SÖDER MÄLARSTRAND 21",
+    "coAddress": "",
+    "postalCode": "11820",
+    "city": "STOCKHOLM",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2011-05-02",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1696695",
+        "netProfit": "342098",
+        "profitAfterFinancialItems": "342098",
+        "totalAssets": "1596860",
+        "equity": "420048"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1574097",
+        "netProfit": "-27027",
+        "profitAfterFinancialItems": "-27027",
+        "totalAssets": "1251172",
+        "equity": "77949"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0851517554",
+      "phoneUrl": "tel:+46851517554",
+      "website": "https://boxmedia.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://boxmedia.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://boxmedia.se/kontakt/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-08",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569494031": {
+    "orgnr": "5569494031",
+    "name": "Botkyrka Lås & Säkerhetsmontage AB",
+    "source": "SCB",
+    "address": "VICTORIAVÄGEN 32",
+    "coAddress": "",
+    "postalCode": "14761",
+    "city": "UTTRAN",
+    "sni": "43240",
+    "industryName": "Andra bygginstallationer",
+    "registrationDate": "2013-11-19",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva montering och försäljning företrädesvis av mekaniska och elektriska lås, larm, gallergrindar och passersystem, renovering och ombyggnad företrädesvis av dörrar och fönster samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-12-01",
+      "periodEnd": "2025-11-30",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-12-01",
+        "periodEnd": "2025-11-30",
+        "netRevenue": "6692475",
+        "netProfit": "-103335",
+        "profitAfterFinancialItems": "-103335",
+        "totalAssets": "2578988",
+        "equity": "940138"
+      },
+      {
+        "periodStart": "2023-12-01",
+        "periodEnd": "2024-11-30",
+        "netRevenue": "6913634",
+        "netProfit": "197751",
+        "profitAfterFinancialItems": "251741",
+        "totalAssets": "2500361",
+        "equity": "1543473"
+      },
+      {
+        "periodStart": "2022-12-01",
+        "periodEnd": "2023-11-30",
+        "netRevenue": "7082192",
+        "netProfit": "512437",
+        "profitAfterFinancialItems": "646689",
+        "totalAssets": "2783324",
+        "equity": "1565723"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-530 361 75",
+      "phoneUrl": "tel:+46853036175",
+      "website": "https://botkyrkalas.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://botkyrkalas.se/kontakt",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://botkyrkalas.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-08",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568762412": {
+    "orgnr": "5568762412",
+    "name": "Björns Svets & Smide i Västerås AB",
+    "source": "SCB",
+    "address": "SEVALLA SMEDJA",
+    "coAddress": "",
+    "postalCode": "72595",
+    "city": "VÄSTERÅS",
+    "sni": "25530",
+    "industryName": "Metallegoarbeten",
+    "registrationDate": "2011-12-14",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är tillverkning, reparation och försäljning av svets, plåt och smidesarbeten till industri, åkeri samt privatpersoner och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "2493764",
+        "netProfit": "239135",
+        "profitAfterFinancialItems": "288449",
+        "totalAssets": "1187409",
+        "equity": "816820"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "2368890",
+        "netProfit": "324816",
+        "profitAfterFinancialItems": "420084",
+        "totalAssets": "1127942",
+        "equity": "827684"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "2225955",
+        "netProfit": "368598",
+        "profitAfterFinancialItems": "373042",
+        "totalAssets": "1225503",
+        "equity": "752868"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "2361746",
+        "netProfit": "329915",
+        "profitAfterFinancialItems": "407516",
+        "totalAssets": "997166",
+        "equity": "509270"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "1760186",
+        "netProfit": "90613",
+        "profitAfterFinancialItems": "81825",
+        "totalAssets": "744887",
+        "equity": "279355"
+      }
+    ],
+    "contactInfo": {
+      "phone": "02162009",
+      "phoneUrl": "tel:+462162009",
+      "website": "https://www.bjornssvetsosmide.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.bjornssvetsosmide.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.bjornssvetsosmide.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-07",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5592521040": {
+    "orgnr": "5592521040",
+    "name": "Bilparken i Karlstad AB",
+    "source": "SCB",
+    "address": "HEDJÄMNAN 6",
+    "coAddress": "",
+    "postalCode": "65460",
+    "city": "KARLSTAD",
+    "sni": "47811",
+    "industryName": "Detaljhandel med personbilar och lätta motorfordon",
+    "registrationDate": "2020-04-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2022-07-01",
+      "periodEnd": "2023-06-30",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "38675790",
+        "netProfit": "253500",
+        "profitAfterFinancialItems": "320620",
+        "totalAssets": "4277582",
+        "equity": "824859"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "39753624",
+        "netProfit": "160476",
+        "profitAfterFinancialItems": "202751",
+        "totalAssets": "5824209",
+        "equity": "507847"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0544000110",
+      "phoneUrl": "tel:+46544000110",
+      "website": "https://bilparken.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://bilparken.nu/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://bilparken.nu/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569390205": {
+    "orgnr": "5569390205",
+    "name": "BF Bilar Åkarp AB",
+    "source": "SCB",
+    "address": "ALNARPSVÄGEN 52",
+    "coAddress": "",
+    "postalCode": "23253",
+    "city": "ÅKARP",
+    "sni": "47811",
+    "industryName": "Detaljhandel med personbilar och lätta motorfordon",
+    "registrationDate": "2013-08-13",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "28813572",
+        "netProfit": "47058",
+        "profitAfterFinancialItems": "-500667",
+        "totalAssets": "10936557",
+        "equity": "4130036"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "32610446",
+        "netProfit": "150579",
+        "profitAfterFinancialItems": "-194300",
+        "totalAssets": "11570602",
+        "equity": "4082979"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "36970442",
+        "netProfit": "406149",
+        "profitAfterFinancialItems": "64249",
+        "totalAssets": "12442886",
+        "equity": "3932400"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "40901071",
+        "netProfit": "1426811",
+        "profitAfterFinancialItems": "1561462",
+        "totalAssets": "12331217",
+        "equity": "3826250"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040461080",
+      "phoneUrl": "tel:+4640461080",
+      "website": "https://bfbilar.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://bfbilar.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://bfbilar.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5593890931": {
+    "orgnr": "5593890931",
+    "name": "Betryggande Försäkringar i Sverige AB",
+    "source": "SCB",
+    "address": "HYLLIE VATTENPARKSGATA 12",
+    "coAddress": "",
+    "postalCode": "21532",
+    "city": "MALMÖ",
+    "sni": "66220",
+    "industryName": "Verksamhet utförd av försäkringsombud och försäkringsmäklare",
+    "registrationDate": "2022-07-11",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "808560",
+        "netProfit": "116236",
+        "profitAfterFinancialItems": "210418",
+        "totalAssets": "2958344",
+        "equity": "176382"
+      },
+      {
+        "periodStart": "2022-07-11",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "569131",
+        "netProfit": "35146",
+        "profitAfterFinancialItems": "59426",
+        "totalAssets": "2004553",
+        "equity": "60146"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0103300440",
+      "phoneUrl": "tel:+46103300440",
+      "website": "https://www.betryggande.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.betryggande.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.betryggande.se/gdpr/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
