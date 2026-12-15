@@ -21166,5 +21166,207 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5569287047": {
+    "orgnr": "5569287047",
+    "name": "261 Ekonomi AB",
+    "source": "SCB",
+    "address": "KUSKAHUSGRÄNDEN 1",
+    "coAddress": "",
+    "postalCode": "26142",
+    "city": "LANDSKRONA",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2013-04-12",
+    "employeesStatus": "available",
+    "businessDescription": "Redovisningsbyrå med konsultverksamhet inom den ekonomiadministrativa branschen.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2006485",
+        "netProfit": "246819",
+        "profitAfterFinancialItems": "315579",
+        "totalAssets": "879964",
+        "equity": "341820"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1909944",
+        "netProfit": "220343",
+        "profitAfterFinancialItems": "391106",
+        "totalAssets": "840941",
+        "equity": "315001"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1389980",
+        "netProfit": "239307",
+        "profitAfterFinancialItems": "260529",
+        "totalAssets": "635637",
+        "equity": "314658"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1420933",
+        "netProfit": "166196",
+        "profitAfterFinancialItems": "180280",
+        "totalAssets": "539881",
+        "equity": "235351"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1209758",
+        "netProfit": "154946",
+        "profitAfterFinancialItems": "260729",
+        "totalAssets": "601191",
+        "equity": "269155"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1182582",
+        "netProfit": "111316",
+        "profitAfterFinancialItems": "188204",
+        "totalAssets": "438153",
+        "equity": "194209"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1113768",
+        "netProfit": "70738",
+        "profitAfterFinancialItems": "120304",
+        "totalAssets": "335153",
+        "equity": "142893"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0418-502 61",
+      "phoneUrl": "tel:+4641850261",
+      "website": "https://www.261ekonomi.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.261ekonomi.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566841465": {
+    "orgnr": "5566841465",
+    "name": "377 Sport AB",
+    "source": "SCB",
+    "address": "UPPKÖPARVÄGEN 5  3TR",
+    "coAddress": "",
+    "postalCode": "12044",
+    "city": "ÅRSTA",
+    "sni": "46420",
+    "industryName": "Partihandel med kläder och skodon",
+    "registrationDate": "2005-07-26",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva försäljning genom att skapa och producera textil samt profil produkter för supporterföreningar, sport och idrottsklubbar och företag samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Allabolag"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "17106000",
+        "netProfit": "-230000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "14658124",
+        "netProfit": "-925635",
+        "profitAfterFinancialItems": "-917135",
+        "totalAssets": "15138274",
+        "equity": "3131306"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "17300000",
+        "netProfit": "-1399000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "19622000",
+        "netProfit": "-583000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "29253000",
+        "netProfit": "-2326000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-658 53 77",
+      "phoneUrl": "tel:+4686585377",
+      "website": "https://377.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://377.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
