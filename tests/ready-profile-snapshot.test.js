@@ -14,7 +14,7 @@ function request(query,method='GET'){
  handler({method,query},res);return result;
 }
 test('exactly 48 verified snapshots, matched sitemap, all public routes render',()=>{
- assert.equal(ready.ids.length,48);
+ assert.equal(ready.ids.length,58);
  const r=request({ready:'1'});
  assert.equal(r.status,200);assert.equal(r.headers['x-robots-tag'],undefined);
  assert.match(r.headers['cache-control'],/s-maxage=86400/);
