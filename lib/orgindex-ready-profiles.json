@@ -17704,5 +17704,851 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5562918044": {
+    "orgnr": "5562918044",
+    "name": "MILA ÅKERI AKTIEBOLAG",
+    "source": "SCB",
+    "address": "MAGISTERVÄGEN 19",
+    "coAddress": "",
+    "postalCode": "45177",
+    "city": "UDDEVALLA",
+    "sni": "49410",
+    "industryName": "Vägtransport, godstrafik",
+    "registrationDate": "1987-01-27",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva åkerirörelse och handel med begagnade fordon samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2022-09-01",
+      "periodEnd": "2023-08-31",
+      "count": "39",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "98360850",
+        "netProfit": "4248789",
+        "profitAfterFinancialItems": "6578527",
+        "totalAssets": "49971417",
+        "equity": "22818696"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "90966491",
+        "netProfit": "2884641",
+        "profitAfterFinancialItems": "4772406",
+        "totalAssets": "48739757",
+        "equity": "19569907"
+      }
+    ],
+    "contactInfo": {
+      "phone": "052215860",
+      "phoneUrl": "tel:+4652215860",
+      "website": "https://milaakeri.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://milaakeri.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://milaakeri.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562834464": {
+    "orgnr": "5562834464",
+    "name": "Tryckhuset i Stenungsund Aktiebolag",
+    "source": "SCB",
+    "address": "MUNKERÖDSVÄGEN 12",
+    "coAddress": "",
+    "postalCode": "44432",
+    "city": "STENUNGSUND",
+    "sni": "18122",
+    "industryName": "Tryckning av böcker och övriga trycksaker",
+    "registrationDate": "1986-09-12",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva screentryckeri, förädling och försäljning av reklam och reklamprodukter, handel och förvaltning av värdepapper och fastigheter samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "22",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "32169721",
+        "netProfit": "88524",
+        "profitAfterFinancialItems": "3836624",
+        "totalAssets": "14145007",
+        "equity": "5117372"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "34328362",
+        "netProfit": "3642",
+        "profitAfterFinancialItems": "4333357",
+        "totalAssets": "12814547",
+        "equity": "5028848"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0303770277",
+      "phoneUrl": "tel:+46303770277",
+      "website": "https://tryckhusetab.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://tryckhusetab.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://tryckhusetab.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562693712": {
+    "orgnr": "5562693712",
+    "name": "Byggvän Aktiebolag",
+    "source": "SCB",
+    "address": "TRÅDVÄGEN 8",
+    "coAddress": "",
+    "postalCode": "83152",
+    "city": "ÖSTERSUND",
+    "sni": "43999",
+    "industryName": "Annan övrig specialiserad bygg- och anläggningsverksamhet",
+    "registrationDate": "1986-01-14",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "8",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "18993424",
+        "netProfit": "162437",
+        "profitAfterFinancialItems": "598232",
+        "totalAssets": "19084003",
+        "equity": "3060503"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "16842094",
+        "netProfit": "560909",
+        "profitAfterFinancialItems": "759384",
+        "totalAssets": "15499130",
+        "equity": "2898066"
+      }
+    ],
+    "contactInfo": {
+      "phone": "063183222",
+      "phoneUrl": "tel:+4663183222",
+      "website": "https://byggvan.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://byggvan.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://byggvan.nu/om-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562471903": {
+    "orgnr": "5562471903",
+    "name": "RACKETHALLEN PÅ HAMMARÖ AKTIEBOLAG",
+    "source": "SCB",
+    "address": "HANTVERKSVÄGEN 12",
+    "coAddress": "",
+    "postalCode": "66334",
+    "city": "SKOGHALL",
+    "sni": "93119",
+    "industryName": "Drift av sporthallar, idrottsplatser och andra sportanläggningar",
+    "registrationDate": "1984-09-06",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva uthyrning av idrottslokaler, uthyrning av lokaler och utrustning för styrketräning samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1116364",
+        "netProfit": "99582",
+        "profitAfterFinancialItems": "145512",
+        "totalAssets": "3075752",
+        "equity": "2544410"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1118694",
+        "netProfit": "51725",
+        "profitAfterFinancialItems": "53997",
+        "totalAssets": "2928222",
+        "equity": "2444828"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1178355",
+        "netProfit": "233159",
+        "profitAfterFinancialItems": "231153",
+        "totalAssets": "2772045",
+        "equity": "2393104"
+      }
+    ],
+    "contactInfo": {
+      "phone": "054510250",
+      "phoneUrl": "tel:+4654510250",
+      "website": "https://www.rackethallenhammaro.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.rackethallenhammaro.se/Kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.rackethallenhammaro.se/Kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562257096": {
+    "orgnr": "5562257096",
+    "name": "NÄSBY PARKS BOKHANDEL AKTIEBOLAG",
+    "source": "SCB",
+    "address": "ESKADERVÄGEN 6",
+    "coAddress": "",
+    "postalCode": "18354",
+    "city": "TÄBY",
+    "sni": "47611",
+    "industryName": "Detaljhandel med böcker, utom via internet eller postorder",
+    "registrationDate": "1983-02-24",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall driva handel med böcker, kontorsmaterial och presenter. Vidare produktion och distribution av informations- och reklamblad jämte annonsförsäljning i dessa produkter.",
+    "latestEmployees": {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-04-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "2659158",
+        "netProfit": "20997",
+        "profitAfterFinancialItems": "20997",
+        "totalAssets": "1256185",
+        "equity": "780820"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "2619896",
+        "netProfit": "-18252",
+        "profitAfterFinancialItems": "-18252",
+        "totalAssets": "1225649",
+        "equity": "759822"
+      }
+    ],
+    "contactInfo": {
+      "phone": "087563630",
+      "phoneUrl": "tel:+4687563630",
+      "website": "https://www.nasbypark.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.nasbypark.com/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.nasbypark.com/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562070242": {
+    "orgnr": "5562070242",
+    "name": "KMG Maskinservice Aktiebolag",
+    "source": "SCB",
+    "address": "SKOGSBACKEN 4",
+    "coAddress": "",
+    "postalCode": "17241",
+    "city": "SUNDBYBERG",
+    "sni": "33120",
+    "industryName": "Reparation och underhåll av maskiner",
+    "registrationDate": "1980-11-17",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall utföra installation och reparation av maskiner ävensom idka därmed förenlig rörelse. Bolaget skall även bedriva handel med aktier och övriga värdepapper, dock ej bank- eller kreditrörelse.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "22",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "30575027",
+        "netProfit": "-135775",
+        "profitAfterFinancialItems": "-135775",
+        "totalAssets": "8220907",
+        "equity": "1100060"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "28753460",
+        "netProfit": "-3641560",
+        "profitAfterFinancialItems": "-4093560",
+        "totalAssets": "8481347",
+        "equity": "1235836"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08982020",
+      "phoneUrl": "tel:+468982020",
+      "website": "https://kmg.e-line.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://kmg.e-line.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://kmg.e-line.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5562049063": {
+    "orgnr": "5562049063",
+    "name": "CopyOdd AB",
+    "source": "SCB",
+    "address": "HANTVERKARVÄGEN 25 A",
+    "coAddress": "",
+    "postalCode": "13644",
+    "city": "HANDEN",
+    "sni": "18130",
+    "industryName": "Grafiska tjänster före tryckning (prepress/premedia)",
+    "registrationDate": "1980-05-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "391280",
+        "netProfit": "-194382",
+        "profitAfterFinancialItems": "-194382",
+        "totalAssets": "86956",
+        "equity": "50000"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1771083",
+        "netProfit": "48882",
+        "profitAfterFinancialItems": "59362",
+        "totalAssets": "433123",
+        "equity": "244382"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1748269",
+        "netProfit": "-14253",
+        "profitAfterFinancialItems": "-14253",
+        "totalAssets": "435329",
+        "equity": "195500"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1995097",
+        "netProfit": "177309",
+        "profitAfterFinancialItems": "224000",
+        "totalAssets": "611010",
+        "equity": "329754"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1773058",
+        "netProfit": "161746",
+        "profitAfterFinancialItems": "203897",
+        "totalAssets": "579123",
+        "equity": "252445"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1851448",
+        "netProfit": "-5146",
+        "profitAfterFinancialItems": "-5146",
+        "totalAssets": "323019",
+        "equity": "90699"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "2332088",
+        "netProfit": "37504",
+        "profitAfterFinancialItems": "51443",
+        "totalAssets": "393108",
+        "equity": "95845"
+      }
+    ],
+    "contactInfo": {
+      "phone": "087983070",
+      "phoneUrl": "tel:+4687983070",
+      "website": "https://copyodd.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://copyodd.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://copyodd.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5561958173": {
+    "orgnr": "5561958173",
+    "name": "KALLES BILSKOLA I ÖREBRO AKTIEBOLAG",
+    "source": "SCB",
+    "address": "ENGELBREKTSGATAN 74",
+    "coAddress": "",
+    "postalCode": "70213",
+    "city": "ÖREBRO",
+    "sni": "85530",
+    "industryName": "Trafikskoleverksamhet",
+    "registrationDate": "1977-11-10",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva bilskola och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1393680",
+        "netProfit": "53469",
+        "profitAfterFinancialItems": "167892",
+        "totalAssets": "679487",
+        "equity": "170368"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1514266",
+        "netProfit": "149736",
+        "profitAfterFinancialItems": "163987",
+        "totalAssets": "625782",
+        "equity": "116900"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1325799",
+        "netProfit": "-30398",
+        "profitAfterFinancialItems": "-30398",
+        "totalAssets": "637521",
+        "equity": "-32837"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1208267",
+        "netProfit": "-41955",
+        "profitAfterFinancialItems": "-41955",
+        "totalAssets": "464428",
+        "equity": "-2438"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1340824",
+        "netProfit": "86536",
+        "profitAfterFinancialItems": "86536",
+        "totalAssets": "430344",
+        "equity": "39517"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1061224",
+        "netProfit": "34465",
+        "profitAfterFinancialItems": "34465",
+        "totalAssets": "404359",
+        "equity": "-47019"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1299853",
+        "netProfit": "172629",
+        "profitAfterFinancialItems": "172629",
+        "totalAssets": "205472",
+        "equity": "-81485"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0196113625",
+      "phoneUrl": "tel:+46196113625",
+      "website": "https://www.kallesbilskola.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.kallesbilskola.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.kallesbilskola.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5561966895": {
+    "orgnr": "5561966895",
+    "name": "Sundström & C:o Advokatbyrå AB",
+    "source": "SCB",
+    "address": "DILLVÄGEN 3",
+    "coAddress": "",
+    "postalCode": "45932",
+    "city": "LJUNGSKILE",
+    "sni": "69101",
+    "industryName": "Advokatbyråverksamhet",
+    "registrationDate": "1978-03-22",
+    "employeesStatus": "available",
+    "businessDescription": "Advokatverksamhet",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1750318",
+        "netProfit": "467344",
+        "profitAfterFinancialItems": "591603",
+        "totalAssets": "1443449",
+        "equity": "1180163"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1984673",
+        "netProfit": "838385",
+        "profitAfterFinancialItems": "1059748",
+        "totalAssets": "2707322",
+        "equity": "1108819"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1739020",
+        "netProfit": "486056",
+        "profitAfterFinancialItems": "616948",
+        "totalAssets": "1320469",
+        "equity": "770434"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1988175",
+        "netProfit": "276421",
+        "profitAfterFinancialItems": "228547",
+        "totalAssets": "1117209",
+        "equity": "557377"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0522679330",
+      "phoneUrl": "tel:+46522679330",
+      "website": "https://advokatsundstrom.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://advokatsundstrom.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://advokatsundstrom.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5561038570": {
+    "orgnr": "5561038570",
+    "name": "byggwalle AB",
+    "source": "SCB",
+    "address": "BASTBORREGATAN 7",
+    "coAddress": "",
+    "postalCode": "72134",
+    "city": "VÄSTERÅS",
+    "sni": "41000",
+    "industryName": "Byggande av bostadshus och andra byggnader",
+    "registrationDate": "1966-05-09",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva byggnadsrörelse, städverksamhet och fastighetsförvaltning jämte därmed förenlig verksamhet, samt handel med värdepapper.",
+    "latestEmployees": {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2024-08-31",
+      "count": "16",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "71775989",
+        "netProfit": "2739534",
+        "profitAfterFinancialItems": "3015167",
+        "totalAssets": "18775994",
+        "equity": "2955677"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "57184185",
+        "netProfit": "2231273",
+        "profitAfterFinancialItems": "3293064",
+        "totalAssets": "17664735",
+        "equity": "2416143"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "75358111",
+        "netProfit": "1271044",
+        "profitAfterFinancialItems": "1512924",
+        "totalAssets": "17083807",
+        "equity": "4784870"
+      }
+    ],
+    "contactInfo": {
+      "phone": "021183298",
+      "phoneUrl": "tel:+4621183298",
+      "website": "https://byggwalle.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://byggwalle.se/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://byggwalle.se/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
