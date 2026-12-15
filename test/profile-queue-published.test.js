@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
-const { writePublishedIds, nextPage, position, advance } = require('../lib/profile-queue-published');
+const { writePublishedIds, nextPage, position, advance, findPublishedCandidates } = require('../lib/profile-queue-published');
 const { discoverSites, resolveWithDiscovery } = require('../lib/profile-queue-discovery');
 const { validOrg, evidence } = require('../lib/profile-queue-core');
 
@@ -43,6 +43,44 @@ test('a full batch does not skip candidates remaining in the same page', () => {
  const rows = page.slice(4, 14).map(orgnr => ({ orgnr }));
  const next = advance(page, rows, 'preferred');
  assert.equal(nextPage(ids, next.cursor)[0], page[14]);
+});
+
+test('empty pages advance immediately until the next eligible candidate page', async () => {
+ const first = { cursor: '0000000000', pass: 'other' };
+ const seen = [];
+ const result = await findPublishedCandidates(ids, first, async page => {
+  seen.push(...page);
+  return seen.length <= 512 ? [] : page.slice(4, 14).map(orgnr => ({ orgnr }));
+ });
+ assert.equal(result.pages, 2);
+ assert.equal(result.checked, 526);
+ assert.equal(result.next.cursor, ids[525]);
+ assert.equal(nextPage(ids, result.next.cursor)[0], ids[526]);
+ assert.equal(new Set(seen).size, seen.length);
+});
+
+test('a time-limited scan resumes without skipping pages or switching passes', async () => {
+ let elapsed = 0;
+ const first = { cursor: '0000000000', pass: 'preferred' };
+ const result = await findPublishedCandidates(ids, first, async () => {
+  elapsed += 4000;
+  return [];
+ }, () => elapsed);
+ assert.equal(result.checked, 512);
+ assert.deepEqual(result.next, { cursor: ids[511], pass: 'preferred' });
+ const tail = await findPublishedCandidates(ids, result.next, async () => []);
+ assert.equal(tail.checked, ids.length - 512);
+ assert.equal(tail.exhausted, true);
+ assert.equal(tail.next.pass, 'other');
+});
+
+test('an entirely empty scan respects the eight-page query cap', async () => {
+ const many = Array.from({ length: 4500 }, (_, i) => String(5568000000 + i));
+ const result = await findPublishedCandidates(many, { cursor: '0000000000', pass: 'preferred' }, async () => []);
+ assert.equal(result.pages, 8);
+ assert.equal(result.checked, 4096);
+ assert.equal(result.next.cursor, many[4095]);
+ assert.equal(result.exhausted, false);
 });
 
 test('website discovery is only a lead and never bypasses existing publication protections', async () => {
