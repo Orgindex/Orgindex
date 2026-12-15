@@ -46,6 +46,9 @@
           "topic": "orgindex-profile-queue-v3"
         }
       ]
+    },
+    "api/company-ready-profile.js": {
+      "includeFiles": "foretag.html"
     }
   },
   "crons": [
@@ -55,6 +58,42 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/sitemap-ready-profiles-pilot.xml",
+      "destination": "/api/company-ready-profile?pilot=sitemap"
+    },
+    {
+      "source": "/bolag/foretag/5565243929",
+      "destination": "/api/company-ready-profile?pilot=5565243929"
+    },
+    {
+      "source": "/bolag/foretag/5565269148",
+      "destination": "/api/company-ready-profile?pilot=5565269148"
+    },
+    {
+      "source": "/bolag/foretag/5565298444",
+      "destination": "/api/company-ready-profile?pilot=5565298444"
+    },
+    {
+      "source": "/bolag/foretag/5565309043",
+      "destination": "/api/company-ready-profile?pilot=5565309043"
+    },
+    {
+      "source": "/bolag/foretag/5565332235",
+      "destination": "/api/company-ready-profile?pilot=5565332235"
+    },
+    {
+      "source": "/bolag/foretag/5568033236",
+      "destination": "/api/company-ready-profile?pilot=5568033236"
+    },
+    {
+      "source": "/bolag/foretag/5568086572",
+      "destination": "/api/company-ready-profile?pilot=5568086572"
+    },
+    {
+      "source": "/bolag/foretag/5568095987",
+      "destination": "/api/company-ready-profile?pilot=5568095987"
+    },
     {
       "source": "/bolag/5561592048",
       "destination": "/seo-pilot-pages/5561592048.html"
@@ -515,4 +554,3 @@
     }
   ]
 }
-
