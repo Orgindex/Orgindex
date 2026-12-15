@@ -1,0 +1,713 @@
+{
+  "5565243929": {
+    "orgnr": "5565243929",
+    "name": "HAGA MARK & ANLÄGGNING AB",
+    "source": "SCB",
+    "address": "Masmovägen 21 B",
+    "coAddress": "",
+    "postalCode": "14332",
+    "city": "VÅRBY",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "1995-07-28",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva byggnadsverksamhet i form av anläggningsverksamhet, handel med och förvaltning av fast egendom och värdepapper ävensom idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "count": null,
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "62909600",
+        "netProfit": "3096431",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-740 65 00",
+      "phoneUrl": "tel:+4687406500",
+      "website": "https://www.hagamark.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.hagamark.se/kontakt",
+          "name": "Officiell företagswebb",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.hagamark.se/kontakt",
+          "name": "Officiell företagswebb",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565269148": {
+    "orgnr": "5565269148",
+    "name": "VP Autoparts AB",
+    "source": "SCB",
+    "address": "INDUSTRIVÄGEN 7",
+    "coAddress": "",
+    "postalCode": "51332",
+    "city": "FRISTAD",
+    "sni": "46720",
+    "industryName": "Partihandel med reservdelar och tillbehör till motorfordon",
+    "registrationDate": "1995-11-16",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva försäljning av biltillbehör och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "count": "30",
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "94462639",
+        "netProfit": "7650671",
+        "profitAfterFinancialItems": "10263202",
+        "totalAssets": "82673439",
+        "equity": "55029660"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "93304011",
+        "netProfit": "6085856",
+        "profitAfterFinancialItems": "10990494",
+        "totalAssets": "86226856",
+        "equity": "56578989"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "103159304",
+        "netProfit": "10009207",
+        "profitAfterFinancialItems": "16998092",
+        "totalAssets": "81755687",
+        "equity": "56493133"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "85733239",
+        "netProfit": "8116982",
+        "profitAfterFinancialItems": "13575622",
+        "totalAssets": "77721764",
+        "equity": "46483926"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "83982291",
+        "netProfit": "9101712",
+        "profitAfterFinancialItems": "15393708",
+        "totalAssets": "65381281",
+        "equity": "38866944"
+      }
+    ],
+    "contactInfo": {
+      "phone": "033-20 64 64",
+      "phoneUrl": "tel:+4633206464",
+      "website": "https://vp-autoparts.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://vp-autoparts.se/sv/info/integritetspolicy.html",
+          "name": "Företagets egen webbplats",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://vp-autoparts.se/sv/info/integritetspolicy.html",
+          "name": "Företagets egen webbplats",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-13"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565298444": {
+    "orgnr": "5565298444",
+    "name": "Hemfrid i Sverige AB",
+    "source": "SCB",
+    "address": "BIRGER JARLSGATAN 61",
+    "coAddress": "",
+    "postalCode": "11356",
+    "city": "STOCKHOLM",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "1996-03-05",
+    "employeesStatus": "available",
+    "businessDescription": "",
+    "latestEmployees": {
+      "count": "1855",
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1029955545",
+        "netProfit": "-15885884",
+        "profitAfterFinancialItems": "20689626",
+        "totalAssets": "318517581",
+        "equity": "29581787"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0105558500",
+      "phoneUrl": "tel:+46105558500",
+      "website": "https://www.hemfrid.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.hemfrid.se/kontakt",
+          "name": "Official company website",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://www.hemfrid.se/integritetspolicy",
+          "name": "Official company website",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565309043": {
+    "orgnr": "5565309043",
+    "name": "Luggude Bygg AB",
+    "source": "SCB",
+    "address": "GEVÄRSGATAN 18 B",
+    "coAddress": "",
+    "postalCode": "25466",
+    "city": "HELSINGBORG",
+    "sni": "41000",
+    "industryName": "Byggande av bostadshus och andra byggnader",
+    "registrationDate": "1996-03-29",
+    "employeesStatus": "available",
+    "businessDescription": "",
+    "latestEmployees": {
+      "count": "15.33",
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "57748951",
+        "netProfit": "1372455",
+        "profitAfterFinancialItems": "2328566",
+        "totalAssets": "13739113",
+        "equity": "4873335"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "66999547",
+        "netProfit": "1223708",
+        "profitAfterFinancialItems": "1945723",
+        "totalAssets": "21995501",
+        "equity": "3500880"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "31612006",
+        "netProfit": "2127756",
+        "profitAfterFinancialItems": "2275410",
+        "totalAssets": "9584403",
+        "equity": "2277172"
+      }
+    ],
+    "contactInfo": {
+      "phone": "042162656",
+      "phoneUrl": "tel:+4642162656",
+      "website": "https://luggudebygg.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://luggudebygg.se/kontakt/",
+          "name": "Official company website",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://luggudebygg.se/fakturering/",
+          "name": "Official company website",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565332235": {
+    "orgnr": "5565332235",
+    "name": "Brand Design Studios Scandinavia AB",
+    "source": "SCB",
+    "address": "BETESVÄGEN 6",
+    "coAddress": "",
+    "postalCode": "70360",
+    "city": "ÖREBRO",
+    "sni": "74130",
+    "industryName": "Inredningsdesign",
+    "registrationDate": "1996-08-27",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget skall bedriva reklamproduktion, reklambyråverksamhet, värdepappershandel och konsultverksamhet inom management, samt inredningsverksamhet riktad mot företag och offentliga miljöer, samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "count": "1.00",
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1953347",
+        "netProfit": "3620",
+        "profitAfterFinancialItems": "3620",
+        "totalAssets": "755829",
+        "equity": "395809"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "2082470",
+        "netProfit": "-173298",
+        "profitAfterFinancialItems": "-173298",
+        "totalAssets": "476423",
+        "equity": "392190"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "4986975",
+        "netProfit": "12112",
+        "profitAfterFinancialItems": "12112",
+        "totalAssets": "1078498",
+        "equity": "565488"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "2252651",
+        "netProfit": "11206",
+        "profitAfterFinancialItems": "11206",
+        "totalAssets": "945500",
+        "equity": "553376"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "1502031",
+        "netProfit": "-87209",
+        "profitAfterFinancialItems": "-87209",
+        "totalAssets": "670011",
+        "equity": "542170"
+      }
+    ],
+    "contactInfo": {
+      "phone": "019-32 30 00",
+      "phoneUrl": "tel:+4619323000",
+      "website": "https://www.branddesignstudios.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.branddesignstudios.se/",
+          "name": "Företagets egen webbplats",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://www.branddesignstudios.se/",
+          "name": "Företagets egen webbplats",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568033236": {
+    "orgnr": "5568033236",
+    "name": "Bp Bolagspartner AB",
+    "source": "SCB",
+    "address": "BOX 1067",
+    "coAddress": "",
+    "postalCode": "22104",
+    "city": "LUND",
+    "sni": "96990",
+    "industryName": "Diverse övriga konsumenttjänster",
+    "registrationDate": "2010-04-01",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska tillhandahålla bolagsstjänster över Internet.",
+    "latestEmployees": {
+      "count": "10",
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "0",
+        "netProfit": "30681255",
+        "profitAfterFinancialItems": "18385410",
+        "totalAssets": "151151323",
+        "equity": "31636955"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "19726",
+        "netProfit": "33602795",
+        "profitAfterFinancialItems": "16636788",
+        "totalAssets": "119802763",
+        "equity": "35955700"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "75924",
+        "netProfit": "22556482",
+        "profitAfterFinancialItems": "15187025",
+        "totalAssets": "86479540",
+        "equity": "40352905"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "251489",
+        "netProfit": "13019927",
+        "profitAfterFinancialItems": "-102659",
+        "totalAssets": "63929205",
+        "equity": "49796423"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "8327272",
+        "netProfit": "65900788",
+        "profitAfterFinancialItems": "65657998",
+        "totalAssets": "73675895",
+        "equity": "66749166"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "20448854",
+        "netProfit": "19826414",
+        "profitAfterFinancialItems": "21768984",
+        "totalAssets": "55142199",
+        "equity": "20848378"
+      }
+    ],
+    "contactInfo": {
+      "phone": "046-460 12 80",
+      "phoneUrl": "tel:+46464601280",
+      "website": "https://www.bolagspartner.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.bolagspartner.se/kontakt/",
+          "name": "Företagets officiella webbplats",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.bolagspartner.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568086572": {
+    "orgnr": "5568086572",
+    "name": "Rena Bilar Stockholm AB",
+    "source": "SCB",
+    "address": "VRETENSBORGSVÄGEN 14",
+    "coAddress": "",
+    "postalCode": "12630",
+    "city": "HÄGERSTEN",
+    "sni": "95311",
+    "industryName": "Allmän service och reparation av motorfordon utom motorcyklar",
+    "registrationDate": "2010-05-18",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva bil- och däckverkstad för bilservice- och reparationer samt bilvård i form av biltvätt, bolagets verksamhet skall även innefatta försäljning och inköp av bilar, inköp och försäljning av utrustning för bilvård och service samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "count": "6.00",
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2440599",
+        "netProfit": "3041",
+        "profitAfterFinancialItems": "3830",
+        "totalAssets": "1315574",
+        "equity": "1010765"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2928579",
+        "netProfit": "125678",
+        "profitAfterFinancialItems": "158284",
+        "totalAssets": "1366123",
+        "equity": "1004232"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "3208489",
+        "netProfit": "310342",
+        "profitAfterFinancialItems": "390859",
+        "totalAssets": "1272357",
+        "equity": "878555"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "3216308",
+        "netProfit": "249004",
+        "profitAfterFinancialItems": "318619",
+        "totalAssets": "815145",
+        "equity": "568213"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2892564",
+        "netProfit": "237274",
+        "profitAfterFinancialItems": "299838",
+        "totalAssets": "1174559",
+        "equity": "869208"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-744 44 55",
+      "phoneUrl": "tel:+4687444455",
+      "website": "https://renabilar.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://renabilar.com/",
+          "name": "Företagets officiella webbplats",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://renabilar.com/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-10"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568095987": {
+    "orgnr": "5568095987",
+    "name": "Nima Fogfri Golvbeläggning AB",
+    "source": "SCB",
+    "address": "BACKA 96",
+    "coAddress": "",
+    "postalCode": "43265",
+    "city": "VÄRÖBACKA",
+    "sni": "43330",
+    "industryName": "Golv- och väggbeläggningsarbeten",
+    "registrationDate": "2010-05-27",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva verkamhet med fogfri golvbeläggning samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "count": "3.00",
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-04-30",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "6216006",
+        "netProfit": "1376990",
+        "profitAfterFinancialItems": "1733510",
+        "totalAssets": "2720713",
+        "equity": "2489639"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "5040502",
+        "netProfit": "756896",
+        "profitAfterFinancialItems": "956637",
+        "totalAssets": "2129449",
+        "equity": "1862649"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "7109872",
+        "netProfit": "776885",
+        "profitAfterFinancialItems": "984256",
+        "totalAssets": "2460984",
+        "equity": "1855753"
+      },
+      {
+        "periodStart": "2021-05-01",
+        "periodEnd": "2022-04-30",
+        "netRevenue": "5820448",
+        "netProfit": "1319606",
+        "profitAfterFinancialItems": "1663188",
+        "totalAssets": "2989995",
+        "equity": "1891368"
+      },
+      {
+        "periodStart": "2020-05-01",
+        "periodEnd": "2021-04-30",
+        "netRevenue": "4593168",
+        "netProfit": "1248158",
+        "profitAfterFinancialItems": "1601071",
+        "totalAssets": "2329554",
+        "equity": "1321761"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031-864 286",
+      "phoneUrl": "tel:+4631864286",
+      "website": "https://www.nimagolv.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.nimagolv.se/",
+          "name": "Företagets officiella webbplats",
+          "fields": [
+            "phone"
+          ],
+          "checkedAt": "2026-12-13"
+        },
+        {
+          "url": "https://www.nimagolv.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "fields": [
+            "website"
+          ],
+          "checkedAt": "2026-12-10"
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  }
+}

@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
 const { relatedCompanyItem } = require('../lib/seo-profile-links');
+const readyProfiles = require('../lib/ready-profile-snapshot');
 
 const host = 'https://www.orgindex.se';
 const base = '/bolag/foretag/';
@@ -89,7 +90,12 @@ module.exports = (req, res) => {
   }
   const id = req.query?.orgnr;
   const part = req.query?.part;
+  const ready = req.query?.ready;
   try {
+    if (ready !== undefined) {
+      if (ready !== '1' || id !== undefined || part !== undefined) return msg(404, 'Företagssidan hittades inte');
+      return send(200, 'application/xml', readyProfiles.sitemap(), true);
+    }
     if (id === undefined && typeof part === 'string' && /^[1-3]$/.test(part)) {
       const ids = load('sitemap-' + part);
       const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -97,6 +103,7 @@ module.exports = (req, res) => {
       return send(200, 'application/xml', xml, true);
     }
     if (part !== undefined || typeof id !== 'string' || !orgPattern.test(id)) return msg(404, 'Företagssidan hittades inte');
+    if (readyProfiles.has(id)) return send(200, 'text/html', readyProfiles.page(id), true);
     const entries = load(bucket(id));
     if (!Object.hasOwn(entries, id)) return msg(404, 'Företagssidan hittades inte');
     return send(200, 'text/html', companyPage(id, entries[id]), true);
