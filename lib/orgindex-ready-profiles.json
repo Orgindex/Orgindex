@@ -16021,5 +16021,842 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5566021159": {
+    "orgnr": "5566021159",
+    "name": "W Communication Agency AB",
+    "source": "SCB",
+    "address": "RUNDELEN 3",
+    "coAddress": "",
+    "postalCode": "21136",
+    "city": "MALMÖ",
+    "sni": "73111",
+    "industryName": "Reklambyråverksamhet",
+    "registrationDate": "2000-12-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "7",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "14264678",
+        "netProfit": "3542344",
+        "profitAfterFinancialItems": "5890455",
+        "totalAssets": "10042866",
+        "equity": "3854564"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "8230770",
+        "netProfit": "889308",
+        "profitAfterFinancialItems": "1136604",
+        "totalAssets": "5837253",
+        "equity": "1112220"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "12207259",
+        "netProfit": "2926070",
+        "profitAfterFinancialItems": "3753413",
+        "totalAssets": "7482724",
+        "equity": "3122912"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0406656690",
+      "phoneUrl": "tel:+46406656690",
+      "website": "https://wcommunicationagency.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://wcommunicationagency.com/contact/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://wcommunicationagency.com/sv/privacy-policy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566013750": {
+    "orgnr": "5566013750",
+    "name": "GOTLANDS EL & TELE TEKNIK AB",
+    "source": "SCB",
+    "address": "HYVELGATAN 5 C",
+    "coAddress": "",
+    "postalCode": "62141",
+    "city": "VISBY",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2000-11-29",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall utföra el och teleentreprenader, konsultarbete, installationer och service på el och tele, säkerhet- och antennanläggningar samt bedriva handel och förvaltning med fastigheter och värdepapper ävensom idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "23",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "41609734",
+        "netProfit": "4403222",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "27373105",
+        "equity": "20974405"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "35543383",
+        "netProfit": "5290793",
+        "profitAfterFinancialItems": "6103783",
+        "totalAssets": "22715709",
+        "equity": "16571182"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0498691400",
+      "phoneUrl": "tel:+46498691400",
+      "website": "https://gettab.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://gettab.se/contact",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://gettab.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565852588": {
+    "orgnr": "5565852588",
+    "name": "YTTEKNIK QP3 AKTIEBOLAG",
+    "source": "SCB",
+    "address": "GÖTEBORGSVÄGEN 74",
+    "coAddress": "",
+    "postalCode": "43363",
+    "city": "SÄVEDALEN",
+    "sni": "71122",
+    "industryName": "Teknisk konsultverksamhet inom industriteknik",
+    "registrationDate": "2000-02-28",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva verksamhet med teknisk konsultation inom kemikaliebranschen, försäljning av kemikalier och instrument, handel med fast egendom, handel med vördepapper samt bedriva därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "7.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "9947346",
+        "netProfit": "13518484",
+        "profitAfterFinancialItems": "16469922",
+        "totalAssets": "17443155",
+        "equity": "13824716"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "11893835",
+        "netProfit": "1628981",
+        "profitAfterFinancialItems": "2081488",
+        "totalAssets": "11381212",
+        "equity": "6306232"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "12143466",
+        "netProfit": "2616542",
+        "profitAfterFinancialItems": "3317399",
+        "totalAssets": "12704107",
+        "equity": "7677251"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "10767283",
+        "netProfit": "2111250",
+        "profitAfterFinancialItems": "2427608",
+        "totalAssets": "12088879",
+        "equity": "7060709"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "10217612",
+        "netProfit": "2251604",
+        "profitAfterFinancialItems": "2359514",
+        "totalAssets": "13467090",
+        "equity": "7949459"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "8270918",
+        "netProfit": "3437222",
+        "profitAfterFinancialItems": "3932079",
+        "totalAssets": "11708846",
+        "equity": "5697855"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031263668",
+      "phoneUrl": "tel:+4631263668",
+      "website": "https://ytteknik.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://ytteknik.com/nyheter/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://ytteknik.com/nyheter/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565800744": {
+    "orgnr": "5565800744",
+    "name": "Folkhälsobyrån Bolagen i Sverige AB",
+    "source": "SCB",
+    "address": "NARVAVÄGEN 29",
+    "coAddress": "",
+    "postalCode": "72468",
+    "city": "VÄSTERÅS",
+    "sni": "86999",
+    "industryName": "Annan övrig hälso- och sjukvård",
+    "registrationDate": "1999-12-28",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1208000",
+        "netProfit": "114000",
+        "profitAfterFinancialItems": "149000",
+        "totalAssets": "1756000",
+        "equity": "545000"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1736000",
+        "netProfit": "12000",
+        "profitAfterFinancialItems": "-105000",
+        "totalAssets": "1598000",
+        "equity": "431000"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "3080000",
+        "netProfit": "117000",
+        "profitAfterFinancialItems": "10000",
+        "totalAssets": "1023000",
+        "equity": "419000"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "3732000",
+        "netProfit": "60000",
+        "profitAfterFinancialItems": "118000",
+        "totalAssets": "1872000",
+        "equity": "301000"
+      }
+    ],
+    "contactInfo": {
+      "phone": "021133200",
+      "phoneUrl": "tel:+4621133200",
+      "website": "https://folkhalsobyran.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://folkhalsobyran.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://folkhalsobyran.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565792099": {
+    "orgnr": "5565792099",
+    "name": "EXPILO AB",
+    "source": "SCB",
+    "address": "VÄSTRA HAMNGATAN 11",
+    "coAddress": "",
+    "postalCode": "41117",
+    "city": "GÖTEBORG",
+    "sni": "96220",
+    "industryName": "Skönhetsvård och andra skönhetsbehandlingar",
+    "registrationDate": "1999-11-17",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1162143",
+        "netProfit": "-285451",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1566643",
+        "netProfit": "-769576",
+        "profitAfterFinancialItems": "-769576",
+        "totalAssets": "1353763",
+        "equity": "993247"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1185518",
+        "netProfit": "-424033",
+        "profitAfterFinancialItems": "-423417",
+        "totalAssets": "2569479",
+        "equity": "1762824"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0317744924",
+      "phoneUrl": "tel:+46317744924",
+      "website": "https://www.expilo.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.expilo.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.expilo.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565769857": {
+    "orgnr": "5565769857",
+    "name": "TINAS GRÖNSAKSODLING AB",
+    "source": "SCB",
+    "address": "GÖRARPSVÄGEN 106",
+    "coAddress": "",
+    "postalCode": "25374",
+    "city": "HELSINGBORG",
+    "sni": "01134",
+    "industryName": "Odling av grönsaker (köksväxter) i växthus",
+    "registrationDate": "1999-10-18",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva grönsaksodling samt äga och förvalta fast och lös egendom.",
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "14364141",
+        "netProfit": "-295093",
+        "profitAfterFinancialItems": "-1205093",
+        "totalAssets": "3701692",
+        "equity": "963087"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "15728386",
+        "netProfit": "357014",
+        "profitAfterFinancialItems": "218812",
+        "totalAssets": "4294669",
+        "equity": "1258180"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705543615",
+      "phoneUrl": "tel:+46705543615",
+      "website": "https://www.tinasgronsaksodling.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.tinasgronsaksodling.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.tinasgronsaksodling.com/category/all-products",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565634945": {
+    "orgnr": "5565634945",
+    "name": "WEBBPLATSEN I SVERIGE AB",
+    "source": "SCB",
+    "address": "GÖKSTIGEN 27",
+    "coAddress": "",
+    "postalCode": "65468",
+    "city": "KARLSTAD",
+    "sni": "74120",
+    "industryName": "Grafisk design och visuell kommunikation",
+    "registrationDate": "1998-12-04",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva handel, produktion och utbildning av web- tjänster, multimediapresentationer och grafisk produktion såsom websidor på Internet, web-hotell, databaser, it-lösningar i nätverk, försäljning av reklamplats på nämnda medier, inköp och försäljning av datautrustning samt idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2311335",
+        "netProfit": "43394",
+        "profitAfterFinancialItems": "43394",
+        "totalAssets": "1077707",
+        "equity": "773023"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2294105",
+        "netProfit": "-70466",
+        "profitAfterFinancialItems": "-70466",
+        "totalAssets": "1249664",
+        "equity": "729629"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2382811",
+        "netProfit": "-185271",
+        "profitAfterFinancialItems": "-185271",
+        "totalAssets": "1269642",
+        "equity": "800095"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2302547",
+        "netProfit": "-368165",
+        "profitAfterFinancialItems": "-368165",
+        "totalAssets": "1430686",
+        "equity": "985366"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2455139",
+        "netProfit": "-29458",
+        "profitAfterFinancialItems": "-29458",
+        "totalAssets": "1963271",
+        "equity": "1353531"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0854555470",
+      "phoneUrl": "tel:+46854555470",
+      "website": "https://safekloud.eu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://safekloud.eu/sv/om-safekloud/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://safekloud.eu/sv/om-safekloud/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565635199": {
+    "orgnr": "5565635199",
+    "name": "HUMLEGÅRDENS EKOLAGER AB",
+    "source": "SCB",
+    "address": "BERGKÄLLAVÄGEN 28",
+    "coAddress": "",
+    "postalCode": "19279",
+    "city": "SOLLENTUNA",
+    "sni": "46390",
+    "industryName": "Icke-specialiserad partihandel med livsmedel, drycker och tobak",
+    "registrationDate": "1998-12-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2021-07-01",
+      "periodEnd": "2022-12-31",
+      "count": "36",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "154041932",
+        "netProfit": "-2346347",
+        "profitAfterFinancialItems": "-3990347",
+        "totalAssets": "37805588",
+        "equity": "25708459"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "105109866",
+        "netProfit": "4713326",
+        "profitAfterFinancialItems": "7251854",
+        "totalAssets": "39402865",
+        "equity": "28054806"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "98533313",
+        "netProfit": "4861257",
+        "profitAfterFinancialItems": "6232532",
+        "totalAssets": "37589039",
+        "equity": "25198189"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0852525300",
+      "phoneUrl": "tel:+46852525300",
+      "website": "https://mr-malt.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://mr-malt.se/kontakt",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://mr-malt.se/integritetpolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565500674": {
+    "orgnr": "5565500674",
+    "name": "SKELLEFTEÅ LASTBILSSTATION AKTIEBOLAG",
+    "source": "SCB",
+    "address": "HALLVÄGEN 8",
+    "coAddress": "",
+    "postalCode": "93136",
+    "city": "SKELLEFTEÅ",
+    "sni": "52260",
+    "industryName": "Annan stödverksamhet avseende transport",
+    "registrationDate": "1997-12-19",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall i Skellefteå driva lastbilsterminal för hantering av inkommande och avgående gods samt i samband därmed speditionsrörelse, åkeriverksamhet samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "324",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "513480638",
+        "netProfit": "5006",
+        "profitAfterFinancialItems": "-5691263",
+        "totalAssets": "244056497",
+        "equity": "33286032"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "506579870",
+        "netProfit": "11503017",
+        "profitAfterFinancialItems": "-1544540",
+        "totalAssets": "267274373",
+        "equity": "33281026"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0910711750",
+      "phoneUrl": "tel:+46910711750",
+      "website": "https://www.lastbilsstation.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.lastbilsstation.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.lastbilsstation.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565489548": {
+    "orgnr": "5565489548",
+    "name": "TRAPPKLÄTTRAR'N ENERGI & TEKNIK AB",
+    "source": "SCB",
+    "address": "STRANDGATAN 7",
+    "coAddress": "",
+    "postalCode": "18532",
+    "city": "VAXHOLM",
+    "sni": "46649",
+    "industryName": "Partihandel med diverse andra maskiner och diverse annan utrustning",
+    "registrationDate": "1997-12-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "799611",
+        "netProfit": "640",
+        "profitAfterFinancialItems": "640",
+        "totalAssets": "462358",
+        "equity": "360028"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1160814",
+        "netProfit": "1599",
+        "profitAfterFinancialItems": "1599",
+        "totalAssets": "707063",
+        "equity": "359388"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "1343222",
+        "netProfit": "31161",
+        "profitAfterFinancialItems": "31161",
+        "totalAssets": "753152",
+        "equity": "357789"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705515011",
+      "phoneUrl": "tel:+46705515011",
+      "website": "https://www.liftkar.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://liftkar.se/om.htm",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.liftkar.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
