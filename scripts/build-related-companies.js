@@ -8,6 +8,7 @@ const {
 const { industries } = require('../data/sni-2025.json');
 const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-links');
 const { validateRelatedRoutes } = require('../api/company-seo-extra');
+const baseProfiles = require('../lib/base-profile-seo');
 
 const root = path.join(__dirname, '..');
 const staticFiles = [
@@ -168,10 +169,19 @@ async function main() {
  }
  const { Client } = require('pg');
  const client = new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:8000});
- let snapshot;
+ let snapshot, baseIds;
  try {
   await client.connect();
   snapshot = await readSnapshot(client, [...pages.keys()]);
+  await client.query('BEGIN READ ONLY');
+  try {
+   await client.query("SET LOCAL statement_timeout = '35s'");
+   baseIds = await baseProfiles.selectIds(client, routes);
+   await client.query('COMMIT');
+  } catch (error) {
+   await client.query('ROLLBACK').catch(() => {});
+   throw error;
+  }
  } catch (error) {
   if (requireSnapshot) throw new Error('Required related-company snapshot unavailable (' + (error.code || error.name) + ')');
   console.warn('Related companies: snapshot unavailable (' + (error.code || error.name) + '); previewing base pages only.');
@@ -179,6 +189,8 @@ async function main() {
  } finally {
   await client.end().catch(() => {});
  }
+ const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
+ console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
  const stats = await writeSnapshot(output, pages, snapshot, routes);
  if (requireSnapshot && stats.enriched < minProductionEnriched) {
   throw new Error(`Related-company coverage below release floor: ${stats.enriched} < ${minProductionEnriched}`);

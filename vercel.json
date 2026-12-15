@@ -36,7 +36,7 @@
       ]
     },
     "api/company-seo-extra.js": {
-      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html}"
+      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html,sitemap-bolag.xml}"
     },
     "api/profile-queue-worker.js": {
       "maxDuration": 90,
