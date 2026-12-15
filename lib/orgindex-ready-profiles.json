@@ -2671,5 +2671,977 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5569439374": {
+    "orgnr": "5569439374",
+    "name": "Vireta AB",
+    "source": "SCB",
+    "address": "BJÖRKLUNDA BLIXTERBODA",
+    "coAddress": "",
+    "postalCode": "71892",
+    "city": "FRÖVI",
+    "sni": "47553",
+    "industryName": "Detaljhandel via internet eller postorder med möbler, belysningsartiklar, bordsartiklar och hushållsartiklar",
+    "registrationDate": "2013-09-30",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-11-01",
+      "periodEnd": "2025-10-31",
+      "count": "10",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-11-01",
+        "periodEnd": "2025-10-31",
+        "netRevenue": "20704950",
+        "netProfit": "1959",
+        "profitAfterFinancialItems": "-591081",
+        "totalAssets": "9767760",
+        "equity": "5331555"
+      },
+      {
+        "periodStart": "2023-11-01",
+        "periodEnd": "2024-10-31",
+        "netRevenue": "21801591",
+        "netProfit": "723259",
+        "profitAfterFinancialItems": "1253746",
+        "totalAssets": "10024942",
+        "equity": "5329596"
+      },
+      {
+        "periodStart": "2022-11-01",
+        "periodEnd": "2023-10-31",
+        "netRevenue": "19000988",
+        "netProfit": "719721",
+        "profitAfterFinancialItems": "1216331",
+        "totalAssets": "8328130",
+        "equity": "4806337"
+      },
+      {
+        "periodStart": "2021-11-01",
+        "periodEnd": "2022-10-31",
+        "netRevenue": "18834631",
+        "netProfit": "1624038",
+        "profitAfterFinancialItems": "2666448",
+        "totalAssets": "8024780",
+        "equity": "4318616"
+      },
+      {
+        "periodStart": "2020-11-01",
+        "periodEnd": "2021-10-31",
+        "netRevenue": "16072285",
+        "netProfit": "1512879",
+        "profitAfterFinancialItems": "2567891",
+        "totalAssets": "5375095",
+        "equity": "2694579"
+      },
+      {
+        "periodStart": "2019-11-01",
+        "periodEnd": "2020-10-31",
+        "netRevenue": "11196114",
+        "netProfit": "21777",
+        "profitAfterFinancialItems": "78819",
+        "totalAssets": "4159456",
+        "equity": "1181700"
+      },
+      {
+        "periodStart": "2018-11-01",
+        "periodEnd": "2019-10-31",
+        "netRevenue": "8867842",
+        "netProfit": "520317",
+        "profitAfterFinancialItems": "888878",
+        "totalAssets": "3161472",
+        "equity": "1159924"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0581-499 990",
+      "phoneUrl": "tel:+46581499990",
+      "website": "https://gjordnara.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://gjordnara.se/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://gjordnara.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569434755": {
+    "orgnr": "5569434755",
+    "name": "Helsingborgs teknikcenter AB",
+    "source": "SCB",
+    "address": "HÄLSOVÄGEN 35",
+    "coAddress": "",
+    "postalCode": "25442",
+    "city": "HELSINGBORG",
+    "sni": "47402",
+    "industryName": "Detaljhandel med telekommunikationsutrustning",
+    "registrationDate": "2013-09-25",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är att driva handel med datorer, (bärbara, stationära samt surfplattor), mobiltelefoner, dator- och mobiltelefontillbehör, reparationer och service och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "4496411",
+        "netProfit": "98820",
+        "profitAfterFinancialItems": "129645",
+        "totalAssets": "2897835",
+        "equity": "1100223"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "5792528",
+        "netProfit": "550218",
+        "profitAfterFinancialItems": "692967",
+        "totalAssets": "4145508",
+        "equity": "1001403"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "5950692",
+        "netProfit": "320366",
+        "profitAfterFinancialItems": "402762",
+        "totalAssets": "3774906",
+        "equity": "451185"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "4001924",
+        "netProfit": "434981",
+        "profitAfterFinancialItems": "548039",
+        "totalAssets": "3453546",
+        "equity": "536213"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "8987887",
+        "netProfit": "662206",
+        "profitAfterFinancialItems": "842717",
+        "totalAssets": "3909742",
+        "equity": "801232"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "4645552",
+        "netProfit": "162239",
+        "profitAfterFinancialItems": "215101",
+        "totalAssets": "3707016",
+        "equity": "639026"
+      }
+    ],
+    "contactInfo": {
+      "phone": "042-36 70 90",
+      "phoneUrl": "tel:+4642367090",
+      "website": "https://hbgteknik.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://hbgteknik.se/contact",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://hbgteknik.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569405250": {
+    "orgnr": "5569405250",
+    "name": "Din Värmepump Service i Skåne AB",
+    "source": "SCB",
+    "address": "SMEDGATAN 7",
+    "coAddress": "",
+    "postalCode": "26574",
+    "city": "HYLLINGE",
+    "sni": "43221",
+    "industryName": "Värme- och sanitetsarbeten",
+    "registrationDate": "2013-08-27",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva installation och service av värmepumpar och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1539915",
+        "netProfit": "-186547",
+        "profitAfterFinancialItems": "-186547",
+        "totalAssets": "1293390",
+        "equity": "285222"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1769985",
+        "netProfit": "-208181",
+        "profitAfterFinancialItems": "-208181",
+        "totalAssets": "772812",
+        "equity": "71769"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "1694585",
+        "netProfit": "-68519",
+        "profitAfterFinancialItems": "-68519",
+        "totalAssets": "823353",
+        "equity": "-620050"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "2224563",
+        "netProfit": "197242",
+        "profitAfterFinancialItems": "197242",
+        "totalAssets": "774862",
+        "equity": "-551531"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0768-91 34 40",
+      "phoneUrl": "tel:+46768913440",
+      "website": "https://www.dinvp.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.dinvp.se/kontakt/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.dinvp.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569403719": {
+    "orgnr": "5569403719",
+    "name": "Snow First Aktiebolag",
+    "source": "SCB",
+    "address": "BRUKSGATAN 8",
+    "coAddress": "",
+    "postalCode": "85630",
+    "city": "SUNDSVALL",
+    "sni": "46649",
+    "industryName": "Partihandel med diverse andra maskiner och diverse annan utrustning",
+    "registrationDate": "2013-08-27",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "0.25",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1930370",
+        "netProfit": "35138",
+        "profitAfterFinancialItems": "51311",
+        "totalAssets": "1072727",
+        "equity": "299641"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "7825626",
+        "netProfit": "41366",
+        "profitAfterFinancialItems": "56280",
+        "totalAssets": "3274808",
+        "equity": "279503"
+      }
+    ],
+    "contactInfo": {
+      "phone": "072-224 11 63",
+      "phoneUrl": "tel:+46722241163",
+      "website": "https://snow-first.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://snow-first.com/kontakta-oss/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://snow-first.com/en/contacts/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569393464": {
+    "orgnr": "5569393464",
+    "name": "CARFLIP AB",
+    "source": "SCB",
+    "address": "STENSÖVÄGEN 43",
+    "coAddress": "",
+    "postalCode": "13832",
+    "city": "ÄLTA",
+    "sni": "47811",
+    "industryName": "Detaljhandel med personbilar och lätta motorfordon",
+    "registrationDate": "2013-08-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "18121497",
+        "netProfit": "-73800",
+        "profitAfterFinancialItems": "-73351",
+        "totalAssets": "673417",
+        "equity": "53712"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "30202367",
+        "netProfit": "-673701",
+        "profitAfterFinancialItems": "-738648",
+        "totalAssets": "1052692",
+        "equity": "52512"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "37801903",
+        "netProfit": "225233",
+        "profitAfterFinancialItems": "379676",
+        "totalAssets": "2372517",
+        "equity": "576213"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "16080509",
+        "netProfit": "6816",
+        "profitAfterFinancialItems": "9500",
+        "totalAssets": "1298218",
+        "equity": "350980"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "2094198",
+        "netProfit": "-2121",
+        "profitAfterFinancialItems": "-2121",
+        "totalAssets": "1309793",
+        "equity": "344164"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": null,
+        "netProfit": "-3420",
+        "profitAfterFinancialItems": "-22420",
+        "totalAssets": "592955",
+        "equity": "346285"
+      },
+      {
+        "periodStart": "2018-09-01",
+        "periodEnd": "2019-08-31",
+        "netRevenue": null,
+        "netProfit": "277",
+        "profitAfterFinancialItems": "-24365",
+        "totalAssets": "616171",
+        "equity": "349705"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-773 02 25",
+      "phoneUrl": "tel:+4687730225",
+      "website": "https://www.carflip.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.carflip.se/kontakta-oss",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.carflip.se/om",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569393639": {
+    "orgnr": "5569393639",
+    "name": "Szmuts - Perfekt Städ Väst AB",
+    "source": "SCB",
+    "address": "TIMGATAN 1",
+    "coAddress": "",
+    "postalCode": "41531",
+    "city": "GÖTEBORG",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2013-08-15",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva verksamhet inom städ och lokalvård.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "2486174",
+        "netProfit": "183924",
+        "profitAfterFinancialItems": "308110",
+        "totalAssets": "967211",
+        "equity": "487585"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "2256669",
+        "netProfit": "-12376",
+        "profitAfterFinancialItems": "-12376",
+        "totalAssets": "767374",
+        "equity": "303661"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "2503454",
+        "netProfit": "-2944",
+        "profitAfterFinancialItems": "-61535",
+        "totalAssets": "843373",
+        "equity": "316037"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "2711569",
+        "netProfit": "138175",
+        "profitAfterFinancialItems": "200664",
+        "totalAssets": "878304",
+        "equity": "318981"
+      }
+    ],
+    "contactInfo": {
+      "phone": "076-945 46 35",
+      "phoneUrl": "tel:+46769454635",
+      "website": "https://szmuts.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://szmuts.nu/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://szmuts.nu/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569393738": {
+    "orgnr": "5569393738",
+    "name": "Toppz AB",
+    "source": "SCB",
+    "address": "VILLAVÄGEN 7",
+    "coAddress": "",
+    "postalCode": "19146",
+    "city": "SOLLENTUNA",
+    "sni": "46410",
+    "industryName": "Partihandel med textilier",
+    "registrationDate": "2013-08-15",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "28360",
+        "netProfit": "-45282",
+        "profitAfterFinancialItems": "-45282",
+        "totalAssets": "69785",
+        "equity": "28399"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "33857",
+        "netProfit": "2534",
+        "profitAfterFinancialItems": "2534",
+        "totalAssets": "103712",
+        "equity": "29682"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "21568",
+        "netProfit": "-16715",
+        "profitAfterFinancialItems": "-16715",
+        "totalAssets": "100763",
+        "equity": "27148"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0856042023",
+      "phoneUrl": "tel:+46856042023",
+      "website": "https://zambuk.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://zambuk.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://zambuk.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569383473": {
+    "orgnr": "5569383473",
+    "name": "SveWall AB",
+    "source": "SCB",
+    "address": "MUNKERÖDSVÄGEN 10",
+    "coAddress": "",
+    "postalCode": "44432",
+    "city": "STENUNGSUND",
+    "sni": "25530",
+    "industryName": "Metallegoarbeten",
+    "registrationDate": "2013-08-01",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-08-01",
+      "periodEnd": "2025-07-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-08-01",
+        "periodEnd": "2025-07-31",
+        "netRevenue": "21900751",
+        "netProfit": "1646005",
+        "profitAfterFinancialItems": "2561696",
+        "totalAssets": "9687964",
+        "equity": "2062007"
+      },
+      {
+        "periodStart": "2023-08-01",
+        "periodEnd": "2024-07-31",
+        "netRevenue": "23931172",
+        "netProfit": "2979128",
+        "profitAfterFinancialItems": "4705121",
+        "totalAssets": "11810863",
+        "equity": "3916002"
+      },
+      {
+        "periodStart": "2022-08-01",
+        "periodEnd": "2023-07-31",
+        "netRevenue": "10991750",
+        "netProfit": "379313",
+        "profitAfterFinancialItems": "207644",
+        "totalAssets": "7063745",
+        "equity": "1936873"
+      },
+      {
+        "periodStart": "2021-08-01",
+        "periodEnd": "2022-07-31",
+        "netRevenue": "16759704",
+        "netProfit": "1668878",
+        "profitAfterFinancialItems": "2624294",
+        "totalAssets": "9082630",
+        "equity": "2557561"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0735462455",
+      "phoneUrl": "tel:+46735462455",
+      "website": "https://svewall.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://svewall.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://svewall.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569379646": {
+    "orgnr": "5569379646",
+    "name": "Näsby Flytt & Städ AB",
+    "source": "SCB",
+    "address": "TORPVÄGEN 6",
+    "coAddress": "",
+    "postalCode": "77462",
+    "city": "AVESTA",
+    "sni": "49420",
+    "industryName": "Flyttjänster",
+    "registrationDate": "2013-07-23",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "814861",
+        "netProfit": "158555",
+        "profitAfterFinancialItems": "158555",
+        "totalAssets": "408152",
+        "equity": "212459"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "560822",
+        "netProfit": "3611",
+        "profitAfterFinancialItems": "3611",
+        "totalAssets": "245325",
+        "equity": "53904"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "602313",
+        "netProfit": "-315887",
+        "profitAfterFinancialItems": "-315887",
+        "totalAssets": "231212",
+        "equity": "50294"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "909779",
+        "netProfit": "-466122",
+        "profitAfterFinancialItems": "-466122",
+        "totalAssets": "481300",
+        "equity": "55181"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "1100207",
+        "netProfit": "2974",
+        "profitAfterFinancialItems": "-60107",
+        "totalAssets": "740908",
+        "equity": "521303"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "1734650",
+        "netProfit": "149483",
+        "profitAfterFinancialItems": "254745",
+        "totalAssets": "839653",
+        "equity": "518329"
+      }
+    ],
+    "contactInfo": {
+      "phone": "019190190",
+      "phoneUrl": "tel:+4619190190",
+      "website": "https://nasbyflytt.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://nasbyflytt.se/kontakta-oss/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://nasbyflytt.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569376238": {
+    "orgnr": "5569376238",
+    "name": "Fägna Redovisning AB",
+    "source": "SCB",
+    "address": "GAMLA ENKÖPINGSVÄGEN 156",
+    "coAddress": "",
+    "postalCode": "17464",
+    "city": "SUNDBYBERG",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2013-07-17",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "710394",
+        "netProfit": "27738",
+        "profitAfterFinancialItems": "28055",
+        "totalAssets": "742837",
+        "equity": "457299"
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "820993",
+        "netProfit": "78144",
+        "profitAfterFinancialItems": "99391",
+        "totalAssets": "857096",
+        "equity": "429561"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "1343528",
+        "netProfit": "361974",
+        "profitAfterFinancialItems": "609151",
+        "totalAssets": "943558",
+        "equity": "501417"
+      },
+      {
+        "periodStart": "2021-10-01",
+        "periodEnd": "2022-09-30",
+        "netRevenue": "555981",
+        "netProfit": "34279",
+        "profitAfterFinancialItems": "58436",
+        "totalAssets": "376398",
+        "equity": "139443"
+      },
+      {
+        "periodStart": "2020-10-01",
+        "periodEnd": "2021-09-30",
+        "netRevenue": "47557",
+        "netProfit": "11681",
+        "profitAfterFinancialItems": "19799",
+        "totalAssets": "204426",
+        "equity": "105164"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705117116",
+      "phoneUrl": "tel:+46705117116",
+      "website": "https://fagna.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://fagna.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://fagna.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
