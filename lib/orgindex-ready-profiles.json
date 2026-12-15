@@ -14209,5 +14209,922 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5566805817": {
+    "orgnr": "5566805817",
+    "name": "Eko i Hägersten AB",
+    "source": "SCB",
+    "address": "GRANITVÄGEN 32 B",
+    "coAddress": "",
+    "postalCode": "13546",
+    "city": "TYRESÖ",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2005-05-13",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-05-01",
+      "periodEnd": "2026-04-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-05-01",
+        "periodEnd": "2026-04-30",
+        "netRevenue": "759231",
+        "netProfit": "215782",
+        "profitAfterFinancialItems": "215782",
+        "totalAssets": "430610",
+        "equity": "-287255"
+      },
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "791005",
+        "netProfit": "200299",
+        "profitAfterFinancialItems": "200299",
+        "totalAssets": "325457",
+        "equity": "-503037"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "942200",
+        "netProfit": "-139935",
+        "profitAfterFinancialItems": "-139935",
+        "totalAssets": "314083",
+        "equity": "-703335"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "994972",
+        "netProfit": "-212079",
+        "profitAfterFinancialItems": "-212079",
+        "totalAssets": "414319",
+        "equity": "-563400"
+      },
+      {
+        "periodStart": "2021-05-01",
+        "periodEnd": "2022-04-30",
+        "netRevenue": "1062583",
+        "netProfit": "-105012",
+        "profitAfterFinancialItems": "-105012",
+        "totalAssets": "400283",
+        "equity": "-351321"
+      },
+      {
+        "periodStart": "2020-05-01",
+        "periodEnd": "2021-04-30",
+        "netRevenue": "917031",
+        "netProfit": "-184407",
+        "profitAfterFinancialItems": "-184407",
+        "totalAssets": "352643",
+        "equity": "-246309"
+      },
+      {
+        "periodStart": "2019-05-01",
+        "periodEnd": "2020-04-30",
+        "netRevenue": "1284348",
+        "netProfit": "-45569",
+        "profitAfterFinancialItems": "-45569",
+        "totalAssets": "368060",
+        "equity": "-61902"
+      }
+    ],
+    "contactInfo": {
+      "phone": "086608120",
+      "phoneUrl": "tel:+4686608120",
+      "website": "https://www.ekoab.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.ekoab.nu/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566736046": {
+    "orgnr": "5566736046",
+    "name": "Dynasty AB",
+    "source": "SCB",
+    "address": "BOX 83",
+    "coAddress": "",
+    "postalCode": "18205",
+    "city": "DJURSHOLM",
+    "sni": "95311",
+    "industryName": "Allmän service och reparation av motorfordon utom motorcyklar",
+    "registrationDate": "2004-12-29",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva parti- och agenturhandel med och reparation, montering och eftermontering av bilelektronik, biltillbehör och bilreservdelar, handel med och förmedling av fordon, konsultverksamhet inom byggnadsbranschen, konsultverksam- het avseende system-, program- och maskinvara jämte därmed fören- lig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1712944",
+        "netProfit": "25298",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "199732",
+        "equity": "199732"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1582636",
+        "netProfit": "19366",
+        "profitAfterFinancialItems": "24390",
+        "totalAssets": "179458",
+        "equity": "174434"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "0",
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "2087781",
+        "equity": "155068"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "1521450",
+        "netProfit": "215845",
+        "profitAfterFinancialItems": "252618",
+        "totalAssets": "2181010",
+        "equity": "235441"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "1593547",
+        "netProfit": "-37379",
+        "profitAfterFinancialItems": "-37379",
+        "totalAssets": "1865500",
+        "equity": "53284"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "1619959",
+        "netProfit": "-41727",
+        "profitAfterFinancialItems": "-41727",
+        "totalAssets": "1954320",
+        "equity": "90663"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08313300",
+      "phoneUrl": "tel:+468313300",
+      "website": "https://www.dynasty.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.dynasty.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.dynasty.se/integritetspolicy.html",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566710868": {
+    "orgnr": "5566710868",
+    "name": "Åre Sportshop AB",
+    "source": "SCB",
+    "address": "BOX 1",
+    "coAddress": "",
+    "postalCode": "83723",
+    "city": "ÅRE",
+    "sni": "77210",
+    "industryName": "Uthyrning och leasing av fritids- och sportutrustning",
+    "registrationDate": "2004-11-22",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva försäljning och uthyrning av sportartiklar samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "9371918",
+        "netProfit": "241037",
+        "profitAfterFinancialItems": "418938",
+        "totalAssets": "8366506",
+        "equity": "3420749"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "9588788",
+        "netProfit": "968100",
+        "profitAfterFinancialItems": "1390212",
+        "totalAssets": "7795713",
+        "equity": "3179712"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "7382154",
+        "netProfit": "-218552",
+        "profitAfterFinancialItems": "-258552",
+        "totalAssets": "7478271",
+        "equity": "2211612"
+      }
+    ],
+    "contactInfo": {
+      "phone": "064730500",
+      "phoneUrl": "tel:+4664730500",
+      "website": "https://aresportshop.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://aresportshop.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566711536": {
+    "orgnr": "5566711536",
+    "name": "iP.1 Networks AB",
+    "source": "SCB",
+    "address": "KAPLANSGATAN 16 B",
+    "coAddress": "",
+    "postalCode": "54934",
+    "city": "SKÖVDE",
+    "sni": "58290",
+    "industryName": "Utgivning av annan programvara",
+    "registrationDate": "2004-11-24",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "7",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "10363245",
+        "netProfit": "2518",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": "1051026"
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "11254003",
+        "netProfit": "392715",
+        "profitAfterFinancialItems": "613645",
+        "totalAssets": "4414811",
+        "equity": "1048508"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "11567951",
+        "netProfit": "991931",
+        "profitAfterFinancialItems": "1385862",
+        "totalAssets": "4926222",
+        "equity": "1605793"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0101606060",
+      "phoneUrl": "tel:+46101606060",
+      "website": "https://ip1networks.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://ip1networks.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566708722": {
+    "orgnr": "5566708722",
+    "name": "Lassen Construction AB",
+    "source": "SCB",
+    "address": "BORRGATAN 11-13",
+    "coAddress": "",
+    "postalCode": "21124",
+    "city": "MALMÖ",
+    "sni": "81100",
+    "industryName": "Fastighetsrelaterad stödverksamhet",
+    "registrationDate": "2004-11-16",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva dyk- och sjöentreprenad, markanläggning, byggentreprenad, fastighetsservice och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "16",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "34287006",
+        "netProfit": "2372509",
+        "profitAfterFinancialItems": "2986413",
+        "totalAssets": "17676892",
+        "equity": "4495686"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "30332672",
+        "netProfit": "1454278",
+        "profitAfterFinancialItems": "1533502",
+        "totalAssets": "16376998",
+        "equity": "4123177"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0406308001",
+      "phoneUrl": "tel:+46406308001",
+      "website": "https://www.lcab.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.lcab.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.lcab.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566702055": {
+    "orgnr": "5566702055",
+    "name": "Legionova Aktiebolag",
+    "source": "SCB",
+    "address": "TABORVÄGEN 24",
+    "coAddress": "",
+    "postalCode": "74172",
+    "city": "ALMUNGE",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2004-11-10",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall leverera konsulttjänster inom IT-säkerhet, modifiera och bygga nätverk, IT-projektledning, datasupport och drift av datasystem, Företaget ska köpa och sälja både mjukvaror och hårdvara. Bolaget skall även bygga och underhålla internet- tjänster. Företaget ska också sälja kläder via Internet och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "858240",
+        "netProfit": "1080",
+        "profitAfterFinancialItems": "1080",
+        "totalAssets": "215208",
+        "equity": "14292"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "1234938",
+        "netProfit": "-207081",
+        "profitAfterFinancialItems": "-210099",
+        "totalAssets": "288864",
+        "equity": "13213"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "1316058",
+        "netProfit": "-44456",
+        "profitAfterFinancialItems": "-44456",
+        "totalAssets": "373912",
+        "equity": "220293"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "1753761",
+        "netProfit": "42901",
+        "profitAfterFinancialItems": "57959",
+        "totalAssets": "564895",
+        "equity": "264749"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "1844737",
+        "netProfit": "96904",
+        "profitAfterFinancialItems": "126902",
+        "totalAssets": "1122242",
+        "equity": "921848"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08240424",
+      "phoneUrl": "tel:+468240424",
+      "website": "https://legionova.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://legionova.se/product/eset-internet-security/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://legionova.se/product/eset-internet-security/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566681481": {
+    "orgnr": "5566681481",
+    "name": "JEWE AB",
+    "source": "SCB",
+    "address": "KASERNGÅRDEN 17",
+    "coAddress": "",
+    "postalCode": "79140",
+    "city": "FALUN",
+    "sni": "86930",
+    "industryName": "Psykologi- och psykoterapiverksamhet, utom läkare",
+    "registrationDate": "2004-10-12",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1809928",
+        "netProfit": "0",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "13592479",
+        "netProfit": "32",
+        "profitAfterFinancialItems": "-1013882",
+        "totalAssets": "5856781",
+        "equity": "882578"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "17360596",
+        "netProfit": "11457",
+        "profitAfterFinancialItems": "274586",
+        "totalAssets": "4986259",
+        "equity": "882546"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "17906642",
+        "netProfit": "9121",
+        "profitAfterFinancialItems": "42135",
+        "totalAssets": "6811491",
+        "equity": "871088"
+      }
+    ],
+    "contactInfo": {
+      "phone": "023-70 50 88",
+      "phoneUrl": "tel:+4623705088",
+      "website": "https://jewe.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://jewe.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566678537": {
+    "orgnr": "5566678537",
+    "name": "SMEFAST AB",
+    "source": "SCB",
+    "address": "KUNGSGATAN 1",
+    "coAddress": "",
+    "postalCode": "34143",
+    "city": "LJUNGBY",
+    "sni": "68201",
+    "industryName": "Uthyrning och förvaltning av egna eller arrenderade bostäder",
+    "registrationDate": "2004-10-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "3.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "20137926",
+        "netProfit": "443216",
+        "profitAfterFinancialItems": "840943",
+        "totalAssets": "98448876",
+        "equity": "32649749"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "19715407",
+        "netProfit": "73732",
+        "profitAfterFinancialItems": "2650395",
+        "totalAssets": "106433197",
+        "equity": "39812233"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "18917914",
+        "netProfit": "1055309",
+        "profitAfterFinancialItems": "1269533",
+        "totalAssets": "109220150",
+        "equity": "40738501"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "18399168",
+        "netProfit": "131429626",
+        "profitAfterFinancialItems": "131918780",
+        "totalAssets": "248934938",
+        "equity": "179683192"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0372-48 450",
+      "phoneUrl": "tel:+4637248450",
+      "website": "https://smefast.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://smefast.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://smefast.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566668074": {
+    "orgnr": "5566668074",
+    "name": "WINFIELD AKTIEBOLAG",
+    "source": "SCB",
+    "address": "FOSIEVÄGEN 26",
+    "coAddress": "",
+    "postalCode": "21431",
+    "city": "MALMÖ",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2004-09-21",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva städ- och fastighetsskötsel, försäljning av reklammaterial, annonser och konsulttjänster onom internet- området, samt även äga och förvalta fast och lös egendom.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1473908",
+        "netProfit": "-165040",
+        "profitAfterFinancialItems": "-165040",
+        "totalAssets": "580009",
+        "equity": "317231"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2039222",
+        "netProfit": "91382",
+        "profitAfterFinancialItems": "96639",
+        "totalAssets": "944247",
+        "equity": "682272"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1929337",
+        "netProfit": "-75634",
+        "profitAfterFinancialItems": "-75634",
+        "totalAssets": "903811",
+        "equity": "662890"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2245743",
+        "netProfit": "115419",
+        "profitAfterFinancialItems": "147824",
+        "totalAssets": "1178927",
+        "equity": "938525"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "2163128",
+        "netProfit": "77335",
+        "profitAfterFinancialItems": "102482",
+        "totalAssets": "1265789",
+        "equity": "1023106"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "2478120",
+        "netProfit": "283751",
+        "profitAfterFinancialItems": "364876",
+        "totalAssets": "1287445",
+        "equity": "1045771"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040211850",
+      "phoneUrl": "tel:+4640211850",
+      "website": "https://winfield.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.winfield.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.winfield.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566652540": {
+    "orgnr": "5566652540",
+    "name": "HERRLIN PLATTSÄTTNING AB",
+    "source": "SCB",
+    "address": "KÖRSBÄRSVÄGEN 2",
+    "coAddress": "",
+    "postalCode": "30293",
+    "city": "HALMSTAD",
+    "sni": "43999",
+    "industryName": "Annan övrig specialiserad bygg- och anläggningsverksamhet",
+    "registrationDate": "2004-08-24",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är kakel- och plattsättning, putsning- och betongarbeten samt annan därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1.25",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "4922605",
+        "netProfit": "520002",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "1333758",
+        "equity": "837539"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "1627728",
+        "netProfit": "79663",
+        "profitAfterFinancialItems": "-42660",
+        "totalAssets": "430090",
+        "equity": "317537"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "2052390",
+        "netProfit": "214305",
+        "profitAfterFinancialItems": "272891",
+        "totalAssets": "647526",
+        "equity": "337874"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "2333808",
+        "netProfit": "122513",
+        "profitAfterFinancialItems": "206480",
+        "totalAssets": "671778",
+        "equity": "323569"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "1843448",
+        "netProfit": "90761",
+        "profitAfterFinancialItems": "72611",
+        "totalAssets": "739285",
+        "equity": "401055"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0103303013",
+      "phoneUrl": "tel:+46103303013",
+      "website": "https://herrlinplattsattning.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://herrlinplattsattning.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://herrlinplattsattning.se/gdpr/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
