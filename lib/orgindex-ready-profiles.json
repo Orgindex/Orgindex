@@ -5578,5 +5578,968 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5569129207": {
+    "orgnr": "5569129207",
+    "name": "Gymlagret 24 AB",
+    "source": "SCB",
+    "address": "PER HÅKANSSONS VÄG 36-38",
+    "coAddress": "",
+    "postalCode": "24138",
+    "city": "ESLÖV",
+    "sni": "46491",
+    "industryName": "Partihandel med sport- och fritidsartiklar",
+    "registrationDate": "2012-12-04",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva inköp och försäljning av träningsredskap och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1083997",
+        "netProfit": "19870",
+        "profitAfterFinancialItems": "-32961",
+        "totalAssets": "585867",
+        "equity": "194361"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1301425",
+        "netProfit": "54220",
+        "profitAfterFinancialItems": "70417",
+        "totalAssets": "776727",
+        "equity": "324491"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1714347",
+        "netProfit": "150209",
+        "profitAfterFinancialItems": "190545",
+        "totalAssets": "863255",
+        "equity": "370271"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1451140",
+        "netProfit": "-686",
+        "profitAfterFinancialItems": "11661",
+        "totalAssets": "690361",
+        "equity": "295062"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0707524574",
+      "phoneUrl": "tel:+46707524574",
+      "website": "https://gymlagret24.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://gymlagret24.se/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://gymlagret24.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569124760": {
+    "orgnr": "5569124760",
+    "name": "Skolplus AB",
+    "source": "SCB",
+    "address": "ESKILSGATAN 20",
+    "coAddress": "",
+    "postalCode": "63356",
+    "city": "ESKILSTUNA",
+    "sni": "58110",
+    "industryName": "Utgivning av böcker",
+    "registrationDate": "2012-11-30",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "15631519",
+        "netProfit": "4556351",
+        "profitAfterFinancialItems": "7329391",
+        "totalAssets": "17824972",
+        "equity": "8925560"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "13324188",
+        "netProfit": "3131593",
+        "profitAfterFinancialItems": "5098799",
+        "totalAssets": "13464328",
+        "equity": "5869209"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "12079434",
+        "netProfit": "3099000",
+        "profitAfterFinancialItems": "5123054",
+        "totalAssets": "10072873",
+        "equity": "4236627"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0760339980",
+      "phoneUrl": "tel:+46760339980",
+      "website": "https://skolplus.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://skolplus.se/about",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://skolplus.se/about",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569085219": {
+    "orgnr": "5569085219",
+    "name": "J. Berglund Elinstallationer AB",
+    "source": "SCB",
+    "address": "BOLHEDEN 112",
+    "coAddress": "",
+    "postalCode": "78068",
+    "city": "TRANSTRAND",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2012-11-01",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-04-30",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "12101735",
+        "netProfit": "820618",
+        "profitAfterFinancialItems": "916552",
+        "totalAssets": "5269884",
+        "equity": "3110464"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "13805395",
+        "netProfit": "1504098",
+        "profitAfterFinancialItems": "1902572",
+        "totalAssets": "4657866",
+        "equity": "2789846"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "10078336",
+        "netProfit": "817229",
+        "profitAfterFinancialItems": "999484",
+        "totalAssets": "3500694",
+        "equity": "1785748"
+      },
+      {
+        "periodStart": "2021-05-01",
+        "periodEnd": "2022-04-30",
+        "netRevenue": "8851924",
+        "netProfit": "995980",
+        "profitAfterFinancialItems": "1255200",
+        "totalAssets": "3980780",
+        "equity": "1468519"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705464286",
+      "phoneUrl": "tel:+46705464286",
+      "website": "https://www.jbelinst.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.jbelinst.se/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.jbelinst.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569070245": {
+    "orgnr": "5569070245",
+    "name": "Klickerförlaget Göteborg AB",
+    "source": "SCB",
+    "address": "HULTET BLOMSTERGÅRDEN 1",
+    "coAddress": "",
+    "postalCode": "43895",
+    "city": "HÄLLINGSJÖ",
+    "sni": "58110",
+    "industryName": "Utgivning av böcker",
+    "registrationDate": "2012-10-16",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2355854",
+        "netProfit": "-87373",
+        "profitAfterFinancialItems": "-87373",
+        "totalAssets": "1541175",
+        "equity": "843509"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "3233229",
+        "netProfit": "350327",
+        "profitAfterFinancialItems": "441650",
+        "totalAssets": "1562332",
+        "equity": "930882"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2939880",
+        "netProfit": "-158058",
+        "profitAfterFinancialItems": "-362058",
+        "totalAssets": "1585452",
+        "equity": "580555"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "3086333",
+        "netProfit": "335334",
+        "profitAfterFinancialItems": "424056",
+        "totalAssets": "1732232",
+        "equity": "1038614"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "3322179",
+        "netProfit": "355619",
+        "profitAfterFinancialItems": "604836",
+        "totalAssets": "1803495",
+        "equity": "953279"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "2735226",
+        "netProfit": "74641",
+        "profitAfterFinancialItems": "39469",
+        "totalAssets": "1591320",
+        "equity": "797661"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "2479972",
+        "netProfit": "233252",
+        "profitAfterFinancialItems": "299874",
+        "totalAssets": "1663361",
+        "equity": "723019"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0703008099",
+      "phoneUrl": "tel:+46703008099",
+      "website": "https://klickerforlaget.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://klickerforlaget.se/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://klickerforlaget.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569067977": {
+    "orgnr": "5569067977",
+    "name": "Global Infrateknik AB",
+    "source": "SCB",
+    "address": "LÅGSPÄNNINGSGATAN 7",
+    "coAddress": "",
+    "postalCode": "72137",
+    "city": "VÄSTERÅS",
+    "sni": "43222",
+    "industryName": "Ventilationsarbeten",
+    "registrationDate": "2012-10-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "70",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "108645439",
+        "netProfit": "37940",
+        "profitAfterFinancialItems": "770560",
+        "totalAssets": "40235792",
+        "equity": "9799374"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "166325586",
+        "netProfit": "8086951",
+        "profitAfterFinancialItems": "13898593",
+        "totalAssets": "33007401",
+        "equity": "8624052"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "176958416",
+        "netProfit": "17529386",
+        "profitAfterFinancialItems": "22321897",
+        "totalAssets": "54923052",
+        "equity": "18038501"
+      }
+    ],
+    "contactInfo": {
+      "phone": "021812950",
+      "phoneUrl": "tel:+4621812950",
+      "website": "https://www.git-ab.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.git-ab.se/kontakta-oss",
+          "name": "Official company website",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.git-ab.se/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569064545": {
+    "orgnr": "5569064545",
+    "name": "Kunskapskontoret AB",
+    "source": "SCB",
+    "address": "SMÅLANDSGATAN 19  HÖRNET",
+    "coAddress": "",
+    "postalCode": "21430",
+    "city": "MALMÖ",
+    "sni": "85594",
+    "industryName": "Personalutbildning",
+    "registrationDate": "2012-10-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "4.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "6784381",
+        "netProfit": "-612962",
+        "profitAfterFinancialItems": "-612962",
+        "totalAssets": "774293",
+        "equity": "-773496"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "6527633",
+        "netProfit": "-156592",
+        "profitAfterFinancialItems": "-156592",
+        "totalAssets": "679626",
+        "equity": "-125534"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "6539770",
+        "netProfit": "-112916",
+        "profitAfterFinancialItems": "-112916",
+        "totalAssets": "842889",
+        "equity": "31058"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "5986348",
+        "netProfit": "-347451",
+        "profitAfterFinancialItems": "-347451",
+        "totalAssets": "1314014",
+        "equity": "58974"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0101308470",
+      "phoneUrl": "tel:+46101308470",
+      "website": "https://kunskapskontoret.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://kunskapskontoret.se/pages/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://kunskapskontoret.se/pages/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569056335": {
+    "orgnr": "5569056335",
+    "name": "Tregraf tryck&dekor AB",
+    "source": "SCB",
+    "address": "BJÖRBÄCKSVÄGEN 7",
+    "coAddress": "",
+    "postalCode": "45155",
+    "city": "UDDEVALLA",
+    "sni": "18122",
+    "industryName": "Tryckning av böcker och övriga trycksaker",
+    "registrationDate": "2012-10-03",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "2353655",
+        "netProfit": "-4494",
+        "profitAfterFinancialItems": "76991",
+        "totalAssets": "1412089",
+        "equity": "292508"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "2383615",
+        "netProfit": "-14462",
+        "profitAfterFinancialItems": "-125831",
+        "totalAssets": "1336428",
+        "equity": "281002"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "3117516",
+        "netProfit": "75854",
+        "profitAfterFinancialItems": "136624",
+        "totalAssets": "1003212",
+        "equity": "259398"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "3212680",
+        "netProfit": "278213",
+        "profitAfterFinancialItems": "395563",
+        "totalAssets": "1521182",
+        "equity": "683545"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "2829330",
+        "netProfit": "196023",
+        "profitAfterFinancialItems": "333954",
+        "totalAssets": "1377062",
+        "equity": "405332"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "3523884",
+        "netProfit": "28150",
+        "profitAfterFinancialItems": "41614",
+        "totalAssets": "1574203",
+        "equity": "209309"
+      }
+    ],
+    "contactInfo": {
+      "phone": "052237005",
+      "phoneUrl": "tel:+4652237005",
+      "website": "https://tregraf.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://tregraf.se/pages/kontakt",
+          "name": "Official company website",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://tregraf.se/policies/contact-information",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569031775": {
+    "orgnr": "5569031775",
+    "name": "Slitage Stockholm AB",
+    "source": "SCB",
+    "address": "MORÄNVÄGEN 13",
+    "coAddress": "",
+    "postalCode": "18640",
+    "city": "VALLENTUNA",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "2012-09-07",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva maskinentreprenader samt handel med yrkeskläder, köp och försäljning av värdepapper och fast egendom, personaluthyrning samt härmed förenliga verksamheter.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "1974819",
+        "netProfit": "67096",
+        "profitAfterFinancialItems": "86816",
+        "totalAssets": "1576516",
+        "equity": "1001233"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "3511208",
+        "netProfit": "245064",
+        "profitAfterFinancialItems": "311270",
+        "totalAssets": "1611340",
+        "equity": "934137"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "3542857",
+        "netProfit": "140412",
+        "profitAfterFinancialItems": "270829",
+        "totalAssets": "1952402",
+        "equity": "689073"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "4934940",
+        "netProfit": "107851",
+        "profitAfterFinancialItems": "325856",
+        "totalAssets": "2005447",
+        "equity": "548661"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "4877957",
+        "netProfit": "103863",
+        "profitAfterFinancialItems": "132185",
+        "totalAssets": "1275226",
+        "equity": "440809"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0707296083",
+      "phoneUrl": "tel:+46707296083",
+      "website": "https://www.slitage.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.slitage.nu/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.slitage.nu/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569015786": {
+    "orgnr": "5569015786",
+    "name": "Danviks Sjukgymnastik i Stockholm AB",
+    "source": "SCB",
+    "address": "HÄSTHOLMSVÄGEN 29  3 TR",
+    "coAddress": "",
+    "postalCode": "13171",
+    "city": "NACKA",
+    "sni": "86950",
+    "industryName": "Fysioterapeutisk verksamhet",
+    "registrationDate": "2012-08-22",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1381227",
+        "netProfit": "149810",
+        "profitAfterFinancialItems": "188713",
+        "totalAssets": "600313",
+        "equity": "534606"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1337142",
+        "netProfit": "129210",
+        "profitAfterFinancialItems": "163303",
+        "totalAssets": "637075",
+        "equity": "564796"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1376023",
+        "netProfit": "162270",
+        "profitAfterFinancialItems": "205521",
+        "totalAssets": "688413",
+        "equity": "615586"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1146362",
+        "netProfit": "116089",
+        "profitAfterFinancialItems": "111651",
+        "totalAssets": "668518",
+        "equity": "633316"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1244265",
+        "netProfit": "86439",
+        "profitAfterFinancialItems": "108909",
+        "totalAssets": "633037",
+        "equity": "517227"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1276393",
+        "netProfit": "102733",
+        "profitAfterFinancialItems": "130749",
+        "totalAssets": "624097",
+        "equity": "430788"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1527527",
+        "netProfit": "157311",
+        "profitAfterFinancialItems": "212297",
+        "totalAssets": "465593",
+        "equity": "328054"
+      }
+    ],
+    "contactInfo": {
+      "phone": "086403160",
+      "phoneUrl": "tel:+4686403160",
+      "website": "https://www.danvikssjukgymnastik.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.danvikssjukgymnastik.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.danvikssjukgymnastik.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569012429": {
+    "orgnr": "5569012429",
+    "name": "Städservice Tamara Tsoi AB",
+    "source": "SCB",
+    "address": "VÄRMDÖVÄGEN 252",
+    "coAddress": "",
+    "postalCode": "13142",
+    "city": "NACKA",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2012-08-20",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-12-01",
+      "periodEnd": "2025-11-30",
+      "count": "21",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-12-01",
+        "periodEnd": "2025-11-30",
+        "netRevenue": "10359823",
+        "netProfit": "491819",
+        "profitAfterFinancialItems": "607170",
+        "totalAssets": "3065270",
+        "equity": "1396087"
+      },
+      {
+        "periodStart": "2023-12-01",
+        "periodEnd": "2024-11-30",
+        "netRevenue": "9750465",
+        "netProfit": "713628",
+        "profitAfterFinancialItems": "910971",
+        "totalAssets": "3209764",
+        "equity": "1704268"
+      },
+      {
+        "periodStart": "2022-12-01",
+        "periodEnd": "2023-11-30",
+        "netRevenue": "9640973",
+        "netProfit": "533935",
+        "profitAfterFinancialItems": "673675",
+        "totalAssets": "3354931",
+        "equity": "1590640"
+      },
+      {
+        "periodStart": "2021-12-01",
+        "periodEnd": "2022-11-30",
+        "netRevenue": "9608174",
+        "netProfit": "888538",
+        "profitAfterFinancialItems": "1099861",
+        "totalAssets": "3285477",
+        "equity": "1556705"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0706349993",
+      "phoneUrl": "tel:+46706349993",
+      "website": "https://www.tamarasstad.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.tamarasstad.com/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.tamarasstad.com/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
