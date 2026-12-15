@@ -40,6 +40,7 @@
     },
     "api/profile-queue-worker.js": {
       "maxDuration": 90,
+      "includeFiles": "lib/profile-queue-published.json",
       "experimentalTriggers": [
         {
           "type": "queue/v2beta",
@@ -519,4 +520,3 @@
     }
   ]
 }
-
