@@ -58,6 +58,7 @@ test('website discovery is only a lead and never bypasses existing publication p
  });
  assert.equal(evidence(row, result).writeWebsite, true);
  assert.equal(evidence(row, result).writePhone, true);
+ assert.equal(evidence({ ...row, phone: ctx.phone, phone_origin: 'registry' }, result).writePhone, true);
  assert.equal(evidence({ ...row, phone_marketing_block_type: 0 }, result), null);
  assert.equal(evidence({ ...row, phone: '0313841234', phone_origin: 'verified_site' }, result), null);
  assert.equal(await resolveWithDiscovery(row, found, async () => ({ ...ctx, exactOrg: false })), null);
