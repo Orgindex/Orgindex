@@ -20359,5 +20359,509 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5590705033": {
+    "orgnr": "5590705033",
+    "name": "Aktiebolaget Persson & Persson",
+    "source": "SCB",
+    "address": "ÖSJÖBOL 5",
+    "coAddress": "",
+    "postalCode": "36433",
+    "city": "ÅSEDA",
+    "sni": "47692",
+    "industryName": "Detaljhandel med konst samt galleriverksamhet",
+    "registrationDate": "2016-07-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "1263809",
+        "netProfit": "13441",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "1410007",
+        "equity": "891425"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "1211823",
+        "netProfit": "169733",
+        "profitAfterFinancialItems": "257327",
+        "totalAssets": "1674709",
+        "equity": "877984"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "1215345",
+        "netProfit": "200781",
+        "profitAfterFinancialItems": "342534",
+        "totalAssets": "1424892",
+        "equity": "708251"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "1254729",
+        "netProfit": "1096",
+        "profitAfterFinancialItems": "-47288",
+        "totalAssets": "1285859",
+        "equity": "507469"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "840239",
+        "netProfit": "209136",
+        "profitAfterFinancialItems": "352798",
+        "totalAssets": "1453762",
+        "equity": "506373"
+      }
+    ],
+    "contactInfo": {
+      "phone": "047417035",
+      "phoneUrl": "tel:+4647417035",
+      "website": "https://www.perssonochpersson.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.perssonochpersson.com/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.perssonochpersson.com/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-04",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5564916855": {
+    "orgnr": "5564916855",
+    "name": "AKTIEBOLAGET BRÄNDMARKS BLOMMOR",
+    "source": "SCB",
+    "address": "TRANDAREDSGATAN 133",
+    "coAddress": "",
+    "postalCode": "50761",
+    "city": "BORÅS",
+    "sni": "47761",
+    "industryName": "Detaljhandel med blommor och andra växter, frön och gödselmedel",
+    "registrationDate": "1994-08-30",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva handel med blommor och trädgårdsprodukter samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "8",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "16347681",
+        "netProfit": "2449498",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "10936783",
+        "equity": "9259026"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "17070258",
+        "netProfit": "1378326",
+        "profitAfterFinancialItems": "1739812",
+        "totalAssets": "13678362",
+        "equity": "11781068"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "17718707",
+        "netProfit": "1678311",
+        "profitAfterFinancialItems": "2136735",
+        "totalAssets": "11769123",
+        "equity": "10402742"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "16491345",
+        "netProfit": "1725894",
+        "profitAfterFinancialItems": "2174352",
+        "totalAssets": "13800414",
+        "equity": "8724431"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "16897015",
+        "netProfit": "1639758",
+        "profitAfterFinancialItems": "2082199",
+        "totalAssets": "11936687",
+        "equity": "6998537"
+      }
+    ],
+    "contactInfo": {
+      "phone": "033155533",
+      "phoneUrl": "tel:+4633155533",
+      "website": "https://www.brandmarks.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.brandmarks.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.brandmarks.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-04",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568494339": {
+    "orgnr": "5568494339",
+    "name": "Advokatfirman Engström & Co AB",
+    "source": "SCB",
+    "address": "JUNGMANSGATAN 12",
+    "coAddress": "",
+    "postalCode": "21111",
+    "city": "MALMÖ",
+    "sni": "69101",
+    "industryName": "Advokatbyråverksamhet",
+    "registrationDate": "2011-04-12",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "8.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "14512069",
+        "netProfit": "2703376",
+        "profitAfterFinancialItems": "3419714",
+        "totalAssets": "10799132",
+        "equity": "8180919"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "15223956",
+        "netProfit": "3608738",
+        "profitAfterFinancialItems": "4574165",
+        "totalAssets": "10409765",
+        "equity": "7477543"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "13156931",
+        "netProfit": "2732737",
+        "profitAfterFinancialItems": "3447099",
+        "totalAssets": "8248635",
+        "equity": "5368805"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040309070",
+      "phoneUrl": "tel:+4640309070",
+      "website": "https://www.advokat-engstrom.se/impressum/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.advokat-engstrom.se/dataskydd/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.advokat-engstrom.se/impressum/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-04",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5593339269": {
+    "orgnr": "5593339269",
+    "name": "Advokat Axeheim AB",
+    "source": "SCB",
+    "address": "SÖDRA AGNEGATAN 29",
+    "coAddress": "",
+    "postalCode": "11229",
+    "city": "STOCKHOLM",
+    "sni": "69101",
+    "industryName": "Advokatbyråverksamhet",
+    "registrationDate": "2021-09-08",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1374086",
+        "netProfit": "94510",
+        "profitAfterFinancialItems": "169057",
+        "totalAssets": "920079",
+        "equity": "672435"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1188885",
+        "netProfit": "11971",
+        "profitAfterFinancialItems": "-20449",
+        "totalAssets": "595038",
+        "equity": "377924"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1330886",
+        "netProfit": "3811",
+        "profitAfterFinancialItems": "-29126",
+        "totalAssets": "759018",
+        "equity": "365953"
+      },
+      {
+        "periodStart": "2021-09-08",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1704843",
+        "netProfit": "262142",
+        "profitAfterFinancialItems": "445437",
+        "totalAssets": "754180",
+        "equity": "362142"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0840025793",
+      "phoneUrl": "tel:+46840025793",
+      "website": "https://www.advokataxeheim.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.advokataxeheim.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.advokataxeheim.se/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-03",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568531155": {
+    "orgnr": "5568531155",
+    "name": "Implefy AB",
+    "source": "SCB",
+    "address": "HÖGBO GÅRD",
+    "coAddress": "",
+    "postalCode": "23375",
+    "city": "KLÅGERUP",
+    "sni": "62201",
+    "industryName": "Datakonsultverksamhet",
+    "registrationDate": "2011-05-17",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2022-01-01",
+      "periodEnd": "2022-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "476387",
+        "netProfit": "59594",
+        "profitAfterFinancialItems": "75140",
+        "totalAssets": "582161",
+        "equity": "367858"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "611469",
+        "netProfit": "114973",
+        "profitAfterFinancialItems": "189812",
+        "totalAssets": "556845",
+        "equity": "308265"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+46406435217",
+      "phoneUrl": "tel:+46406435217",
+      "website": "https://implefy.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://implefy.se/kontakt",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://implefy.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5594417916": {
+    "orgnr": "5594417916",
+    "name": "Ackumulera AB",
+    "source": "SCB",
+    "address": "MAILBOX 1419",
+    "coAddress": "",
+    "postalCode": "41142",
+    "city": "GÖTEBORG",
+    "sni": "47772",
+    "industryName": "Detaljhandel via internet eller postorder med ur, guldsmedsvaror och smycken",
+    "registrationDate": "2023-07-13",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "153553",
+        "netProfit": "27241",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "141468",
+        "equity": "40108"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+46108800550",
+      "phoneUrl": "tel:+46108800550",
+      "website": "https://www.diamantbanken.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.diamantbanken.com/pages/kontakt",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.diamantbanken.com/pages/kontakt",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-03",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
