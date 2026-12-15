@@ -4,6 +4,7 @@ const zlib = require('node:zlib');
 const { relatedCompanyItem } = require('../lib/seo-profile-links');
 const readyProfiles = require('../lib/ready-profile-snapshot');
 const baseProfiles = require('../lib/base-profile-seo');
+const inPlaceProfiles = require('../lib/in-place-company-profiles');
 const { industries } = require('../data/sni-2025.json');
 
 const host = 'https://www.orgindex.se';
@@ -115,7 +116,10 @@ module.exports = async (req, res) => {
     if (part !== undefined || typeof id !== 'string' || !orgPattern.test(id)) return msg(404, 'Företagssidan hittades inte');
     if (readyProfiles.has(id)) return send(200, 'text/html', readyProfiles.page(id), true);
     const entries = load(bucket(id));
-    if (Object.hasOwn(entries, id)) return send(200, 'text/html', companyPage(id, entries[id]), true);
+    if (Object.hasOwn(entries, id)) {
+      const upgraded = inPlaceProfiles.page(id);
+      return send(200, 'text/html', upgraded ?? companyPage(id, entries[id]), true);
+    }
     // Preserve the established canonical URL for existing static company pages.
     if (isStaticProfile(id)) {
       res.statusCode = 308;
