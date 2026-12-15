@@ -8521,5 +8521,986 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568762594": {
+    "orgnr": "5568762594",
+    "name": "Tälje Trädgårdsprodukter AB",
+    "source": "SCB",
+    "address": "JUMSTA 2",
+    "coAddress": "",
+    "postalCode": "15166",
+    "city": "SÖDERTÄLJE",
+    "sni": "47121",
+    "industryName": "Annan varuhus- eller stormarknadshandel",
+    "registrationDate": "2011-12-14",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-11-01",
+      "periodEnd": "2025-10-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-11-01",
+        "periodEnd": "2025-10-31",
+        "netRevenue": "2562441",
+        "netProfit": "59616",
+        "profitAfterFinancialItems": "90394",
+        "totalAssets": "800673",
+        "equity": "343785"
+      },
+      {
+        "periodStart": "2023-11-01",
+        "periodEnd": "2024-10-31",
+        "netRevenue": "2563237",
+        "netProfit": "-11669",
+        "profitAfterFinancialItems": "-68825",
+        "totalAssets": "809356",
+        "equity": "284169"
+      },
+      {
+        "periodStart": "2022-11-01",
+        "periodEnd": "2023-10-31",
+        "netRevenue": "2328460",
+        "netProfit": "4191",
+        "profitAfterFinancialItems": "1891",
+        "totalAssets": "846186",
+        "equity": "295839"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-10-31",
+        "netRevenue": "2525028",
+        "netProfit": "54780",
+        "profitAfterFinancialItems": "61853",
+        "totalAssets": "892380",
+        "equity": "291647"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2989311",
+        "netProfit": "140197",
+        "profitAfterFinancialItems": "231858",
+        "totalAssets": "1659745",
+        "equity": "236867"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "3056217",
+        "netProfit": "239834",
+        "profitAfterFinancialItems": "260303",
+        "totalAssets": "1431077",
+        "equity": "294670"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-550 981 35",
+      "phoneUrl": "tel:+46855098135",
+      "website": "https://taljetradgardsprodukter.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://taljetradgardsprodukter.se/kontakt",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://taljetradgardsprodukter.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568729825": {
+    "orgnr": "5568729825",
+    "name": "Fagers Express AB",
+    "source": "SCB",
+    "address": "HILDEDALSGATAN 16",
+    "coAddress": "",
+    "postalCode": "41705",
+    "city": "GÖTEBORG",
+    "sni": "49420",
+    "industryName": "Flyttjänster",
+    "registrationDate": "2011-11-23",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2276000",
+        "netProfit": "198000",
+        "profitAfterFinancialItems": "198000",
+        "totalAssets": "412000",
+        "equity": "-189000"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2386000",
+        "netProfit": "327000",
+        "profitAfterFinancialItems": "327000",
+        "totalAssets": "388000",
+        "equity": "-387000"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2378423",
+        "netProfit": "374175",
+        "profitAfterFinancialItems": "374175",
+        "totalAssets": "328027",
+        "equity": "-714516"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031-500 195",
+      "phoneUrl": "tel:+4631500195",
+      "website": "https://fagersexpress.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://fagersexpress.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://fagersexpress.com/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568715063": {
+    "orgnr": "5568715063",
+    "name": "Skåne Hobby AB",
+    "source": "SCB",
+    "address": "FLÄDIE KYRKVÄG 2",
+    "coAddress": "",
+    "postalCode": "23791",
+    "city": "BJÄRRED",
+    "sni": "47789",
+    "industryName": "Övrig specialiserad detaljhandel",
+    "registrationDate": "2011-11-10",
+    "employeesStatus": "available",
+    "businessDescription": "Uthyrning av lokal och hyreslägenheter. Liten del av försäljning hobby artiklar.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1181951",
+        "netProfit": "15310",
+        "profitAfterFinancialItems": "19279",
+        "totalAssets": "651762",
+        "equity": "383984"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "0",
+        "netProfit": "3049",
+        "profitAfterFinancialItems": "3049",
+        "totalAssets": "418925",
+        "equity": "368674"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1852119",
+        "netProfit": "68309",
+        "profitAfterFinancialItems": "73086",
+        "totalAssets": "493373",
+        "equity": "365625"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2459578",
+        "netProfit": "3594",
+        "profitAfterFinancialItems": "4687",
+        "totalAssets": "1106725",
+        "equity": "297315"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2273644",
+        "netProfit": "-20222",
+        "profitAfterFinancialItems": "-20222",
+        "totalAssets": "950617",
+        "equity": "293721"
+      }
+    ],
+    "contactInfo": {
+      "phone": "046-247 114",
+      "phoneUrl": "tel:+4646247114",
+      "website": "https://skanehobby.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://skanehobby.se/kontakt/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://skanehobby.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568703762": {
+    "orgnr": "5568703762",
+    "name": "Violas Team AB",
+    "source": "SCB",
+    "address": "FORNEBOVÄGEN 6",
+    "coAddress": "",
+    "postalCode": "18493",
+    "city": "ÅKERSBERGA",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2011-11-02",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva hushållsnära tjänster, byggverksamhet samt förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "28",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "20625580",
+        "netProfit": "288494",
+        "profitAfterFinancialItems": "537488",
+        "totalAssets": "8335049",
+        "equity": "2596075"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "29995087",
+        "netProfit": "1774661",
+        "profitAfterFinancialItems": "3010100",
+        "totalAssets": "8179200",
+        "equity": "2707581"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-442 10 85",
+      "phoneUrl": "tel:+46704421085",
+      "website": "https://violasteam.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://violasteam.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://violasteam.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568660756": {
+    "orgnr": "5568660756",
+    "name": "Kris & Hjärta AB",
+    "source": "SCB",
+    "address": "KRANKAJEN 18  LGH 1003",
+    "coAddress": "",
+    "postalCode": "21112",
+    "city": "MALMÖ",
+    "sni": "85594",
+    "industryName": "Personalutbildning",
+    "registrationDate": "2011-09-30",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2535425",
+        "netProfit": "225940",
+        "profitAfterFinancialItems": "287117",
+        "totalAssets": "1297480",
+        "equity": "950095"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1715545",
+        "netProfit": "9489",
+        "profitAfterFinancialItems": "-187570",
+        "totalAssets": "898502",
+        "equity": "724155"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1907833",
+        "netProfit": "7133",
+        "profitAfterFinancialItems": "-31793",
+        "totalAssets": "1058181",
+        "equity": "714666"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1893540",
+        "netProfit": "209670",
+        "profitAfterFinancialItems": "356552",
+        "totalAssets": "1113371",
+        "equity": "707533"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1511633",
+        "netProfit": "215437",
+        "profitAfterFinancialItems": "364476",
+        "totalAssets": "872147",
+        "equity": "547864"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "825842",
+        "netProfit": "5707",
+        "profitAfterFinancialItems": "9034",
+        "totalAssets": "493230",
+        "equity": "332427"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1238639",
+        "netProfit": "63946",
+        "profitAfterFinancialItems": "108696",
+        "totalAssets": "582761",
+        "equity": "326720"
+      }
+    ],
+    "contactInfo": {
+      "phone": "073-397 08 84",
+      "phoneUrl": "tel:+46733970884",
+      "website": "https://www.kris-hjarta.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.kris-hjarta.se/kontakta-oss/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.kris-hjarta.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568655186": {
+    "orgnr": "5568655186",
+    "name": "Floke Ekonomi AB",
+    "source": "SCB",
+    "address": "KYRKOGATAN 13",
+    "coAddress": "",
+    "postalCode": "74531",
+    "city": "ENKÖPING",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2011-09-23",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "6155855",
+        "netProfit": "177343",
+        "profitAfterFinancialItems": "305890",
+        "totalAssets": "2532056",
+        "equity": "629814"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "4966973",
+        "netProfit": "20005",
+        "profitAfterFinancialItems": "27771",
+        "totalAssets": "1939201",
+        "equity": "452471"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "3982164",
+        "netProfit": "3085",
+        "profitAfterFinancialItems": "29361",
+        "totalAssets": "1420762",
+        "equity": "432466"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "3633539",
+        "netProfit": "165524",
+        "profitAfterFinancialItems": "334977",
+        "totalAssets": "1419012",
+        "equity": "429380"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "2327291",
+        "netProfit": "70341",
+        "profitAfterFinancialItems": "-110509",
+        "totalAssets": "1147591",
+        "equity": "263856"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "2230246",
+        "netProfit": "33262",
+        "profitAfterFinancialItems": "47189",
+        "totalAssets": "1234970",
+        "equity": "193515"
+      },
+      {
+        "periodStart": "2018-09-01",
+        "periodEnd": "2019-08-31",
+        "netRevenue": "2323192",
+        "netProfit": "10192",
+        "profitAfterFinancialItems": "20199",
+        "totalAssets": "941726",
+        "equity": "160253"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-852 65 66",
+      "phoneUrl": "tel:+46708526566",
+      "website": "https://floke.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://floke.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://floke.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568646151": {
+    "orgnr": "5568646151",
+    "name": "RG3 Scandinavia AB",
+    "source": "SCB",
+    "address": "MOMMOS VÄG 8",
+    "coAddress": "",
+    "postalCode": "79432",
+    "city": "ORSA",
+    "sni": "95320",
+    "industryName": "Reparation och underhåll av motorcyklar",
+    "registrationDate": "2011-09-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2022-01-01",
+      "periodEnd": "2022-12-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "7733257",
+        "netProfit": "424651",
+        "profitAfterFinancialItems": "720742",
+        "totalAssets": "3006092",
+        "equity": "735874"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "7077586",
+        "netProfit": "551451",
+        "profitAfterFinancialItems": "925968",
+        "totalAssets": "2512314",
+        "equity": "661223"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "5463355",
+        "netProfit": "146394",
+        "profitAfterFinancialItems": "251640",
+        "totalAssets": "1481935",
+        "equity": "309772"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "4491091",
+        "netProfit": "208632",
+        "profitAfterFinancialItems": "346259",
+        "totalAssets": "961448",
+        "equity": "309843"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-209 91 22",
+      "phoneUrl": "tel:+46702099122",
+      "website": "https://www.rg3scandinavia.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.rg3scandinavia.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.rg3scandinavia.com/pages/contact",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568639057": {
+    "orgnr": "5568639057",
+    "name": "Renshai AB",
+    "source": "SCB",
+    "address": "HARMONIGATAN 2",
+    "coAddress": "",
+    "postalCode": "42668",
+    "city": "VÄSTRA FRÖLUNDA",
+    "sni": "81100",
+    "industryName": "Fastighetsrelaterad stödverksamhet",
+    "registrationDate": "2011-09-08",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall agera holdingbolag, bedriva konsultverksamhet inom redovisning, träning, hälsa, förvaltning av fastigheter samt värdepapper och därmed förenlig verksamhet. Bolaget skall också bedriva caféverksamhet samt handel med klockor.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "176742",
+        "netProfit": "-61732",
+        "profitAfterFinancialItems": "-61732",
+        "totalAssets": "7741494",
+        "equity": "373095"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "146506",
+        "netProfit": "-820970",
+        "profitAfterFinancialItems": "-820970",
+        "totalAssets": "9490221",
+        "equity": "434827"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "327003",
+        "netProfit": "-213472",
+        "profitAfterFinancialItems": "-213472",
+        "totalAssets": "8920707",
+        "equity": "55797"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "2190585",
+        "netProfit": "-936",
+        "profitAfterFinancialItems": "-936",
+        "totalAssets": "7454848",
+        "equity": "49269"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "1580523",
+        "netProfit": "-194325",
+        "profitAfterFinancialItems": "-266325",
+        "totalAssets": "4918668",
+        "equity": "50205"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0303700695",
+      "phoneUrl": "tel:+46303700695",
+      "website": "https://tassverket.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://tassverket.se/villkor/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://tassverket.se/integritet/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568636954": {
+    "orgnr": "5568636954",
+    "name": "Storbacken Development AB",
+    "source": "SCB",
+    "address": "GRUBBEVÄGEN 35",
+    "coAddress": "",
+    "postalCode": "90354",
+    "city": "UMEÅ",
+    "sni": "43310",
+    "industryName": "Puts-, fasad- och stuckatörsarbeten",
+    "registrationDate": "2011-09-07",
+    "employeesStatus": "missing",
+    "businessDescription": "Föremålet för bolagets verksamhet är att bedriva sanering, rengöring renovering, blästring av fastigheter, båtar och inom industri. Försäljning av utrustning och produkter förenligt med blästringsverksamhet. Konsultverksamhet inom affärsutveckling, förvaltning av värdepapper och fastigheter samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1321353",
+        "netProfit": "212842",
+        "profitAfterFinancialItems": "317107",
+        "totalAssets": "639410",
+        "equity": "390071"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1621322",
+        "netProfit": "157376",
+        "profitAfterFinancialItems": "216272",
+        "totalAssets": "890996",
+        "equity": "477229"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1182351",
+        "netProfit": "12337",
+        "profitAfterFinancialItems": "-62716",
+        "totalAssets": "637849",
+        "equity": "419853"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1253983",
+        "netProfit": "46912",
+        "profitAfterFinancialItems": "-19423",
+        "totalAssets": "851691",
+        "equity": "507516"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-571 99 88",
+      "phoneUrl": "tel:+46705719988",
+      "website": "https://takinorr.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://takinorr.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://takinorr.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568611668": {
+    "orgnr": "5568611668",
+    "name": "Elixair Inomhusmiljö AB",
+    "source": "SCB",
+    "address": "EDAGRÄND 8  ELIXAIR INOMHUSMILJÖ AB",
+    "coAddress": "",
+    "postalCode": "12350",
+    "city": "FARSTA",
+    "sni": "46141",
+    "industryName": "Provisionshandel med maskiner, industriell utrustning, fartyg och luftfartyg utom kontorsutrustning och datorer",
+    "registrationDate": "2011-08-15",
+    "employeesStatus": "available",
+    "businessDescription": "Försäljning och uthyrning av luftrenare och ventilations aggregat samt centraldammsugare för större bygg arbetsplatser. Försäljning av plywoodskivor, faner skivor, trä skivor och därmed förenlig verksamhet. (försäljning bland annat via webbutik). Utförande av luftprovs tester. Installation av luftrenare, ventilations aggregat, ombyggnationer vid installationer av luftrenare och installationer av ventilations aggregat. Försäljning och uthyrning av centraldammsugare. Installationer huvudsakligen på byggarbetsplaser, eller vid sanering av fastigheter, samt utförande av städ, renhållnings uppdrag. Egen tillverkning av Centraldammsugare för stora byggarbetsplatser används under byggtiden eller under renovering och sanering, även tillverkning av luftrenare. Uthyrning och försäljning av bygg-dammsugare, avfuktare. Service och underhåll kopplat till verksamheten. Transporter av verksamhetens produkteroch tjänster. Fastighets underhåll. Installationer av företagets produkter, fasta installationer samt uinstallationer och demonteringar av företagets uthyrningsprodukter.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "1.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "204800",
+        "netProfit": "-73212",
+        "profitAfterFinancialItems": "-73212",
+        "totalAssets": "161868",
+        "equity": "-3609"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "222065",
+        "netProfit": "-102827",
+        "profitAfterFinancialItems": "-102827",
+        "totalAssets": "180315",
+        "equity": "69603"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "340289",
+        "netProfit": "-3417",
+        "profitAfterFinancialItems": "-47704",
+        "totalAssets": "239052",
+        "equity": "172430"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "311442",
+        "netProfit": "20015",
+        "profitAfterFinancialItems": "20001",
+        "totalAssets": "259574",
+        "equity": "175847"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "250294",
+        "netProfit": "1886",
+        "profitAfterFinancialItems": "-37969",
+        "totalAssets": "238163",
+        "equity": "155832"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "282057",
+        "netProfit": "77795",
+        "profitAfterFinancialItems": "26033",
+        "totalAssets": "338009",
+        "equity": "203946"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0841021900",
+      "phoneUrl": "tel:+46841021900",
+      "website": "https://www.plywoodbutiken.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.plywoodbutiken.se/anvandar-och-kopvillkor/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.plywoodbutiken.se/anvandar-och-kopvillkor/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
