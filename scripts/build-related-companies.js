@@ -9,6 +9,7 @@ const { industries } = require('../data/sni-2025.json');
 const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-links');
 const { validateRelatedRoutes } = require('../api/company-seo-extra');
 const baseProfiles = require('../lib/base-profile-seo');
+const { writePublishedIds } = require('../lib/profile-queue-published');
 
 const root = path.join(__dirname, '..');
 const staticFiles = [
@@ -190,6 +191,7 @@ async function main() {
   await client.end().catch(() => {});
  }
  const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
+ await writePublishedIds([...routes.keys(), ...baseIds]);
  console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
  const stats = await writeSnapshot(output, pages, snapshot, routes);
  if (requireSnapshot && stats.enriched < minProductionEnriched) {

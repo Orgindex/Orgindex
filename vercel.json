@@ -38,8 +38,12 @@
     "api/company-seo-extra.js": {
       "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html,sitemap-bolag.xml}"
     },
+    "api/profile-queue-start.js": {
+      "includeFiles": "lib/profile-queue-published.json"
+    },
     "api/profile-queue-worker.js": {
       "maxDuration": 90,
+      "includeFiles": "lib/profile-queue-published.json",
       "experimentalTriggers": [
         {
           "type": "queue/v2beta",
@@ -519,4 +523,3 @@
     }
   ]
 }
-
