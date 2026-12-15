@@ -1,0 +1,139 @@
+{
+  "5560377169": {
+    "orgnr": "5560377169",
+    "name": "RTB Revision AB",
+    "source": "SCB",
+    "address": "BOX 1815",
+    "postalCode": "70118",
+    "city": "ÖREBRO",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "5154344",
+        "netProfit": "1068391",
+        "profitAfterFinancialItems": "1268130",
+        "totalAssets": "3784478",
+        "equity": "2085716"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "5054934",
+        "netProfit": "947014",
+        "profitAfterFinancialItems": "1433435",
+        "totalAssets": "3638001",
+        "equity": "2017325"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "4521057",
+        "netProfit": "934825",
+        "profitAfterFinancialItems": "1207793",
+        "totalAssets": "3733970",
+        "equity": "2070311"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "4260257",
+        "netProfit": "1080554",
+        "profitAfterFinancialItems": "989505",
+        "totalAssets": "3705064",
+        "equity": "1935486"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "4958438",
+        "netProfit": "865232",
+        "profitAfterFinancialItems": "1083035",
+        "totalAssets": "3804220",
+        "equity": "1654932"
+      }
+    ],
+    "contactInfo": {
+      "phone": "019140440",
+      "phoneUrl": "tel:+4619140440",
+      "website": "https://rtbrevision.se/",
+      "sources": [
+        {
+          "url": "https://rtbrevision.se/kontakt/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    }
+  },
+  "5560452210": {
+    "orgnr": "5560452210",
+    "name": "N.H. NORDSTRÖM AKTIEBOLAG",
+    "source": "SCB",
+    "address": "ODENGATAN 42",
+    "postalCode": "21614",
+    "city": "LIMHAMN",
+    "sni": "43229",
+    "industryName": "Övriga VVS-arbeten",
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "52976141",
+        "netProfit": "3563999",
+        "profitAfterFinancialItems": "4457231",
+        "totalAssets": "24606750",
+        "equity": "8869257"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "46222127",
+        "netProfit": "482753",
+        "profitAfterFinancialItems": "662442",
+        "totalAssets": "22365708",
+        "equity": "6305258"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "35569174",
+        "netProfit": "1929669",
+        "profitAfterFinancialItems": "2438853",
+        "totalAssets": "19035999",
+        "equity": "6822505"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "40060087",
+        "netProfit": "3195406",
+        "profitAfterFinancialItems": "3751807",
+        "totalAssets": "18967162",
+        "equity": "7892834"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040153005",
+      "phoneUrl": "tel:+4640153005",
+      "website": "https://www.nh-nordstrom.se/",
+      "sources": [
+        {
+          "url": "https://www.nh-nordstrom.se/kontakta-oss/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    }
+  }
+}
