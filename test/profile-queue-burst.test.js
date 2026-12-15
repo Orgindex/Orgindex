@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { before, test } = require('node:test');
 const { validOrg } = require('../lib/profile-queue-core');
-const { PROD, processStep } = require('../lib/profile-queue-service');
+const { PROD, processStep, verifyPending } = require('../lib/profile-queue-service');
 const { SELECT_PUBLISHED, SAVE, RETRY } = require('../lib/profile-queue-sql');
 
 const ids = Array.from({ length: 900 }, (_, i) => String(5568000000 + i)).filter(validOrg);
@@ -79,28 +79,28 @@ test('one message processes five ordered groups and advances its step once', asy
  const db = clientFor();
  const verifierRun = verifier();
  const run = await processStep(db.client, PROD, message, verifierRun.resolve);
- assert.deepEqual(db.saved, ids.slice(0, 50));
+ assert.deepEqual(db.saved, ids.slice(0, 60));
  assert.deepEqual(db.commits.map(state => state.last_step), [40, 40, 40, 40, 41]);
  assert.equal(run.state.delay, 300);
  assert.equal(run.receipt.groups, 5);
- assert.equal(run.receipt.scanned, 50);
- assert.equal(run.receipt.saved, 50);
+ assert.equal(run.receipt.scanned, 60);
+ assert.equal(run.receipt.saved, 60);
  assert.equal(run.receipt.partial, false);
- assert.equal(verifierRun.peak(), 10);
+ assert.equal(verifierRun.peak(), 12);
  assert.equal((await processStep(db.client, PROD, message, verifierRun.resolve)).receipt, null);
- assert.equal(db.saved.length, 50);
+ assert.equal(db.saved.length, 60);
 });
 
 test('a retried message resumes committed groups without repeating writes', async () => {
  const db = clientFor({ failAt: 3 });
  const verifierRun = verifier();
  await assert.rejects(processStep(db.client, PROD, message, verifierRun.resolve), /test connection loss/);
- assert.deepEqual(db.saved, ids.slice(0, 20));
+ assert.deepEqual(db.saved, ids.slice(0, 24));
  assert.equal(db.state().receipt.groups, 2);
  assert.equal(db.state().last_step, 40);
  const run = await processStep(db.client, PROD, message, verifierRun.resolve);
- assert.deepEqual(db.saved, ids.slice(0, 50));
- assert.equal(run.receipt.saved, 50);
+ assert.deepEqual(db.saved, ids.slice(0, 60));
+ assert.equal(run.receipt.saved, 60);
  assert.equal(run.state.last_step, 41);
 });
 
@@ -108,8 +108,33 @@ test('source errors stop the burst while the next ordinary run stays scheduled',
  const db = clientFor();
  const run = await processStep(db.client, PROD, message, async () => { throw new Error('timeout'); });
  assert.equal(run.receipt.groups, 1);
- assert.equal(run.receipt.retry, 10);
+ assert.equal(run.receipt.retry, 12);
  assert.equal(run.receipt.saved, 0);
  assert.equal(run.state.last_step, 41);
  assert.equal(run.state.delay, 300);
+});
+
+test('public verification can check a full production group', async () => {
+ const checkedIds = ids.slice(0, 12);
+ const pending = checkedIds.map(orgnr => ({
+  orgnr, expected_website: website, expected_phone: '031123456',
+ }));
+ const verified = [];
+ const client = {
+  async query(sql, params) {
+   if (sql.startsWith('SELECT orgnr,expected_phone')) {
+    assert.deepEqual(params, [12]);
+    return { rows: pending };
+   }
+   verified.push(params[0]);
+   return { rowCount: 1 };
+  },
+ };
+ const result = await verifyPending(client, PROD, async (_, orgnr) => ({
+  orgnr,
+  contactInfo: { phone: '031123456', website },
+  annualAccounts: [{ periodEnd: '2025-12-31', netRevenue: 2000000, netProfit: 100000 }],
+ }));
+ assert.deepEqual(result, { checked: 12, verified: 12 });
+ assert.deepEqual(verified, checkedIds);
 });
