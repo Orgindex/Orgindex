@@ -11,29 +11,31 @@ function idFor(n) {
  for(let i=0;i<10;i++) if (base.validId(prefix+i)) return prefix+i;
  throw Error('cannot generate test orgnr');
 }
-test('100k unique verified-format IDs, no overlap, valid XML partitions', async () => {
+test('200k unique verified-format IDs, no overlap, valid XML partitions', async () => {
  const existing = new Map(Array.from({length: 100}, (_,i) => [idFor(i), '/bolag/' + idFor(i)]));
- const rows = Array.from({length: 100200}, (_,i) => ({orgnr:idFor(i)}));
+ const rows = Array.from({length: 200200}, (_,i) => ({orgnr:idFor(i)}));
  rows.unshift({orgnr:'9001011234'}, rows[100]);
  const selected = await base.selectIds({query: async (sql, params) => {
   assert.match(sql,/LEFT JOIN published/); assert.match(sql,/c.source = 'SCB'/);
-  assert.equal(params[0].length,100); assert.equal(params[1],120000);
+  assert.equal(params[0].length,100); assert.equal(params[1],240000);
   return {rows};
  }}, existing);
- assert.equal(selected.length,100000);
+ assert.equal(selected.length,200000);
+ const previous = await base.selectIds({query: async () => ({rows})}, existing, 100000);
+ assert.deepEqual(selected.slice(0,100000), previous);
  assert.ok(selected.every(id => !existing.has(id) && base.validId(id)));
  const dir = await fs.mkdtemp(path.join(os.tmpdir(),'base-seo-test-'));
  try {
-  assert.deepEqual(await base.writeSitemaps(dir,selected), {profiles:100000,parts:4});
+  assert.deepEqual(await base.writeSitemaps(dir,selected), {profiles:200000,parts:8});
   const index = await fs.readFile(path.join(dir,'sitemap-bolag-base.xml'),'utf8');
-  assert.equal((index.match(/<sitemap>/g)||[]).length,4);
+  assert.equal((index.match(/<sitemap>/g)||[]).length,8);
   const all = [];
-  for(let i=1;i<=4;i++) {
+  for(let i=1;i<=8;i++) {
    const xml = await fs.readFile(path.join(dir,'sitemap-bolag-base-'+i+'.xml'),'utf8');
    const part = [...xml.matchAll(/<loc>https:\/\/www\.orgindex\.se\/bolag\/foretag\/(\d{10})<\/loc>/g)].map(m=>m[1]);
    assert.equal(part.length,25000); all.push(...part);
   }
-  assert.equal(new Set(all).size,100000);
+  assert.equal(new Set(all).size,200000);
   assert.deepEqual(all,selected);
  } finally { await fs.rm(dir,{recursive:true,force:true}); }
 });
