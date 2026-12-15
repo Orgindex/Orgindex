@@ -1,0 +1,115 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { before, test } = require('node:test');
+const { validOrg } = require('../lib/profile-queue-core');
+const { PROD, processStep } = require('../lib/profile-queue-service');
+const { SELECT_PUBLISHED, SAVE, RETRY } = require('../lib/profile-queue-sql');
+
+const ids = Array.from({ length: 900 }, (_, i) => String(5568000000 + i)).filter(validOrg);
+const manifestPath = path.join(__dirname, '../lib/profile-queue-published.json');
+const website = 'https://example.com/';
+const message = { job: PROD.job, step: 41 };
+
+before(t => {
+ const readFile = fs.readFile;
+ t.mock.method(fs, 'readFile', (filename, ...options) => filename === manifestPath
+  ? Promise.resolve(JSON.stringify(ids)) : readFile(filename, ...options));
+});
+
+function clientFor({ failAt } = {}) {
+ let state = { cursor: '0000000000', enabled: true, last_step: 40, receipt: null };
+ let pendingState;
+ let selectionCount = 0;
+ let pendingSaves = [];
+ const saved = [];
+ const commits = [];
+ const client = {
+  async query(sql, params) {
+   if (sql === 'BEGIN') {
+    pendingState = state;
+    pendingSaves = [];
+   } else if (sql === 'COMMIT') {
+    state = pendingState;
+    saved.push(...pendingSaves);
+    if (state.receipt) commits.push(state);
+   } else if (sql === 'ROLLBACK') {
+    pendingSaves = [];
+   } else if (sql.includes('pg_try_advisory_xact_lock')) {
+    return { rows: [{ locked: true }] };
+   } else if (sql.startsWith('SELECT * FROM orgindex_profile_queue_state')) {
+    return { rows: [state] };
+   } else if (sql === SELECT_PUBLISHED) {
+    if (++selectionCount === failAt) throw new Error('test connection loss');
+    return { rows: params[0].slice(0, params[2]).map(orgnr => ({ orgnr,
+     website_url: website, phone: null, phone_origin: null, phone_marketing_block_type: 1,
+    })) };
+   } else if (sql === SAVE) {
+    assert.ok(!saved.includes(params[0]));
+    pendingSaves.push(params[0]);
+    return { rowCount: 1 };
+   } else if (sql.startsWith('UPDATE orgindex_profile_queue_state SET cursor=')) {
+    const [, cursor, last_step, enabled, delay, receipt] = params;
+    pendingState = { cursor, last_step, enabled, delay, receipt: JSON.parse(receipt) };
+    return { rows: [pendingState] };
+   } else if (sql !== RETRY) {
+    assert.fail(`Unexpected SQL: ${sql}`);
+   }
+   return { rows: [] };
+  },
+ };
+ return { client, saved, commits, state: () => state };
+}
+
+function verifier() {
+ let active = 0;
+ let peak = 0;
+ return {
+  async resolve({ orgnr }) {
+   peak = Math.max(peak, ++active);
+   await Promise.resolve();
+   active--;
+   return { orgnr, website, source: `${website}kontakt`, phone: '031123456', exactOrg: true, publicPrimary: true };
+  },
+  peak: () => peak,
+ };
+}
+
+test('one message processes five ordered groups and advances its step once', async () => {
+ const db = clientFor();
+ const verifierRun = verifier();
+ const run = await processStep(db.client, PROD, message, verifierRun.resolve);
+ assert.deepEqual(db.saved, ids.slice(0, 50));
+ assert.deepEqual(db.commits.map(state => state.last_step), [40, 40, 40, 40, 41]);
+ assert.equal(run.state.delay, 300);
+ assert.equal(run.receipt.groups, 5);
+ assert.equal(run.receipt.scanned, 50);
+ assert.equal(run.receipt.saved, 50);
+ assert.equal(run.receipt.partial, false);
+ assert.equal(verifierRun.peak(), 10);
+ assert.equal((await processStep(db.client, PROD, message, verifierRun.resolve)).receipt, null);
+ assert.equal(db.saved.length, 50);
+});
+
+test('a retried message resumes committed groups without repeating writes', async () => {
+ const db = clientFor({ failAt: 3 });
+ const verifierRun = verifier();
+ await assert.rejects(processStep(db.client, PROD, message, verifierRun.resolve), /test connection loss/);
+ assert.deepEqual(db.saved, ids.slice(0, 20));
+ assert.equal(db.state().receipt.groups, 2);
+ assert.equal(db.state().last_step, 40);
+ const run = await processStep(db.client, PROD, message, verifierRun.resolve);
+ assert.deepEqual(db.saved, ids.slice(0, 50));
+ assert.equal(run.receipt.saved, 50);
+ assert.equal(run.state.last_step, 41);
+});
+
+test('source errors stop the burst while the next ordinary run stays scheduled', async () => {
+ const db = clientFor();
+ const run = await processStep(db.client, PROD, message, async () => { throw new Error('timeout'); });
+ assert.equal(run.receipt.groups, 1);
+ assert.equal(run.receipt.retry, 10);
+ assert.equal(run.receipt.saved, 0);
+ assert.equal(run.state.last_step, 41);
+ assert.equal(run.state.delay, 300);
+});
