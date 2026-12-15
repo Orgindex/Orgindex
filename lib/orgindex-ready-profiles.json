@@ -11374,5 +11374,968 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5567886394": {
+    "orgnr": "5567886394",
+    "name": "Design From Sweden AB",
+    "source": "SCB",
+    "address": "VARVSGATAN 14",
+    "coAddress": "",
+    "postalCode": "57257",
+    "city": "OSKARSHAMN",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2009-09-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1697013",
+        "netProfit": "428573",
+        "profitAfterFinancialItems": "509638",
+        "totalAssets": "904388",
+        "equity": "553232"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2185653",
+        "netProfit": "85001",
+        "profitAfterFinancialItems": "110194",
+        "totalAssets": "602926",
+        "equity": "254659"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1732787",
+        "netProfit": "747",
+        "profitAfterFinancialItems": "-91786",
+        "totalAssets": "585807",
+        "equity": "169658"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2036458",
+        "netProfit": "67965",
+        "profitAfterFinancialItems": "126299",
+        "totalAssets": "1000850",
+        "equity": "268911"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0491-222 22",
+      "phoneUrl": "tel:+4649122222",
+      "website": "https://designfromsweden.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://designfromsweden.se/kontakta-oss/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://designfromsweden.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567863203": {
+    "orgnr": "5567863203",
+    "name": "J Därth AB",
+    "source": "SCB",
+    "address": "SJÖBÅGEN 2 B",
+    "coAddress": "",
+    "postalCode": "35222",
+    "city": "VÄXJÖ",
+    "sni": "86950",
+    "industryName": "Fysioterapeutisk verksamhet",
+    "registrationDate": "2009-07-22",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är naprapati, coaching, friskvård, stresshantering, rehabilitering samt kommunikation och utbildning inom dessa områden samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "966883",
+        "netProfit": "5943",
+        "profitAfterFinancialItems": "38443",
+        "totalAssets": "667221",
+        "equity": "492816"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1155916",
+        "netProfit": "127324",
+        "profitAfterFinancialItems": "202506",
+        "totalAssets": "696712",
+        "equity": "486872"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1039224",
+        "netProfit": "76900",
+        "profitAfterFinancialItems": "150406",
+        "totalAssets": "613704",
+        "equity": "409549"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "801102",
+        "netProfit": "4610",
+        "profitAfterFinancialItems": "255",
+        "totalAssets": "473102",
+        "equity": "332649"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "920336",
+        "netProfit": "85666",
+        "profitAfterFinancialItems": "147928",
+        "totalAssets": "485605",
+        "equity": "328039"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1019396",
+        "netProfit": "330",
+        "profitAfterFinancialItems": "2804",
+        "totalAssets": "375630",
+        "equity": "242373"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1061113",
+        "netProfit": "42031",
+        "profitAfterFinancialItems": "75033",
+        "totalAssets": "365118",
+        "equity": "242043"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0730594414",
+      "phoneUrl": "tel:+46730594414",
+      "website": "https://www.ryggakutenvaxjo.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.ryggakutenvaxjo.se/hitta-hit",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.ryggakutenvaxjo.se/hitta-hit",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567864250": {
+    "orgnr": "5567864250",
+    "name": "Luftkontroll i Dalarna AB",
+    "source": "SCB",
+    "address": "YTTRE HEDEN 96 A",
+    "coAddress": "",
+    "postalCode": "78390",
+    "city": "SÄTER",
+    "sni": "43222",
+    "industryName": "Ventilationsarbeten",
+    "registrationDate": "2009-07-24",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "4469369",
+        "netProfit": "53298",
+        "profitAfterFinancialItems": "-93354",
+        "totalAssets": "2597303",
+        "equity": "1753926"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "4988155",
+        "netProfit": "332231",
+        "profitAfterFinancialItems": "457117",
+        "totalAssets": "2817030",
+        "equity": "1900628"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "5007609",
+        "netProfit": "94466",
+        "profitAfterFinancialItems": "-370219",
+        "totalAssets": "2642842",
+        "equity": "1818397"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705096100",
+      "phoneUrl": "tel:+46705096100",
+      "website": "https://ventilationdalarna.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://ventilationdalarna.se/kontakt/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://ventilationdalarna.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567857700": {
+    "orgnr": "5567857700",
+    "name": "Öhlén & Fält Spar och Försäkring AB",
+    "source": "SCB",
+    "address": "JÄRNAGATAN 16  BADHOTELLET",
+    "coAddress": "",
+    "postalCode": "15173",
+    "city": "SÖDERTÄLJE",
+    "sni": "66220",
+    "industryName": "Verksamhet utförd av försäkringsombud och försäkringsmäklare",
+    "registrationDate": "2009-07-10",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva förmedling inom försäkringar, placeringar och finansiella tjänster samt konsultation och utbildning inom nämnda området.",
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "3803360",
+        "netProfit": "785175",
+        "profitAfterFinancialItems": "991950",
+        "totalAssets": "1707634",
+        "equity": "885175"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "4483244",
+        "netProfit": "1024914",
+        "profitAfterFinancialItems": "1305362",
+        "totalAssets": "1869949",
+        "equity": "1124914"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "4514402",
+        "netProfit": "1084382",
+        "profitAfterFinancialItems": "1372013",
+        "totalAssets": "2835947",
+        "equity": "2491104"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "4266654",
+        "netProfit": "907486",
+        "profitAfterFinancialItems": "712386",
+        "totalAssets": "2293144",
+        "equity": "1706721"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0855076060",
+      "phoneUrl": "tel:+46855076060",
+      "website": "https://ohlenfalt.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://ohlenfalt.se/wp-content/uploads/2025/03/Forkopsinformation-Ohlen-Falt-Spar-och-Forsakring-AB-202503.pdf",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://ohlenfalt.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567825707": {
+    "orgnr": "5567825707",
+    "name": "Electro-Mobile Scandinavia AB",
+    "source": "SCB",
+    "address": "NYSÄTERSVÄGEN 11",
+    "coAddress": "",
+    "postalCode": "74142",
+    "city": "KNIVSTA",
+    "sni": "29310",
+    "industryName": "Tillverkning av elektrisk och elektronisk utrustning för motorfordon",
+    "registrationDate": "2009-05-15",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget ska bedriva konsultverksamhet i form av test och provning inom industrin. Utveckling, tillverkning och handel med elektriska och elektromekaniska komponenter till redskap och fordon.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1090743",
+        "netProfit": "25297",
+        "profitAfterFinancialItems": "25297",
+        "totalAssets": "1807481",
+        "equity": "1644554"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "905429",
+        "netProfit": "-93601",
+        "profitAfterFinancialItems": "-93601",
+        "totalAssets": "2077858",
+        "equity": "1899257"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1573729",
+        "netProfit": "52914",
+        "profitAfterFinancialItems": "77971",
+        "totalAssets": "2164234",
+        "equity": "1992858"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1346706",
+        "netProfit": "239161",
+        "profitAfterFinancialItems": "303742",
+        "totalAssets": "2038521",
+        "equity": "1939944"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1543952",
+        "netProfit": "544046",
+        "profitAfterFinancialItems": "685448",
+        "totalAssets": "1885674",
+        "equity": "1750783"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1160238",
+        "netProfit": "69306",
+        "profitAfterFinancialItems": "90680",
+        "totalAssets": "1774469",
+        "equity": "1206737"
+      }
+    ],
+    "contactInfo": {
+      "phone": "018341701",
+      "phoneUrl": "tel:+4618341701",
+      "website": "https://www.electro-mobile.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.electro-mobile.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.electro-mobile.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567776389": {
+    "orgnr": "5567776389",
+    "name": "Swedish Forensic Medical Services AB",
+    "source": "SCB",
+    "address": "STATIONSGATAN 1 F",
+    "coAddress": "",
+    "postalCode": "74744",
+    "city": "GIMO",
+    "sni": "86222",
+    "industryName": "Specialistläkarverksamhet inom öppenvård, ej på sjukhus",
+    "registrationDate": "2009-02-13",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget ska bedriva konsultverksamhet inom rättsmedicin.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "161699",
+        "netProfit": "95559",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "103497",
+        "netProfit": "56619",
+        "profitAfterFinancialItems": "72610",
+        "totalAssets": "137039",
+        "equity": "127505"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "47991",
+        "netProfit": "7493",
+        "profitAfterFinancialItems": "10708",
+        "totalAssets": "83997",
+        "equity": "70887"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "23775",
+        "netProfit": "-3258",
+        "profitAfterFinancialItems": "-2873",
+        "totalAssets": "71907",
+        "equity": "63394"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "42502",
+        "netProfit": "-2",
+        "profitAfterFinancialItems": "1330",
+        "totalAssets": "58513",
+        "equity": "66652"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0701442266",
+      "phoneUrl": "tel:+46701442266",
+      "website": "https://rattsintyg.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://rattsintyg.se/kontakt/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://rattsintyg.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567700660": {
+    "orgnr": "5567700660",
+    "name": "Playsam Design Aktiebolag",
+    "source": "SCB",
+    "address": "VÄRENDSGATAN 43",
+    "coAddress": "",
+    "postalCode": "35235",
+    "city": "VÄXJÖ",
+    "sni": "47642",
+    "industryName": "Detaljhandel via internet eller postorder med spel- och leksaker",
+    "registrationDate": "2008-11-18",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "0",
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "1",
+        "equity": "-6572"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "0",
+        "netProfit": "-263999",
+        "profitAfterFinancialItems": "-263999",
+        "totalAssets": "1",
+        "equity": "-6572"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "0",
+        "netProfit": "-577600",
+        "profitAfterFinancialItems": "-577600",
+        "totalAssets": "264000",
+        "equity": "92427"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "0",
+        "netProfit": "-9262",
+        "profitAfterFinancialItems": "-9262",
+        "totalAssets": "842024",
+        "equity": "670027"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0480411884",
+      "phoneUrl": "tel:+46480411884",
+      "website": "https://playsam.com/se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://playsam.com/se/contact",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://playsam.com/se/contact",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567698906": {
+    "orgnr": "5567698906",
+    "name": "Tivoli design Stockholm AB",
+    "source": "SCB",
+    "address": "SVANDAMMSVÄGEN 9",
+    "coAddress": "",
+    "postalCode": "12632",
+    "city": "HÄGERSTEN",
+    "sni": "74110",
+    "industryName": "Industridesign och modedesign",
+    "registrationDate": "2008-11-14",
+    "employeesStatus": "available",
+    "businessDescription": "Bolagets affärsidé är att formge och producera produkter i olika material (främst metaller). I första hand avseende för barn och familj men även närbesläktade områden.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1826245",
+        "netProfit": "337106",
+        "profitAfterFinancialItems": "357650",
+        "totalAssets": "776915",
+        "equity": "615268"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1154645",
+        "netProfit": "-180979",
+        "profitAfterFinancialItems": "-180979",
+        "totalAssets": "770610",
+        "equity": "278162"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1361561",
+        "netProfit": "10645",
+        "profitAfterFinancialItems": "-78355",
+        "totalAssets": "615856",
+        "equity": "459141"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1318649",
+        "netProfit": "-55244",
+        "profitAfterFinancialItems": "-55244",
+        "totalAssets": "678986",
+        "equity": "448496"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1491757",
+        "netProfit": "-67805",
+        "profitAfterFinancialItems": "-67805",
+        "totalAssets": "781813",
+        "equity": "503740"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0855110871",
+      "phoneUrl": "tel:+46855110871",
+      "website": "https://familjesmycken.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://familjesmycken.se/contact/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://familjesmycken.se/contact/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567679047": {
+    "orgnr": "5567679047",
+    "name": "PM-Shopen AB",
+    "source": "SCB",
+    "address": "JOHAN ENBERGS VÄG 2",
+    "coAddress": "",
+    "postalCode": "17161",
+    "city": "SOLNA",
+    "sni": "95311",
+    "industryName": "Allmän service och reparation av motorfordon utom motorcyklar",
+    "registrationDate": "2008-10-21",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är att bedriva försäljning av elektronikprodukter såsom bilstereoutrustning, hemstereo, hembio, kontorsutrustning, installation och montering av kommunikationsutrustningar och därmed förenlig verksamhet.  Handel med och service av motorcyklar inklusive reservdelar och tillbehör.  Allmän service och reparation av motorfordon utom motorcyklar  Övrig fritids- och nöjesverksamhet",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1175235",
+        "netProfit": "25382",
+        "profitAfterFinancialItems": "25382",
+        "totalAssets": "606504",
+        "equity": "340476"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "920764",
+        "netProfit": "-302543",
+        "profitAfterFinancialItems": "-302543",
+        "totalAssets": "1189743",
+        "equity": "315094"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "826663",
+        "netProfit": "-23637",
+        "profitAfterFinancialItems": "-23637",
+        "totalAssets": "1359282",
+        "equity": "617637"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "404107",
+        "netProfit": "22383",
+        "profitAfterFinancialItems": "22383",
+        "totalAssets": "1626077",
+        "equity": "641274"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1106306",
+        "netProfit": "-56740",
+        "profitAfterFinancialItems": "-56740",
+        "totalAssets": "1010726",
+        "equity": "618891"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "918749",
+        "netProfit": "461450",
+        "profitAfterFinancialItems": "711450",
+        "totalAssets": "1426293",
+        "equity": "675631"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1040224",
+        "netProfit": "29319",
+        "profitAfterFinancialItems": "-220681",
+        "totalAssets": "767804",
+        "equity": "214181"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0812220032",
+      "phoneUrl": "tel:+46812220032",
+      "website": "https://mcverkstadstockholm.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://mcverkstadstockholm.se/Kontakt",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://mcverkstadstockholm.se/Kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567670152": {
+    "orgnr": "5567670152",
+    "name": "Mega i Dalarna AB",
+    "source": "SCB",
+    "address": "GAMLA TUNAVÄGEN 28",
+    "coAddress": "",
+    "postalCode": "78460",
+    "city": "BORLÄNGE",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2008-10-06",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "34",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "51716843",
+        "netProfit": "2996473",
+        "profitAfterFinancialItems": "3979578",
+        "totalAssets": "15258802",
+        "equity": "5454483"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "40951078",
+        "netProfit": "745292",
+        "profitAfterFinancialItems": "1481684",
+        "totalAssets": "8524202",
+        "equity": "2458010"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0101557000",
+      "phoneUrl": "tel:+46101557000",
+      "website": "https://www.mega-el.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.mega-el.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.mega-el.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
