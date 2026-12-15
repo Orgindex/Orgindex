@@ -3643,5 +3643,977 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5569367534": {
+    "orgnr": "5569367534",
+    "name": "LANDEX AB",
+    "source": "SCB",
+    "address": "ÖSTERGATAN 11",
+    "coAddress": "",
+    "postalCode": "21125",
+    "city": "MALMÖ",
+    "sni": "66120",
+    "industryName": "Verksamhet utförd av värdepappers- och varumäklare",
+    "registrationDate": "2013-07-04",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-08-01",
+      "periodEnd": "2025-07-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-08-01",
+        "periodEnd": "2025-07-31",
+        "netRevenue": "54094481",
+        "netProfit": "271011",
+        "profitAfterFinancialItems": "341590",
+        "totalAssets": "5141655",
+        "equity": "587420"
+      },
+      {
+        "periodStart": "2023-08-01",
+        "periodEnd": "2024-07-31",
+        "netRevenue": "20979881",
+        "netProfit": "176366",
+        "profitAfterFinancialItems": "243229",
+        "totalAssets": "2595421",
+        "equity": "316409"
+      },
+      {
+        "periodStart": "2022-08-01",
+        "periodEnd": "2023-07-31",
+        "netRevenue": "0",
+        "netProfit": "-265592",
+        "profitAfterFinancialItems": "-265592",
+        "totalAssets": "140043",
+        "equity": "140043"
+      },
+      {
+        "periodStart": "2021-08-01",
+        "periodEnd": "2022-07-31",
+        "netRevenue": "1",
+        "netProfit": "-285189",
+        "profitAfterFinancialItems": "-285189",
+        "totalAssets": "406231",
+        "equity": "405635"
+      },
+      {
+        "periodStart": "2020-08-01",
+        "periodEnd": "2021-07-31",
+        "netRevenue": "6386993",
+        "netProfit": "-239793",
+        "profitAfterFinancialItems": "-239793",
+        "totalAssets": "1545207",
+        "equity": "690824"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040120031",
+      "phoneUrl": "tel:+4640120031",
+      "website": "https://landex.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://landex.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://landex.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569366189": {
+    "orgnr": "5569366189",
+    "name": "Ev Nord AB",
+    "source": "SCB",
+    "address": "BLOMSTERSTIGEN 5",
+    "coAddress": "",
+    "postalCode": "86531",
+    "city": "ALNÖ",
+    "sni": "95311",
+    "industryName": "Allmän service och reparation av motorfordon utom motorcyklar",
+    "registrationDate": "2013-07-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1045451",
+        "netProfit": "10786",
+        "profitAfterFinancialItems": "13906",
+        "totalAssets": "386543",
+        "equity": "119291"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1038630",
+        "netProfit": "102628",
+        "profitAfterFinancialItems": "131968",
+        "totalAssets": "338814",
+        "equity": "108505"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "727497",
+        "netProfit": "-59509",
+        "profitAfterFinancialItems": "-59509",
+        "totalAssets": "172022",
+        "equity": "5877"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "639307",
+        "netProfit": "51245",
+        "profitAfterFinancialItems": "51245",
+        "totalAssets": "205967",
+        "equity": "65386"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "389489",
+        "netProfit": "-12218",
+        "profitAfterFinancialItems": "-12218",
+        "totalAssets": "52459",
+        "equity": "14141"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "310110",
+        "netProfit": "-39996",
+        "profitAfterFinancialItems": "-39996",
+        "totalAssets": "65492",
+        "equity": "26360"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0768249844",
+      "phoneUrl": "tel:+46768249844",
+      "website": "https://evnord.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://evnord.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://evnord.se/om-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569340473": {
+    "orgnr": "5569340473",
+    "name": "Lotti P. AB",
+    "source": "SCB",
+    "address": "RÖRSTRANDSGATAN 8",
+    "coAddress": "",
+    "postalCode": "11340",
+    "city": "STOCKHOLM",
+    "sni": "47711",
+    "industryName": "Detaljhandel med kläder, utom via internet eller postorder",
+    "registrationDate": "2013-06-10",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1801800",
+        "netProfit": "92886",
+        "profitAfterFinancialItems": "103995",
+        "totalAssets": "1146814",
+        "equity": "792486"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "2118455",
+        "netProfit": "-73210",
+        "profitAfterFinancialItems": "-73210",
+        "totalAssets": "1225463",
+        "equity": "699600"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "2212214",
+        "netProfit": "622708",
+        "profitAfterFinancialItems": "667677",
+        "totalAssets": "1543871",
+        "equity": "772810"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "2383518",
+        "netProfit": "-249208",
+        "profitAfterFinancialItems": "-249208",
+        "totalAssets": "1131724",
+        "equity": "150102"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "1877180",
+        "netProfit": "-218758",
+        "profitAfterFinancialItems": "-218758",
+        "totalAssets": "1402473",
+        "equity": "399310"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "2140256",
+        "netProfit": "-25240",
+        "profitAfterFinancialItems": "-25240",
+        "totalAssets": "1567697",
+        "equity": "618068"
+      },
+      {
+        "periodStart": "2018-07-01",
+        "periodEnd": "2019-06-30",
+        "netRevenue": "2344771",
+        "netProfit": "938",
+        "profitAfterFinancialItems": "-254161",
+        "totalAssets": "1619421",
+        "equity": "643307"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08325234",
+      "phoneUrl": "tel:+468325234",
+      "website": "https://www.lottip.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.lottip.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.lottip.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569324857": {
+    "orgnr": "5569324857",
+    "name": "Wesma Villarenovering AB",
+    "source": "SCB",
+    "address": "UTTRINGE GÅRDS VÄG 140",
+    "coAddress": "",
+    "postalCode": "14463",
+    "city": "RÖNNINGE",
+    "sni": "41000",
+    "industryName": "Byggande av bostadshus och andra byggnader",
+    "registrationDate": "2013-05-21",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolagets verksamhet ska vara att bedriva byggverksamhet, samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "9547173",
+        "netProfit": "1334775",
+        "profitAfterFinancialItems": "1681376",
+        "totalAssets": "2586495",
+        "equity": "1680347"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "6590521",
+        "netProfit": "579593",
+        "profitAfterFinancialItems": "636030",
+        "totalAssets": "2251366",
+        "equity": "995572"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "5540565",
+        "netProfit": "-364173",
+        "profitAfterFinancialItems": "-364173",
+        "totalAssets": "1523376",
+        "equity": "540979"
+      }
+    ],
+    "contactInfo": {
+      "phone": "073-372 65 77",
+      "phoneUrl": "tel:+46733726577",
+      "website": "https://www.wesmavillarenovering.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.wesmavillarenovering.se/sida/kontakta-oss",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.wesmavillarenovering.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569317695": {
+    "orgnr": "5569317695",
+    "name": "Inwi AB",
+    "source": "SCB",
+    "address": "TRULSIBRUNNVÄGEN 24 B",
+    "coAddress": "",
+    "postalCode": "23638",
+    "city": "HÖLLVIKEN",
+    "sni": "47123",
+    "industryName": "Detaljhandel via internet eller postorder med brett sortiment",
+    "registrationDate": "2013-05-15",
+    "employeesStatus": "available",
+    "businessDescription": "Verksamhet inom fönsterfilm för fastigheter och lokaler, konsultverksamhet inom ledarskap- och affärsutveckling, agenturverksamhet inom detaljhandeln samt därtill förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-11-01",
+      "periodEnd": "2025-10-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-11-01",
+        "periodEnd": "2025-10-31",
+        "netRevenue": "1253773",
+        "netProfit": "-132768",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "172175",
+        "equity": "-66139"
+      },
+      {
+        "periodStart": "2023-11-01",
+        "periodEnd": "2024-10-31",
+        "netRevenue": "1168892",
+        "netProfit": "85751",
+        "profitAfterFinancialItems": "85751",
+        "totalAssets": "299060",
+        "equity": "116629"
+      },
+      {
+        "periodStart": "2022-11-01",
+        "periodEnd": "2023-10-31",
+        "netRevenue": "671027",
+        "netProfit": "3093",
+        "profitAfterFinancialItems": "3093",
+        "totalAssets": "77014",
+        "equity": "30878"
+      },
+      {
+        "periodStart": "2021-11-01",
+        "periodEnd": "2022-10-31",
+        "netRevenue": "10674",
+        "netProfit": "-42355",
+        "profitAfterFinancialItems": "-42354",
+        "totalAssets": "35771",
+        "equity": "27785"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0761-00 88 72",
+      "phoneUrl": "tel:+46761008872",
+      "website": "https://www.inwistore.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.inwistore.se/villkor",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.inwistore.se/villkor",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569301632": {
+    "orgnr": "5569301632",
+    "name": "Cook'n Bloom AB",
+    "source": "SCB",
+    "address": "TORSTEN ALMS GATA 17  1 TR",
+    "coAddress": "",
+    "postalCode": "12651",
+    "city": "HÄGERSTEN",
+    "sni": "46499",
+    "industryName": "Partihandel med övriga hushållsvaror",
+    "registrationDate": "2013-04-25",
+    "employeesStatus": "available",
+    "businessDescription": "Företaget ska bedriva handel med husgeråd, kolonialprodukter, floristmaterial, blommor och växter, samt därmed förenlig verksamhet. Företaget ska dessutom erbjuda råd och ledning samt utbildning inom digital strategi & analys.",
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "2087319",
+        "netProfit": "1919",
+        "profitAfterFinancialItems": "-44180",
+        "totalAssets": "903641",
+        "equity": "383689"
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "2019076",
+        "netProfit": "31271",
+        "profitAfterFinancialItems": "42034",
+        "totalAssets": "910135",
+        "equity": "381770"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "2242170",
+        "netProfit": "21953",
+        "profitAfterFinancialItems": "33923",
+        "totalAssets": "858830",
+        "equity": "350499"
+      },
+      {
+        "periodStart": "2021-10-01",
+        "periodEnd": "2022-09-30",
+        "netRevenue": "3222220",
+        "netProfit": "4397",
+        "profitAfterFinancialItems": "9079",
+        "totalAssets": "1033259",
+        "equity": "328546"
+      },
+      {
+        "periodStart": "2020-10-01",
+        "periodEnd": "2021-09-30",
+        "netRevenue": "4318462",
+        "netProfit": "252911",
+        "profitAfterFinancialItems": "437356",
+        "totalAssets": "1548948",
+        "equity": "324149"
+      },
+      {
+        "periodStart": "2019-10-01",
+        "periodEnd": "2020-09-30",
+        "netRevenue": "2691908",
+        "netProfit": "113965",
+        "profitAfterFinancialItems": "172081",
+        "totalAssets": "862970",
+        "equity": "311238"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08220012",
+      "phoneUrl": "tel:+468220012",
+      "website": "https://www.cooknbloom.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.cooknbloom.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.cooknbloom.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569298382": {
+    "orgnr": "5569298382",
+    "name": "MG alpha AB",
+    "source": "SCB",
+    "address": "SKORPVÄGEN 27",
+    "coAddress": "",
+    "postalCode": "16864",
+    "city": "BROMMA",
+    "sni": "43320",
+    "industryName": "Byggnadssnickeriarbeten",
+    "registrationDate": "2013-04-23",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "4984485",
+        "netProfit": "-196835",
+        "profitAfterFinancialItems": "-196835",
+        "totalAssets": "869115",
+        "equity": "84223"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "3936584",
+        "netProfit": "70663",
+        "profitAfterFinancialItems": "-86528",
+        "totalAssets": "1192271",
+        "equity": "485058"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-663 26 66",
+      "phoneUrl": "tel:+46706632666",
+      "website": "https://mgalpha.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://mgalpha.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://mgalpha.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569296238": {
+    "orgnr": "5569296238",
+    "name": "Provectum System AB",
+    "source": "SCB",
+    "address": "HOLLÄNDARGATAN 27",
+    "coAddress": "",
+    "postalCode": "11359",
+    "city": "STOCKHOLM",
+    "sni": "46501",
+    "industryName": "Partihandel med datorer och kringutrustning samt programvara; samt annan kontorsutrustning",
+    "registrationDate": "2013-04-22",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "22601000",
+        "netProfit": "3383000",
+        "profitAfterFinancialItems": "4264000",
+        "totalAssets": "10000000",
+        "equity": "8002000"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "22074000",
+        "netProfit": "3639000",
+        "profitAfterFinancialItems": "4588000",
+        "totalAssets": "9986000",
+        "equity": "7530000"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "23372000",
+        "netProfit": "3250000",
+        "profitAfterFinancialItems": "4098000",
+        "totalAssets": "8948000",
+        "equity": "6490000"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-458 98 00",
+      "phoneUrl": "tel:+4684589800",
+      "website": "https://www.provectum.se/sv-se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.provectum.se/sv-se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.provectum.se/sv-se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569237992": {
+    "orgnr": "5569237992",
+    "name": "Uppsafe AB",
+    "source": "SCB",
+    "address": "DANMARKS-KUMLA ÖVERGÅRD 113",
+    "coAddress": "",
+    "postalCode": "75454",
+    "city": "UPPSALA",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2013-02-26",
+    "employeesStatus": "available",
+    "businessDescription": "Installation och service av säkerhetsprodukter, teletekniska produkter och nätverk.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "16952",
+        "netProfit": "129921",
+        "profitAfterFinancialItems": "90795",
+        "totalAssets": "876553",
+        "equity": "328753"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "87792",
+        "netProfit": "201106",
+        "profitAfterFinancialItems": "250208",
+        "totalAssets": "955673",
+        "equity": "348832"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "102298",
+        "netProfit": "155965",
+        "profitAfterFinancialItems": "153953",
+        "totalAssets": "973624",
+        "equity": "397725"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2141207",
+        "netProfit": "200627",
+        "profitAfterFinancialItems": "341788",
+        "totalAssets": "1095858",
+        "equity": "441760"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "3070088",
+        "netProfit": "252029",
+        "profitAfterFinancialItems": "429268",
+        "totalAssets": "1424141",
+        "equity": "491133"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "3134829",
+        "netProfit": "309763",
+        "profitAfterFinancialItems": "532310",
+        "totalAssets": "1458428",
+        "equity": "439104"
+      }
+    ],
+    "contactInfo": {
+      "phone": "018-51 05 50",
+      "phoneUrl": "tel:+4618510550",
+      "website": "https://uppsafe.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://uppsafe.se/integritetspolicy/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://uppsafe.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569221848": {
+    "orgnr": "5569221848",
+    "name": "RedKey Consulting AB",
+    "source": "SCB",
+    "address": "S:T OLOFSGATAN 31 A",
+    "coAddress": "",
+    "postalCode": "75330",
+    "city": "UPPSALA",
+    "sni": "69202",
+    "industryName": "Revision",
+    "registrationDate": "2013-02-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1040042",
+        "netProfit": "68545",
+        "profitAfterFinancialItems": "117602",
+        "totalAssets": "917834",
+        "equity": "431524"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "462663",
+        "netProfit": "212966",
+        "profitAfterFinancialItems": "339923",
+        "totalAssets": "714754",
+        "equity": "412979"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "124501",
+        "netProfit": "103265",
+        "profitAfterFinancialItems": "144394",
+        "totalAssets": "540078",
+        "equity": "400013"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "216125",
+        "netProfit": "40801",
+        "profitAfterFinancialItems": "114270",
+        "totalAssets": "427551",
+        "equity": "296748"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "51715",
+        "netProfit": "29394",
+        "profitAfterFinancialItems": "37026",
+        "totalAssets": "393320",
+        "equity": "355947"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "461752",
+        "netProfit": "56962",
+        "profitAfterFinancialItems": "73219",
+        "totalAssets": "450606",
+        "equity": "326553"
+      }
+    ],
+    "contactInfo": {
+      "phone": "073-984 39 99",
+      "phoneUrl": "tel:+46739843999",
+      "website": "https://www.aliva.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.aliva.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.aliva.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
