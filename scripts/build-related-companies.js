@@ -6,6 +6,8 @@ const {
  basis, getRelated, groupSize, indexPath, isUsefulIndustry, moreLabel, normalizeCity, shardFor,
 } = require('../related-companies');
 const { industries } = require('../data/sni-2025.json');
+const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-links');
+const { validateRelatedRoutes } = require('../api/company-seo-extra');
 
 const root = path.join(__dirname, '..');
 const staticFiles = [
@@ -84,13 +86,13 @@ function buildGroups(rows) {
 const html = value => String(value).replace(/[&<>"']/g, char =>
  ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
 
-function enrichSeoPage(source, profile, groups) {
+function enrichSeoPage(source, profile, groups, routes) {
  const related = getRelated({
   orgnr: profile.orgnr, sni: profile.code, industryName: industries[profile.code],
  }, profile.city.toLocaleLowerCase('sv-SE').replace(/(^|[ -])\p{L}/gu, part => part.toLocaleUpperCase('sv-SE')), groups);
  if (!related?.peers.length || !source.includes('</main>')) return source;
  // This is plain HTML. Search engines do not need to fetch JavaScript to see the links.
- const list = related.peers.map(peer => `<li><a href="/foretag.html?orgnr=${html(peer.id)}">${html(peer.name)}</a></li>`).join('');
+ const list = related.peers.map(peer => relatedCompanyItem(peer.id, peer.name, routes.get(peer.id))).join('');
  const block = `<section aria-labelledby="related-companies-title"><h2 id="related-companies-title">Liknande företag i ${html(related.city)}</h2><p>${html(basis(related))}</p><ul>${list}</ul><p><a rel="nofollow" href="${html(related.href)}">${html(moreLabel(related.peers))}</a></p></section>`;
  return source.replace('</main>', () => block + '</main>');
 }
@@ -111,7 +113,7 @@ async function copySite(source, output) {
  return pages;
 }
 
-async function writeSnapshot(output, pages, snapshot) {
+async function writeSnapshot(output, pages, snapshot, routes) {
  const groups = buildGroups(snapshot.candidates);
  const count = Object.keys(groups).length;
  if (!count) throw new Error('No eligible groups');
@@ -133,7 +135,7 @@ async function writeSnapshot(output, pages, snapshot) {
   if (typeof profile.city !== 'string') continue;
   for (const file of pages.get(profile.orgnr) || []) {
    const original = await fs.readFile(file, 'utf8');
-   const updated = enrichSeoPage(original, profile, groups);
+   const updated = enrichSeoPage(original, profile, groups, routes);
    if (original !== updated) {
     await fs.writeFile(file, updated);
     enriched++;
@@ -157,6 +159,8 @@ async function main() {
  const output = path.join(root, 'public');
  // Vercel publishes this directory only when the build exits successfully.
  const pages = await copySite(root, output);
+ const routes = await readPublishedRoutes(root, pages);
+ validateRelatedRoutes(routes);
  if (!process.env.DATABASE_URL) {
   if (requireSnapshot) throw new Error('Production related-company snapshot requires DATABASE_URL');
   console.warn('Related companies: DATABASE_URL not configured; previewing base pages only.');
@@ -175,7 +179,7 @@ async function main() {
  } finally {
   await client.end().catch(() => {});
  }
- const stats = await writeSnapshot(output, pages, snapshot);
+ const stats = await writeSnapshot(output, pages, snapshot, routes);
  if (requireSnapshot && stats.enriched < minProductionEnriched) {
   throw new Error(`Related-company coverage below release floor: ${stats.enriched} < ${minProductionEnriched}`);
  }

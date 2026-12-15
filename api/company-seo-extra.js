@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
+const { relatedCompanyItem } = require('../lib/seo-profile-links');
 
 const host = 'https://www.orgindex.se';
 const base = '/bolag/foretag/';
@@ -51,8 +52,8 @@ function relatedSection(id) {
   const peers = [...all.slice(offset + 1), ...all.slice(0, offset)];
   const first = peers.find(([peer]) => peer === preferred);
   const chosen = first ? [first, ...peers.filter(([peer]) => peer !== preferred)] : peers;
-  const items = chosen.slice(0, 4).map(([peer, name]) =>
-    '<li><a href="/foretag.html?orgnr=' + peer + '">' + esc(name) + '</a></li>').join('');
+  const items = chosen.slice(0, 4).map(([peer, name, extra]) =>
+    relatedCompanyItem(peer, name, (extra === 1 ? base : '/bolag/') + peer)).join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
     '<p>' + esc(relatedLabels[sni]) + ' · ' + esc(town) + '</p><ul>' + items + '</ul></section>';
 }
@@ -102,5 +103,18 @@ module.exports = (req, res) => {
   } catch (error) {
     console.error('Orgindex SEO snapshot could not be served:', error.code || error.name);
     return msg(503, 'Sidan kunde inte öppnas just nu');
+  }
+};
+
+// Deployment build checks the hard-coded peer flags against the same manifests.
+// If an archived/reclassified profile loses its canonical URL, update the group
+// rather than deploying a broken canonical link.
+module.exports.validateRelatedRoutes = function validateRelatedRoutes(routes) {
+  for (const group of relatedGroups) {
+    for (const [id, , extra] of group[2]) {
+      if ((extra !== 0 && extra !== 1) || routes.get(id) !== (extra === 1 ? base : '/bolag/') + id) {
+        throw new Error('Related SEO route no longer published: ' + id);
+      }
+    }
   }
 };
