@@ -20863,5 +20863,207 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5592277213": {
+    "orgnr": "5592277213",
+    "name": "AB C Food",
+    "source": "SCB",
+    "address": "SLIPSTENSVÄGEN 20",
+    "coAddress": "",
+    "postalCode": "14250",
+    "city": "SKOGÅS",
+    "sni": "10200",
+    "industryName": "Beredning och hållbarhetsbehandling av fisk samt skal- och blötdjur",
+    "registrationDate": "2019-11-21",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "8",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "36711836",
+        "netProfit": "175677",
+        "profitAfterFinancialItems": "695999",
+        "totalAssets": "21483797",
+        "equity": "4005863"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "32267559",
+        "netProfit": "722165",
+        "profitAfterFinancialItems": "-1110387",
+        "totalAssets": "21722320",
+        "equity": "3830185"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "36645156",
+        "netProfit": "-752249",
+        "profitAfterFinancialItems": "-752248",
+        "totalAssets": "20065301",
+        "equity": "3108020"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "40634000",
+        "netProfit": "1887000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "38632000",
+        "netProfit": "1518000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      }
+    ],
+    "contactInfo": {
+      "phone": "087445050",
+      "phoneUrl": "tel:+4687445050",
+      "website": "https://abcfood.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://abcfood.se/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567851638": {
+    "orgnr": "5567851638",
+    "name": "A.Spolbil AB",
+    "source": "SCB",
+    "address": "LÄGGESTAVÄGEN 43",
+    "coAddress": "",
+    "postalCode": "12431",
+    "city": "BANDHAGEN",
+    "sni": "37000",
+    "industryName": "Avloppsrening",
+    "registrationDate": "2009-07-02",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva högtrycksspolning av avlopp med spolbil, rörinspektionen av avloppsledningar, avloppskonsultering, sanering av fastigheter, avloppsrensning.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1951561",
+        "netProfit": "158178",
+        "profitAfterFinancialItems": "199993",
+        "totalAssets": "830396",
+        "equity": "715473"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1528918",
+        "netProfit": "6744",
+        "profitAfterFinancialItems": "9066",
+        "totalAssets": "747846",
+        "equity": "557295"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1274913",
+        "netProfit": "40313",
+        "profitAfterFinancialItems": "45313",
+        "totalAssets": "701297",
+        "equity": "550551"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1479441",
+        "netProfit": "3864",
+        "profitAfterFinancialItems": "5077",
+        "totalAssets": "685616",
+        "equity": "510238"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1305481",
+        "netProfit": "189859",
+        "profitAfterFinancialItems": "246341",
+        "totalAssets": "705283",
+        "equity": "506374"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "980555",
+        "netProfit": "67424",
+        "profitAfterFinancialItems": "84585",
+        "totalAssets": "637332",
+        "equity": "451515"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1457558",
+        "netProfit": "93883",
+        "profitAfterFinancialItems": "119079",
+        "totalAssets": "552119",
+        "equity": "384091"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08990115",
+      "phoneUrl": "tel:+468990115",
+      "website": "https://a-spolbil.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://a-spolbil.se/foretaget",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
