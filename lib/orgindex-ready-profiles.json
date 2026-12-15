@@ -7486,5 +7486,1040 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568860026": {
+    "orgnr": "5568860026",
+    "name": "Make Up Center i Linköping AB",
+    "source": "SCB",
+    "address": "BOKHÅLLAREGATAN 2 A",
+    "coAddress": "",
+    "postalCode": "58224",
+    "city": "LINKÖPING",
+    "sni": "96220",
+    "industryName": "Skönhetsvård och andra skönhetsbehandlingar",
+    "registrationDate": "2012-03-01",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "2355167",
+        "netProfit": "103000",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "356984",
+        "equity": "121278"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "2431604",
+        "netProfit": "108828",
+        "profitAfterFinancialItems": "108829",
+        "totalAssets": "271312",
+        "equity": "18279"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "2152614",
+        "netProfit": "-33184",
+        "profitAfterFinancialItems": "-33184",
+        "totalAssets": "261329",
+        "equity": "-90550"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "2258812",
+        "netProfit": "192033",
+        "profitAfterFinancialItems": "192033",
+        "totalAssets": "336400",
+        "equity": "-57366"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "1877496",
+        "netProfit": "-108864",
+        "profitAfterFinancialItems": "-108864",
+        "totalAssets": "206900",
+        "equity": "-249398"
+      }
+    ],
+    "contactInfo": {
+      "phone": "013146060",
+      "phoneUrl": "tel:+4613146060",
+      "website": "https://makeupcenterlinkoping.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://makeupcenterlinkoping.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://makeupcenterlinkoping.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568843063": {
+    "orgnr": "5568843063",
+    "name": "UM Fastigheter AB",
+    "source": "SCB",
+    "address": "BOX 4004",
+    "coAddress": "",
+    "postalCode": "90402",
+    "city": "UMEÅ",
+    "sni": "46831",
+    "industryName": "Partihandel med virke och andra byggmaterial",
+    "registrationDate": "2012-02-14",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "300000",
+        "netProfit": "766974",
+        "profitAfterFinancialItems": "52870",
+        "totalAssets": "117448767",
+        "equity": "115676990"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "0",
+        "netProfit": "-1409334",
+        "profitAfterFinancialItems": "-3454564",
+        "totalAssets": "114984729",
+        "equity": "114910016"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "0",
+        "netProfit": "-871184",
+        "profitAfterFinancialItems": "-1208962",
+        "totalAssets": "116801166",
+        "equity": "116319350"
+      }
+    ],
+    "contactInfo": {
+      "phone": "090142030",
+      "phoneUrl": "tel:+4690142030",
+      "website": "https://www.umfastigheter.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.umfastigheter.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.umfastigheter.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568840077": {
+    "orgnr": "5568840077",
+    "name": "Epotec Systemutveckling AB",
+    "source": "SCB",
+    "address": "KÅVIVÄGEN 37 B",
+    "coAddress": "",
+    "postalCode": "70375",
+    "city": "ÖREBRO",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2012-02-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1725272",
+        "netProfit": "554930",
+        "profitAfterFinancialItems": "702104",
+        "totalAssets": "2090881",
+        "equity": "1515952"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1827675",
+        "netProfit": "455089",
+        "profitAfterFinancialItems": "575601",
+        "totalAssets": "1609276",
+        "equity": "1371022"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1911916",
+        "netProfit": "578554",
+        "profitAfterFinancialItems": "731929",
+        "totalAssets": "1613726",
+        "equity": "1335933"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1784777",
+        "netProfit": "386795",
+        "profitAfterFinancialItems": "493684",
+        "totalAssets": "1398180",
+        "equity": "1157379"
+      }
+    ],
+    "contactInfo": {
+      "phone": "072-730 01 15",
+      "phoneUrl": "tel:+46727300115",
+      "website": "https://www.epotec.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.epotec.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.epotec.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568837370": {
+    "orgnr": "5568837370",
+    "name": "Nyhuus Vapen AB",
+    "source": "SCB",
+    "address": "HOLMGÅRDSVÄGEN 2",
+    "coAddress": "",
+    "postalCode": "26433",
+    "city": "KLIPPAN",
+    "sni": "47762",
+    "industryName": "Detaljhandel med små sällskapsdjur",
+    "registrationDate": "2012-02-09",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1163121",
+        "netProfit": "46048",
+        "profitAfterFinancialItems": "58051",
+        "totalAssets": "1519830",
+        "equity": "492561"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1445178",
+        "netProfit": "72308",
+        "profitAfterFinancialItems": "79091",
+        "totalAssets": "1514933",
+        "equity": "446513"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1223140",
+        "netProfit": "-45419",
+        "profitAfterFinancialItems": "-45419",
+        "totalAssets": "1443079",
+        "equity": "374205"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1276408",
+        "netProfit": "27509",
+        "profitAfterFinancialItems": "34634",
+        "totalAssets": "1508902",
+        "equity": "419623"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1364583",
+        "netProfit": "122736",
+        "profitAfterFinancialItems": "131282",
+        "totalAssets": "1494233",
+        "equity": "392114"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1302345",
+        "netProfit": "-112944",
+        "profitAfterFinancialItems": "-212944",
+        "totalAssets": "1368873",
+        "equity": "269379"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1535775",
+        "netProfit": "71738",
+        "profitAfterFinancialItems": "112545",
+        "totalAssets": "1676269",
+        "equity": "457323"
+      }
+    ],
+    "contactInfo": {
+      "phone": "043513852",
+      "phoneUrl": "tel:+4643513852",
+      "website": "https://nyhuus-vapen-ab.webnode.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://nyhuus-vapen-ab.webnode.se/prislista/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://nyhuus-vapen-ab.webnode.se/prislista/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568811540": {
+    "orgnr": "5568811540",
+    "name": "Tennis Team Scandinavia AB",
+    "source": "SCB",
+    "address": "SANKT ERIKSGATAN 7",
+    "coAddress": "",
+    "postalCode": "11239",
+    "city": "STOCKHOLM",
+    "sni": "85510",
+    "industryName": "Sport- och fritidsutbildning",
+    "registrationDate": "2012-01-17",
+    "employeesStatus": "available",
+    "businessDescription": "Tennisverksamhet, handel med idottsprodukter, ledarskapsutbildning, aktiehandel och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "5876246",
+        "netProfit": "13345",
+        "profitAfterFinancialItems": "21846",
+        "totalAssets": "1724095",
+        "equity": "508657"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "6502691",
+        "netProfit": "29801",
+        "profitAfterFinancialItems": "59654",
+        "totalAssets": "1405537",
+        "equity": "495313"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "5775234",
+        "netProfit": "184620",
+        "profitAfterFinancialItems": "235028",
+        "totalAssets": "1683023",
+        "equity": "465512"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "5736251",
+        "netProfit": "170545",
+        "profitAfterFinancialItems": "217217",
+        "totalAssets": "1428717",
+        "equity": "280891"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "5941087",
+        "netProfit": "34337",
+        "profitAfterFinancialItems": "44836",
+        "totalAssets": "836819",
+        "equity": "110346"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "5266256",
+        "netProfit": "3819",
+        "profitAfterFinancialItems": "6729",
+        "totalAssets": "1406731",
+        "equity": "76009"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-302 02 38",
+      "phoneUrl": "tel:+46703020238",
+      "website": "https://www.teamscandinavia.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.teamscandinavia.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.teamscandinavia.com/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568799182": {
+    "orgnr": "5568799182",
+    "name": "SCAND-ICE AB",
+    "source": "SCB",
+    "address": "BADVÄGEN 2 A LGH A 1205",
+    "coAddress": "",
+    "postalCode": "29632",
+    "city": "ÅHUS",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2012-01-05",
+    "employeesStatus": "available",
+    "businessDescription": "Företaget ska bedriva konsultverksamhet avseende affärsutveckling och försäljning för internationella tillverkande industrier. Verksamheten kommer även att innefatta diverse finansiella investeringar samt internationell och nationell handel med diverse utrustningar och maskiner, företrädelsevis av hushålls- maskiner, vitvaror, trädgårdsmaskiner samt maskiner för användning i fastigheter för privat bruk.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1614113",
+        "netProfit": "290842",
+        "profitAfterFinancialItems": "366635",
+        "totalAssets": "1670718",
+        "equity": "1026968"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1644414",
+        "netProfit": "-17715",
+        "profitAfterFinancialItems": "99268",
+        "totalAssets": "1439032",
+        "equity": "936126"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1654059",
+        "netProfit": "246757",
+        "profitAfterFinancialItems": "311591",
+        "totalAssets": "2070265",
+        "equity": "1153841"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-927 90 01",
+      "phoneUrl": "tel:+46709279001",
+      "website": "https://www.scand-ice.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.scand-ice.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.scand-ice.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568798705": {
+    "orgnr": "5568798705",
+    "name": "KISS AVIATION AB",
+    "source": "SCB",
+    "address": "PELARGÅNGEN 1  BOX 146",
+    "coAddress": "",
+    "postalCode": "19046",
+    "city": "STOCKHOLM-ARLANDA",
+    "sni": "52230",
+    "industryName": "Stödverksamhet avseende lufttransport",
+    "registrationDate": "2012-01-04",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "0",
+        "netProfit": "6",
+        "profitAfterFinancialItems": "6",
+        "totalAssets": "43676",
+        "equity": "43676"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "0",
+        "netProfit": "9",
+        "profitAfterFinancialItems": "9",
+        "totalAssets": "43670",
+        "equity": "43670"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "0",
+        "netProfit": "9",
+        "profitAfterFinancialItems": "9",
+        "totalAssets": "43661",
+        "equity": "43661"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "0",
+        "netProfit": "652",
+        "profitAfterFinancialItems": "652",
+        "totalAssets": "43652",
+        "equity": "43652"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "0",
+        "netProfit": null,
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "50000",
+        "equity": "43000"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "0",
+        "netProfit": null,
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "50000",
+        "equity": "43000"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0840926550",
+      "phoneUrl": "tel:+46840926550",
+      "website": "https://www.kissaviation.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.kissaviation.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.kissaviation.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568790777": {
+    "orgnr": "5568790777",
+    "name": "Merhaba Kolgrill AB",
+    "source": "SCB",
+    "address": "LÖVÄNGSVÄGEN 17",
+    "coAddress": "",
+    "postalCode": "15153",
+    "city": "SÖDERTÄLJE",
+    "sni": "56110",
+    "industryName": "Restaurangverksamhet",
+    "registrationDate": "2012-01-02",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "5989944",
+        "netProfit": "-321658",
+        "profitAfterFinancialItems": "-321658",
+        "totalAssets": "1907355",
+        "equity": "134711"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "6286933",
+        "netProfit": "-342186",
+        "profitAfterFinancialItems": "-342186",
+        "totalAssets": "1769675",
+        "equity": "396842"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "6417797",
+        "netProfit": "220429",
+        "profitAfterFinancialItems": "281641",
+        "totalAssets": "1392050",
+        "equity": "902909"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "6153858",
+        "netProfit": "151129",
+        "profitAfterFinancialItems": "189861",
+        "totalAssets": "1440278",
+        "equity": "876407"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "5825569",
+        "netProfit": "386545",
+        "profitAfterFinancialItems": "495571",
+        "totalAssets": "368018",
+        "equity": "570534"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": null,
+        "netProfit": "-2000",
+        "profitAfterFinancialItems": "-2000",
+        "totalAssets": "50453",
+        "equity": "43453"
+      },
+      {
+        "periodStart": "2018-07-01",
+        "periodEnd": "2019-06-30",
+        "netRevenue": null,
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "50453",
+        "equity": "43453"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-36 11 11",
+      "phoneUrl": "tel:+468361111",
+      "website": "https://merhabakolgrill.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://merhabakolgrill.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://merhabakolgrill.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568778913": {
+    "orgnr": "5568778913",
+    "name": "John Meiling AB",
+    "source": "SCB",
+    "address": "BRÄNNKYRKAGATAN 66  LGH 1501",
+    "coAddress": "",
+    "postalCode": "11823",
+    "city": "STOCKHOLM",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2011-12-21",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1018506",
+        "netProfit": "478606",
+        "profitAfterFinancialItems": "839151",
+        "totalAssets": "1229172",
+        "equity": "603470"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "323505",
+        "netProfit": "241340",
+        "profitAfterFinancialItems": "285513",
+        "totalAssets": "387254",
+        "equity": "274864"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "15729",
+        "netProfit": "-1477",
+        "profitAfterFinancialItems": "-1477",
+        "totalAssets": "63855",
+        "equity": "48523"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "-1",
+        "netProfit": "-21514",
+        "profitAfterFinancialItems": "-21514",
+        "totalAssets": "207333",
+        "equity": "197832"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "17665",
+        "netProfit": "-1236",
+        "profitAfterFinancialItems": "-1236",
+        "totalAssets": "367209",
+        "equity": "364346"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "0",
+        "netProfit": "-11615",
+        "profitAfterFinancialItems": "-11615",
+        "totalAssets": "513287",
+        "equity": "365582"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "-1",
+        "netProfit": "-11337",
+        "profitAfterFinancialItems": "-11337",
+        "totalAssets": "692300",
+        "equity": "540297"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-677 08 91",
+      "phoneUrl": "tel:+46706770891",
+      "website": "https://www.johnmeiling.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.johnmeiling.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.johnmeiling.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568768294": {
+    "orgnr": "5568768294",
+    "name": "KR-M AB",
+    "source": "SCB",
+    "address": "VÄSTANVÄGEN 19 A",
+    "coAddress": "",
+    "postalCode": "17666",
+    "city": "JÄRFÄLLA",
+    "sni": "93113",
+    "industryName": "Drift av motorbanor",
+    "registrationDate": "2011-12-16",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "0.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1067580",
+        "netProfit": "149594",
+        "profitAfterFinancialItems": "162903",
+        "totalAssets": "490963",
+        "equity": "222843"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "919821",
+        "netProfit": "-17873",
+        "profitAfterFinancialItems": "-17873",
+        "totalAssets": "361068",
+        "equity": "186607"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "653013",
+        "netProfit": "773",
+        "profitAfterFinancialItems": "773",
+        "totalAssets": "667208",
+        "equity": "204480"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "825430",
+        "netProfit": "-1259",
+        "profitAfterFinancialItems": "-1259",
+        "totalAssets": "506323",
+        "equity": "203707"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "739777",
+        "netProfit": "18790",
+        "profitAfterFinancialItems": "18790",
+        "totalAssets": "378868",
+        "equity": "204966"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "684416",
+        "netProfit": "8036",
+        "profitAfterFinancialItems": "8036",
+        "totalAssets": "334370",
+        "equity": "186176"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "569144",
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "397640",
+        "equity": "178140"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-922 92 52",
+      "phoneUrl": "tel:+46709229252",
+      "website": "https://kartrepublic.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://kartrepublic.se/policies/contact-information",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://kartrepublic.se/en/policies/contact-information",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
