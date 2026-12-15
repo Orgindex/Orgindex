@@ -16858,5 +16858,851 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5565486064": {
+    "orgnr": "5565486064",
+    "name": "ÖVERLIDA GRUS- & TRANSPORT AKTIEBOLAG",
+    "source": "SCB",
+    "address": "KÖPMANSVÄGEN 2",
+    "coAddress": "",
+    "postalCode": "51260",
+    "city": "ÖVERLIDA",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "1997-11-24",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva entreprenadverksamhet inom anläggning, handel med grus och andra markberedningsmaterial samt utföra transporter ävensom idka andra därmed förenliga verksamheter.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1112988",
+        "netProfit": "171096",
+        "profitAfterFinancialItems": "322531",
+        "totalAssets": "4268257",
+        "equity": "3704120"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "888428",
+        "netProfit": "-26555",
+        "profitAfterFinancialItems": "65639",
+        "totalAssets": "4349516",
+        "equity": "3533024"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1162257",
+        "netProfit": "-41702",
+        "profitAfterFinancialItems": "-918804",
+        "totalAssets": "4578182",
+        "equity": "3559578"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0703336682",
+      "phoneUrl": "tel:+46703336682",
+      "website": "https://www.overlidagrus.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.overlidagrus.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-12",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.overlidagrus.com/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565357638": {
+    "orgnr": "5565357638",
+    "name": "BÖCKER & BLAD PÅ TORP AB",
+    "source": "SCB",
+    "address": "TORP   Köpcentrum Lokal 36",
+    "coAddress": "",
+    "postalCode": "45176",
+    "city": "UDDEVALLA",
+    "sni": "47611",
+    "industryName": "Detaljhandel med böcker, utom via internet eller postorder",
+    "registrationDate": "1996-11-12",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är att bedriva bok och pappershandel med normalt sidosortiment och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "7",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "11637451",
+        "netProfit": "802390",
+        "profitAfterFinancialItems": "1015552",
+        "totalAssets": "5272587",
+        "equity": "2739091"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "10888886",
+        "netProfit": "832469",
+        "profitAfterFinancialItems": "913512",
+        "totalAssets": "5079007",
+        "equity": "2736701"
+      }
+    ],
+    "contactInfo": {
+      "phone": "052289898",
+      "phoneUrl": "tel:+4652289898",
+      "website": "https://www.xn--bckerochblad-4ib.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.xn--bckerochblad-4ib.se/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.xn--bckerochblad-4ib.se/kontakta-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565341186": {
+    "orgnr": "5565341186",
+    "name": "Professional Management Lenefors & Svensson AB",
+    "source": "SCB",
+    "address": "ILLERVÄGEN 27",
+    "coAddress": "",
+    "postalCode": "18735",
+    "city": "TÄBY",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "1996-09-23",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva konsult- och utbildningsverksamhet inom företags- och organisationsutveckling i Sverige och internationellt och inom dessa områden producera och försälja böcker, samt bedriva förvaltning av fast egendom, handel med värdepapper samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "3335706",
+        "netProfit": "930700",
+        "profitAfterFinancialItems": "1186119",
+        "totalAssets": "7863858",
+        "equity": "6786621"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "2597444",
+        "netProfit": "659830",
+        "profitAfterFinancialItems": "842663",
+        "totalAssets": "7473763",
+        "equity": "6255920"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "5454237",
+        "netProfit": "2723322",
+        "profitAfterFinancialItems": "3427522",
+        "totalAssets": "7343512",
+        "equity": "5996090"
+      }
+    ],
+    "contactInfo": {
+      "phone": "087923828",
+      "phoneUrl": "tel:+4687923828",
+      "website": "https://professionalmanagement.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://professionalmanagement.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://professionalmanagement.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565215455": {
+    "orgnr": "5565215455",
+    "name": "Coffee Station Lerum AB",
+    "source": "SCB",
+    "address": "GÖTEBORGSVÄGEN 2 A",
+    "coAddress": "",
+    "postalCode": "44330",
+    "city": "LERUM",
+    "sni": "47300",
+    "industryName": "Detaljhandel med drivmedel",
+    "registrationDate": "1995-07-19",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva servicestation med caféservering, bullar, kakor, godis, tidningar, biltvätt, uthyrning av släpkärror.",
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "9986563",
+        "netProfit": "92239",
+        "profitAfterFinancialItems": "116071",
+        "totalAssets": "3084552",
+        "equity": "194341"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "7526337",
+        "netProfit": "1762",
+        "profitAfterFinancialItems": "1762",
+        "totalAssets": "3295158",
+        "equity": "102103"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "5961236",
+        "netProfit": "-380797",
+        "profitAfterFinancialItems": "-380797",
+        "totalAssets": "1316737",
+        "equity": "100340"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "6898775",
+        "netProfit": "-7368",
+        "profitAfterFinancialItems": "-7368",
+        "totalAssets": "1644463",
+        "equity": "271137"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "6982197",
+        "netProfit": "-11803",
+        "profitAfterFinancialItems": "-11803",
+        "totalAssets": "1692403",
+        "equity": "278505"
+      }
+    ],
+    "contactInfo": {
+      "phone": "030212070",
+      "phoneUrl": "tel:+4630212070",
+      "website": "https://coffeestation.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://coffeestation.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://coffeestation.se/saldokort/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5565025136": {
+    "orgnr": "5565025136",
+    "name": "STORSJÖHYTTAN AKTIEBOLAG",
+    "source": "SCB",
+    "address": "HAMNEN",
+    "coAddress": "",
+    "postalCode": "83130",
+    "city": "ÖSTERSUND",
+    "sni": "23130",
+    "industryName": "Tillverkning av buteljer, glasförpackningar och husgeråd av glas",
+    "registrationDate": "1995-01-09",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva produktion och försäljning av glasprodukter och ävensom idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "1115108",
+        "netProfit": "-112046",
+        "profitAfterFinancialItems": "-112046",
+        "totalAssets": "623010",
+        "equity": "-52004"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "978407",
+        "netProfit": "-5650",
+        "profitAfterFinancialItems": "-5181",
+        "totalAssets": "311312",
+        "equity": "60043"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "1340989",
+        "netProfit": "30015",
+        "profitAfterFinancialItems": "39385",
+        "totalAssets": "330135",
+        "equity": "65693"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "1303565",
+        "netProfit": "79291",
+        "profitAfterFinancialItems": "85860",
+        "totalAssets": "240320",
+        "equity": "35678"
+      }
+    ],
+    "contactInfo": {
+      "phone": "063133630",
+      "phoneUrl": "tel:+4663133630",
+      "website": "https://www.storsjohyttan.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.storsjohyttan.com/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.storsjohyttan.com/kontakt/Kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5564749512": {
+    "orgnr": "5564749512",
+    "name": "EKVILIBRIUM TALARFÖRMEDLING AB",
+    "source": "SCB",
+    "address": "GRANBACKEN 4",
+    "coAddress": "",
+    "postalCode": "13335",
+    "city": "SALTSJÖBADEN",
+    "sni": "82300",
+    "industryName": "Arrangemang av kongresser och mässor",
+    "registrationDate": "1993-12-06",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva värdepappershandel, seminarie- och bokningsverksamhet samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "82560",
+        "netProfit": "-257454",
+        "profitAfterFinancialItems": "-257454",
+        "totalAssets": "207790",
+        "equity": "-1177219"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "228105",
+        "netProfit": "-613604",
+        "profitAfterFinancialItems": "-613604",
+        "totalAssets": "498452",
+        "equity": "-919765"
+      }
+    ],
+    "contactInfo": {
+      "phone": "086630680",
+      "phoneUrl": "tel:+4686630680",
+      "website": "https://talarformedlingen.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://talarformedlingen.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://talarformedlingen.se/om-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5564667870": {
+    "orgnr": "5564667870",
+    "name": "Mössebergsbagaren Aktiebolag",
+    "source": "SCB",
+    "address": "VERKSTADSGATAN 10",
+    "coAddress": "",
+    "postalCode": "52141",
+    "city": "FALKÖPING",
+    "sni": "10710",
+    "industryName": "Tillverkning av mjukt matbröd och färska bakverk",
+    "registrationDate": "1993-05-11",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva bageri, konditori, restaurang, entreprenad företrädesvis inom byggbranschen samt lantbruk och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "27",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "27763639",
+        "netProfit": "-675342",
+        "profitAfterFinancialItems": "-897802",
+        "totalAssets": "6429365",
+        "equity": "-281652"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "29184000",
+        "netProfit": "41332",
+        "profitAfterFinancialItems": "-848301",
+        "totalAssets": "7024717",
+        "equity": "383690"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "29900000",
+        "netProfit": "13850",
+        "profitAfterFinancialItems": "-220973",
+        "totalAssets": "6620121",
+        "equity": "192358"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "27907000",
+        "netProfit": "44599",
+        "profitAfterFinancialItems": "-396555",
+        "totalAssets": "6162035",
+        "equity": "178509"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "24571000",
+        "netProfit": "136028",
+        "profitAfterFinancialItems": "-179829",
+        "totalAssets": "7059221",
+        "equity": "1033910"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0515711300",
+      "phoneUrl": "tel:+46515711300",
+      "website": "https://shop.mossebergsbagaren.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://shop.mossebergsbagaren.se/villkor",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://shop.mossebergsbagaren.se/villkor",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5563430429": {
+    "orgnr": "5563430429",
+    "name": "U.R. PLÅT & SMIDE AKTIEBOLAG",
+    "source": "SCB",
+    "address": "KILOWATTVÄGEN 4",
+    "coAddress": "",
+    "postalCode": "13644",
+    "city": "HANDEN",
+    "sni": "25110",
+    "industryName": "Tillverkning av metallstommar och delar därav",
+    "registrationDate": "1988-12-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "20",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "49824682",
+        "netProfit": "1176288",
+        "profitAfterFinancialItems": "1901798",
+        "totalAssets": "13316349",
+        "equity": "2461155"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "45613764",
+        "netProfit": "3109804",
+        "profitAfterFinancialItems": "3928003",
+        "totalAssets": "13943639",
+        "equity": "4384867"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "39335710",
+        "netProfit": "722990",
+        "profitAfterFinancialItems": "946547",
+        "totalAssets": "11585641",
+        "equity": "2275063"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08340010",
+      "phoneUrl": "tel:+468340010",
+      "website": "https://www.ursmide.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.ursmide.com/kontakt-ur-smide.html",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.ursmide.com/kontakt-ur-smide.html",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5563405611": {
+    "orgnr": "5563405611",
+    "name": "GÖTEBORGS BRANDSERVICE AKTIEBOLAG",
+    "source": "SCB",
+    "address": "E A ROSENGRENS GATA 17",
+    "coAddress": "",
+    "postalCode": "42131",
+    "city": "VÄSTRA FRÖLUNDA",
+    "sni": "46649",
+    "industryName": "Partihandel med diverse andra maskiner och diverse annan utrustning",
+    "registrationDate": "1988-11-03",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall äga och förvalta fastigheter, utföra installation och service på säkerhetsutrustning, köpa och sälja aktier, ävensom idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2022-05-01",
+      "periodEnd": "2023-04-30",
+      "count": "54",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "81034567",
+        "netProfit": "3003112",
+        "profitAfterFinancialItems": "4950557",
+        "totalAssets": "36883006",
+        "equity": "8697200"
+      },
+      {
+        "periodStart": "2021-05-01",
+        "periodEnd": "2022-04-30",
+        "netRevenue": "70921202",
+        "netProfit": "2433471",
+        "profitAfterFinancialItems": "4322442",
+        "totalAssets": "30918359",
+        "equity": "7694089"
+      },
+      {
+        "periodStart": "2020-05-01",
+        "periodEnd": "2021-04-30",
+        "netRevenue": "63497307",
+        "netProfit": "2964478",
+        "profitAfterFinancialItems": "5244750",
+        "totalAssets": "28393121",
+        "equity": "7260617"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031229492",
+      "phoneUrl": "tel:+4631229492",
+      "website": "https://gbgbrandservice.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://gbgbrandservice.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://gbgbrandservice.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5563107464": {
+    "orgnr": "5563107464",
+    "name": "OMADA AKTIEBOLAG",
+    "source": "SCB",
+    "address": "ÖSTERLÅNGGATAN 11",
+    "coAddress": "",
+    "postalCode": "38662",
+    "city": "MÖRBYLÅNGA",
+    "sni": "56110",
+    "industryName": "Restaurangverksamhet",
+    "registrationDate": "1987-11-04",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva restaurangrörelse, uppfödning och handel med djur, utbildning inom teknik och ekonomi, fastighetsförvaltning och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-10-31",
+      "count": "8",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-10-31",
+        "netRevenue": "18958434",
+        "netProfit": "739271",
+        "profitAfterFinancialItems": "1453435",
+        "totalAssets": "11422699",
+        "equity": "1755180"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "9532683",
+        "netProfit": "296812",
+        "profitAfterFinancialItems": "512012",
+        "totalAssets": "10506108",
+        "equity": "1015910"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "8594539",
+        "netProfit": "211723",
+        "profitAfterFinancialItems": "360896",
+        "totalAssets": "6380556",
+        "equity": "719097"
+      },
+      {
+        "periodStart": "2021-05-01",
+        "periodEnd": "2022-04-30",
+        "netRevenue": "7717755",
+        "netProfit": "538526",
+        "profitAfterFinancialItems": "904763",
+        "totalAssets": "3404993",
+        "equity": "507375"
+      }
+    ],
+    "contactInfo": {
+      "phone": "048540810",
+      "phoneUrl": "tel:+4648540810",
+      "website": "https://hotellmagasin1.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://hotellmagasin1.se/gdpr-cookies/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://hotellmagasin1.se/gdpr-cookies/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
