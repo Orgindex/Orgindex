@@ -6541,5 +6541,950 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568997794": {
+    "orgnr": "5568997794",
+    "name": "Nilsson & Månsson AB",
+    "source": "SCB",
+    "address": "ULRIKSBERGSPROMENADEN 33",
+    "coAddress": "",
+    "postalCode": "35226",
+    "city": "VÄXJÖ",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2012-07-30",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1505235",
+        "netProfit": "111410",
+        "profitAfterFinancialItems": "140668",
+        "totalAssets": "1093436",
+        "equity": "578263"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1684940",
+        "netProfit": "74297",
+        "profitAfterFinancialItems": "134128",
+        "totalAssets": "849007",
+        "equity": "466853"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "578563",
+        "netProfit": "56928",
+        "profitAfterFinancialItems": "16946",
+        "totalAssets": "772556",
+        "equity": "492556"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1094261",
+        "netProfit": "1841",
+        "profitAfterFinancialItems": "18224",
+        "totalAssets": "723547",
+        "equity": "435628"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "427634",
+        "netProfit": "23903",
+        "profitAfterFinancialItems": "57454",
+        "totalAssets": "565285",
+        "equity": "433787"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1355016",
+        "netProfit": "289242",
+        "profitAfterFinancialItems": "314975",
+        "totalAssets": "645529",
+        "equity": "409884"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1645025",
+        "netProfit": "-204635",
+        "profitAfterFinancialItems": "-364769",
+        "totalAssets": "539467",
+        "equity": "120642"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0767882701",
+      "phoneUrl": "tel:+46767882701",
+      "website": "https://nilsson-mansson.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://nilsson-mansson.se/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://nilsson-mansson.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568983687": {
+    "orgnr": "5568983687",
+    "name": "STEAB Byggställningar AB",
+    "source": "SCB",
+    "address": "HULTAVÄGEN 21",
+    "coAddress": "",
+    "postalCode": "51677",
+    "city": "MÅLSRYD",
+    "sni": "43999",
+    "industryName": "Annan övrig specialiserad bygg- och anläggningsverksamhet",
+    "registrationDate": "2012-07-05",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "8674833",
+        "netProfit": "278535",
+        "profitAfterFinancialItems": "326681",
+        "totalAssets": "9613645",
+        "equity": "2220204"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "10376991",
+        "netProfit": "431778",
+        "profitAfterFinancialItems": "1661532",
+        "totalAssets": "9958931",
+        "equity": "1941670"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "9171644",
+        "netProfit": "540168",
+        "profitAfterFinancialItems": "972358",
+        "totalAssets": "6043204",
+        "equity": "1509891"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "7944797",
+        "netProfit": "71260",
+        "profitAfterFinancialItems": "1024205",
+        "totalAssets": "6276730",
+        "equity": "969723"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-415 86 37",
+      "phoneUrl": "tel:+46704158637",
+      "website": "https://steab.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://steab.com/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://steab.com/byggnationer-renovering-i-boras/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568954720": {
+    "orgnr": "5568954720",
+    "name": "XRR Erixon Redovisning & Rådgivning AB",
+    "source": "SCB",
+    "address": "TUREBERGS ALLÉ 2",
+    "coAddress": "",
+    "postalCode": "19162",
+    "city": "SOLLENTUNA",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2012-06-07",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "2767533",
+        "netProfit": "58223",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "2750062",
+        "netProfit": "109640",
+        "profitAfterFinancialItems": "201174",
+        "totalAssets": "962152",
+        "equity": "306332"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "2381442",
+        "netProfit": "65103",
+        "profitAfterFinancialItems": "122587",
+        "totalAssets": "944799",
+        "equity": "231692"
+      },
+      {
+        "periodStart": "2021-10-01",
+        "periodEnd": "2022-09-30",
+        "netRevenue": "2101937",
+        "netProfit": "14930",
+        "profitAfterFinancialItems": "24895",
+        "totalAssets": "824272",
+        "equity": "166589"
+      },
+      {
+        "periodStart": "2020-10-01",
+        "periodEnd": "2021-09-30",
+        "netRevenue": "1810162",
+        "netProfit": "8709",
+        "profitAfterFinancialItems": "13190",
+        "totalAssets": "746071",
+        "equity": "151659"
+      },
+      {
+        "periodStart": "2019-10-01",
+        "periodEnd": "2020-09-30",
+        "netRevenue": "1667869",
+        "netProfit": "69592",
+        "profitAfterFinancialItems": "125828",
+        "totalAssets": "627121",
+        "equity": "142950"
+      },
+      {
+        "periodStart": "2018-10-01",
+        "periodEnd": "2019-09-30",
+        "netRevenue": "968505",
+        "netProfit": "6550",
+        "profitAfterFinancialItems": "11440",
+        "totalAssets": "330407",
+        "equity": "73358"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-782 25 59",
+      "phoneUrl": "tel:+46707822559",
+      "website": "https://xrr.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://xrr.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://xrr.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568952971": {
+    "orgnr": "5568952971",
+    "name": "Västsvenska Snickerier AB",
+    "source": "SCB",
+    "address": "GETINGVÄGEN 13",
+    "coAddress": "",
+    "postalCode": "44446",
+    "city": "STENUNGSUND",
+    "sni": "71121",
+    "industryName": "Teknisk konsultverksamhet inom bygg- och anläggningsteknik",
+    "registrationDate": "2012-06-05",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "2549278",
+        "netProfit": "58641",
+        "profitAfterFinancialItems": "79339",
+        "totalAssets": "1887508",
+        "equity": "563056"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1264775",
+        "netProfit": "149232",
+        "profitAfterFinancialItems": "229341",
+        "totalAssets": "1124045",
+        "equity": "504415"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "1361622",
+        "netProfit": "193924",
+        "profitAfterFinancialItems": "285256",
+        "totalAssets": "1275767",
+        "equity": "605182"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "1247240",
+        "netProfit": "158997",
+        "profitAfterFinancialItems": "279856",
+        "totalAssets": "1073920",
+        "equity": "411258"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "10997",
+        "netProfit": "276",
+        "profitAfterFinancialItems": "-157033",
+        "totalAssets": "667449",
+        "equity": "252261"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-888 43 22",
+      "phoneUrl": "tel:+46708884322",
+      "website": "https://vs-ab.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://vs-ab.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://vs-ab.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568938434": {
+    "orgnr": "5568938434",
+    "name": "Ibanez Art AB",
+    "source": "SCB",
+    "address": "SANKT PAULSGATAN 22 D",
+    "coAddress": "",
+    "postalCode": "11848",
+    "city": "STOCKHOLM",
+    "sni": "47791",
+    "industryName": "Detaljhandel med antikviteter och begagnade böcker",
+    "registrationDate": "2012-05-22",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1333311",
+        "netProfit": "-150090",
+        "profitAfterFinancialItems": "-150090",
+        "totalAssets": "1570207",
+        "equity": "1263703"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1798699",
+        "netProfit": "39120",
+        "profitAfterFinancialItems": "48797",
+        "totalAssets": "1793020",
+        "equity": "1413793"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-713 47 45",
+      "phoneUrl": "tel:+46707134745",
+      "website": "https://pippiposters.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://pippiposters.se/pages/kontakt",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://pippiposters.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568928930": {
+    "orgnr": "5568928930",
+    "name": "Pupill Arkitekter AB",
+    "source": "SCB",
+    "address": "BORGSTIGEN 2",
+    "coAddress": "",
+    "postalCode": "13333",
+    "city": "SALTSJÖBADEN",
+    "sni": "71110",
+    "industryName": "Arkitektverksamhet",
+    "registrationDate": "2012-05-10",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva konsultativ verksamhet inom husarkitektur, inredningsarkitektur och fastighetsutveckling samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2278930",
+        "netProfit": "254571",
+        "profitAfterFinancialItems": "438916",
+        "totalAssets": "2614058",
+        "equity": "1451538"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2167952",
+        "netProfit": "302739",
+        "profitAfterFinancialItems": "519014",
+        "totalAssets": "1942238",
+        "equity": "1296967"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1498766",
+        "netProfit": "-3336",
+        "profitAfterFinancialItems": "-146712",
+        "totalAssets": "1682952",
+        "equity": "1094228"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2162906",
+        "netProfit": "336250",
+        "profitAfterFinancialItems": "569236",
+        "totalAssets": "2202450",
+        "equity": "1197564"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2024780",
+        "netProfit": "523816",
+        "profitAfterFinancialItems": "809199",
+        "totalAssets": "1985230",
+        "equity": "1361314"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "854118",
+        "netProfit": "141000",
+        "profitAfterFinancialItems": "235025",
+        "totalAssets": "1141285",
+        "equity": "837498"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "1348568",
+        "netProfit": "-307407",
+        "profitAfterFinancialItems": "-295763",
+        "totalAssets": "953828",
+        "equity": "696498"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-728 28 81",
+      "phoneUrl": "tel:+46707282881",
+      "website": "https://www.pupillark.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.pupillark.se/kontakt",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.pupillark.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5564645322": {
+    "orgnr": "5564645322",
+    "name": "UPPSALA STADSBUDSKONTOR AKTIEBOLAG",
+    "source": "SCB",
+    "address": "DANMARKSGATAN 24",
+    "coAddress": "",
+    "postalCode": "75323",
+    "city": "UPPSALA",
+    "sni": "49420",
+    "industryName": "Flyttjänster",
+    "registrationDate": "1993-03-24",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva flyttningar och transporter, budverksamhet, magasineringar samt utföra därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "16",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "14885035",
+        "netProfit": "557461",
+        "profitAfterFinancialItems": "716346",
+        "totalAssets": "4354414",
+        "equity": "1194417"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "12846548",
+        "netProfit": "489257",
+        "profitAfterFinancialItems": "-4565",
+        "totalAssets": "3834027",
+        "equity": "636956"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "14706240",
+        "netProfit": "952313",
+        "profitAfterFinancialItems": "1145404",
+        "totalAssets": "5778927",
+        "equity": "1107699"
+      }
+    ],
+    "contactInfo": {
+      "phone": "018130175",
+      "phoneUrl": "tel:+4618130175",
+      "website": "https://www.uppsalastadsbud.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.uppsalastadsbud.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.uppsalastadsbud.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568921315": {
+    "orgnr": "5568921315",
+    "name": "EB Solution Aktiebolag",
+    "source": "SCB",
+    "address": "JÄRNTRÅDSVÄGEN 4 Q",
+    "coAddress": "",
+    "postalCode": "43330",
+    "city": "PARTILLE",
+    "sni": "31009",
+    "industryName": "Tillverkning av andra möbler och madrasser",
+    "registrationDate": "2012-05-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1.00",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "1979508",
+        "netProfit": "-40783",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "562869",
+        "equity": "290998"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "2031513",
+        "netProfit": "61385",
+        "profitAfterFinancialItems": "87629",
+        "totalAssets": "652952",
+        "equity": "431781"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "2688312",
+        "netProfit": "110748",
+        "profitAfterFinancialItems": "143685",
+        "totalAssets": "617435",
+        "equity": "370396"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "2597828",
+        "netProfit": "75726",
+        "profitAfterFinancialItems": "95988",
+        "totalAssets": "583307",
+        "equity": "349648"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031-273700",
+      "phoneUrl": "tel:+4631273700",
+      "website": "https://ebsolution.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://ebsolution.se/integritetspolicy/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://ebsolution.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568903396": {
+    "orgnr": "5568903396",
+    "name": "Reformkliniken AB",
+    "source": "SCB",
+    "address": "SJÄLBODGATAN 10",
+    "coAddress": "",
+    "postalCode": "21135",
+    "city": "MALMÖ",
+    "sni": "86222",
+    "industryName": "Specialistläkarverksamhet inom öppenvård, ej på sjukhus",
+    "registrationDate": "2012-04-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "25",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "58753000",
+        "netProfit": "6213000",
+        "profitAfterFinancialItems": "9535000",
+        "totalAssets": "23654000",
+        "equity": "9899000"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "38331000",
+        "netProfit": "3579000",
+        "profitAfterFinancialItems": "4578000",
+        "totalAssets": "15634000",
+        "equity": "3686000"
+      }
+    ],
+    "contactInfo": {
+      "phone": "010-15 11 500",
+      "phoneUrl": "tel:+46101511500",
+      "website": "https://www.reformkliniken.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.reformkliniken.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.reformkliniken.se/privacy-policy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568890908": {
+    "orgnr": "5568890908",
+    "name": "SOLBO EKONOMIKONSULTER AKTIEBOLAG",
+    "source": "SCB",
+    "address": "SVÄRDVÄGEN 21",
+    "coAddress": "",
+    "postalCode": "18233",
+    "city": "DANDERYD",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2012-03-29",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "1940623",
+        "netProfit": "276194",
+        "profitAfterFinancialItems": "351618",
+        "totalAssets": "1001827",
+        "equity": "333292"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "1727220",
+        "netProfit": "33062",
+        "profitAfterFinancialItems": "49224",
+        "totalAssets": "731117",
+        "equity": "87098"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "1749607",
+        "netProfit": "185867",
+        "profitAfterFinancialItems": "241226",
+        "totalAssets": "489424",
+        "equity": "244036"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "1694532",
+        "netProfit": "54572",
+        "profitAfterFinancialItems": "80121",
+        "totalAssets": "405208",
+        "equity": "108169"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08-514 800 88",
+      "phoneUrl": "tel:+46851480088",
+      "website": "https://solbo.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://solbo.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://solbo.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-11",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
