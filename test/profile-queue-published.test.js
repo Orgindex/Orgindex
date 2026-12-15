@@ -102,3 +102,33 @@ test('website discovery is only a lead and never bypasses existing publication p
  assert.equal(await resolveWithDiscovery(row, found, async () => ({ ...ctx, exactOrg: false })), null);
  assert.equal(await resolveWithDiscovery(row, new Map(), async () => assert.fail('Unexpected site request')), null);
 });
+
+test('a full production group retains the remaining candidates in its page', async () => {
+ const ids = Array.from({ length: 300 }, (_, i) => String(5568000000 + i)).filter(validOrg);
+ const load = async (page, limit) => page.slice(0, limit).map(orgnr => ({ orgnr }));
+ const first = await findPublishedCandidates(
+  ids, { cursor: '0000000000', pass: 'preferred' }, load, Date.now, 12,
+ );
+ assert.equal(first.checked, 12);
+ assert.equal(first.next.cursor, ids[11]);
+ const second = await findPublishedCandidates(ids, first.next, load, Date.now, 12);
+ assert.deepEqual(second.rows.map(row => row.orgnr), ids.slice(12, 24));
+});
+
+test('website discovery accepts twelve companies in a single request', async () => {
+ const ids = Array.from({ length: 300 }, (_, i) => String(5568000000 + i)).filter(validOrg);
+ let calls = 0;
+ const found = await discoverSites(ids.slice(0, 12).map(orgnr => ({
+  orgnr, website_url: null,
+ })), async url => {
+  calls++;
+  const query = new URL(url).searchParams.get('query');
+  for (const id of ids.slice(0, 12)) assert.ok(query.includes(id));
+  return { ok: true, text: async () => JSON.stringify({ results: { bindings: [] } }) };
+ });
+ assert.equal(calls, 1);
+ assert.equal(found.size, 0);
+ await assert.rejects(discoverSites(ids.slice(0, 13).map(orgnr => ({
+  orgnr, website_url: null,
+ }))), /discovery_limit/);
+});
