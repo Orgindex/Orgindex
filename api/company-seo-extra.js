@@ -3,12 +3,22 @@ const path = require('node:path');
 const zlib = require('node:zlib');
 const { relatedCompanyItem } = require('../lib/seo-profile-links');
 const readyProfiles = require('../lib/ready-profile-snapshot');
+const baseProfiles = require('../lib/base-profile-seo');
+const { industries } = require('../data/sni-2025.json');
 
 const host = 'https://www.orgindex.se';
 const base = '/bolag/foretag/';
 const orgPattern = /^5[0-9]{9}$/;
 const root = path.join(__dirname, '../lib/orgindex-seo-extra-data');
 const cache = new Map();
+let staticIds;
+function isStaticProfile(id) {
+  if (!staticIds) {
+    const xml = fs.readFileSync(path.join(__dirname, '../sitemap-bolag.xml'), 'utf8');
+    staticIds = new Set(Array.from(xml.matchAll(/<loc>https:\/\/www\.orgindex\.se\/bolag\/(\d{10})<\/loc>/g), m => m[1]));
+  }
+  return staticIds.has(id);
+}
 const fmt = new Intl.NumberFormat('sv-SE');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -74,7 +84,7 @@ function companyPage(id, [name, city, date, revenue, profit]) {
     '<p><a href="/foretag.html?orgnr=' + id + '">Se diagram och fler företagsuppgifter</a></p>' + relatedSection(id) + '</main></body></html>';
 }
 
-module.exports = (req, res) => {
+module.exports = async (req, res) => {
   function send(status, mime, body, cacheable = false) {
     res.statusCode = status;
     res.setHeader('Content-Type', mime + '; charset=utf-8');
@@ -105,8 +115,17 @@ module.exports = (req, res) => {
     if (part !== undefined || typeof id !== 'string' || !orgPattern.test(id)) return msg(404, 'Företagssidan hittades inte');
     if (readyProfiles.has(id)) return send(200, 'text/html', readyProfiles.page(id), true);
     const entries = load(bucket(id));
-    if (!Object.hasOwn(entries, id)) return msg(404, 'Företagssidan hittades inte');
-    return send(200, 'text/html', companyPage(id, entries[id]), true);
+    if (Object.hasOwn(entries, id)) return send(200, 'text/html', companyPage(id, entries[id]), true);
+    // Preserve the established canonical URL for existing static company pages.
+    if (isStaticProfile(id)) {
+      res.statusCode = 308;
+      res.setHeader('Location', host + '/bolag/' + id);
+      res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=86400');
+      return res.end();
+    }
+    const company = await baseProfiles.lookup(id);
+    if (!company) return msg(404, 'Företagssidan hittades inte');
+    return send(200, 'text/html', baseProfiles.page(id, company, industries), true);
   } catch (error) {
     console.error('Orgindex SEO snapshot could not be served:', error.code || error.name);
     return msg(503, 'Sidan kunde inte öppnas just nu');
