@@ -10483,5 +10483,896 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5568160997": {
+    "orgnr": "5568160997",
+    "name": "La Vanille AB",
+    "source": "SCB",
+    "address": "KÄLLEDALSVÄGEN 12",
+    "coAddress": "",
+    "postalCode": "42934",
+    "city": "KULLAVIK",
+    "sni": "47123",
+    "industryName": "Detaljhandel via internet eller postorder med brett sortiment",
+    "registrationDate": "2010-08-16",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1098055",
+        "netProfit": "-149678",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1139764",
+        "netProfit": "-315633",
+        "profitAfterFinancialItems": "-315633",
+        "totalAssets": "204751",
+        "equity": "50000"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "697998",
+        "netProfit": "-283873",
+        "profitAfterFinancialItems": "-283873",
+        "totalAssets": "283487",
+        "equity": "50000"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "1284728",
+        "netProfit": "-238767",
+        "profitAfterFinancialItems": "-238767",
+        "totalAssets": "497550",
+        "equity": "50000"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "2396604",
+        "netProfit": "-191046",
+        "profitAfterFinancialItems": "-191046",
+        "totalAssets": "396659",
+        "equity": "50100"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "1398570",
+        "netProfit": "-110966",
+        "profitAfterFinancialItems": "-110966",
+        "totalAssets": "314918",
+        "equity": "50146"
+      }
+    ],
+    "contactInfo": {
+      "phone": "031121210",
+      "phoneUrl": "tel:+4631121210",
+      "website": "https://www.lavanille.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.lavanille.com/customer-service",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.lavanille.com/customer-service",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568136948": {
+    "orgnr": "5568136948",
+    "name": "GRW Produkter AB",
+    "source": "SCB",
+    "address": "FRÖSTENGATAN 3 B",
+    "coAddress": "",
+    "postalCode": "82996",
+    "city": "JÄTTENDAL",
+    "sni": "25630",
+    "industryName": "Tillverkning av verktyg och redskap",
+    "registrationDate": "2010-07-02",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "12250",
+        "netProfit": "-121238",
+        "profitAfterFinancialItems": "-121238",
+        "totalAssets": "1048233",
+        "equity": "273557"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "381062",
+        "netProfit": "-24007",
+        "profitAfterFinancialItems": "-24007",
+        "totalAssets": "1052252",
+        "equity": "394795"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "577503",
+        "netProfit": "3138",
+        "profitAfterFinancialItems": "3138",
+        "totalAssets": "1281454",
+        "equity": "476585"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "828571",
+        "netProfit": "9099",
+        "profitAfterFinancialItems": "9099",
+        "totalAssets": "1259512",
+        "equity": "473447"
+      }
+    ],
+    "contactInfo": {
+      "phone": "06031595",
+      "phoneUrl": "tel:+466031595",
+      "website": "https://www.grw.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.grw.se/fixturer_tolkar.php",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.grw.se/fixturer_tolkar.php",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568121072": {
+    "orgnr": "5568121072",
+    "name": "Global Concept Sverige AB",
+    "source": "SCB",
+    "address": "BOX 5814",
+    "coAddress": "",
+    "postalCode": "10248",
+    "city": "STOCKHOLM",
+    "sni": "46850",
+    "industryName": "Partihandel med kemiska produkter",
+    "registrationDate": "2010-06-21",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva utveckling, produktion och försäljning av kemiska och andra vattenbehandlade produkter för industriell vattenbehandling till industrin såsom avseende legionella- kontroll, ånganläggningar, kyl- och värmesystem, kyltorn samt därmed jämförlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "3355220",
+        "netProfit": "33373",
+        "profitAfterFinancialItems": "41726",
+        "totalAssets": "1142455",
+        "equity": "445524"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2935203",
+        "netProfit": "34681",
+        "profitAfterFinancialItems": "43761",
+        "totalAssets": "1090344",
+        "equity": "412151"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2743250",
+        "netProfit": "38916",
+        "profitAfterFinancialItems": "-64062",
+        "totalAssets": "977735",
+        "equity": "377470"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "2880780",
+        "netProfit": "149014",
+        "profitAfterFinancialItems": "254948",
+        "totalAssets": "1709152",
+        "equity": "788554"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0472180899",
+      "phoneUrl": "tel:+46472180899",
+      "website": "https://globalconcept.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://globalconcept.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://globalconcept.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568113905": {
+    "orgnr": "5568113905",
+    "name": "DG Budgethandel AB",
+    "source": "SCB",
+    "address": "BOLAGSVÄGEN 7",
+    "coAddress": "",
+    "postalCode": "70236",
+    "city": "ÖREBRO",
+    "sni": "47553",
+    "industryName": "Detaljhandel via internet eller postorder med möbler, belysningsartiklar, bordsartiklar och hushållsartiklar",
+    "registrationDate": "2010-06-14",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska köpa och sälja belysning, elartiklar och möbler till privatpersoner i butik, import och export av detsamma och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-04-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "6881676",
+        "netProfit": "18465",
+        "profitAfterFinancialItems": "30703",
+        "totalAssets": "4296419",
+        "equity": "1068365"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "3267885",
+        "netProfit": "-738",
+        "profitAfterFinancialItems": "930",
+        "totalAssets": "3840698",
+        "equity": "1049900"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "3534034",
+        "netProfit": "1022",
+        "profitAfterFinancialItems": "3413",
+        "totalAssets": "4316028",
+        "equity": "1050638"
+      }
+    ],
+    "contactInfo": {
+      "phone": "019223838",
+      "phoneUrl": "tel:+4619223838",
+      "website": "https://lamplagret.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://lamplagret.se/contact/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://lamplagret.se/contact/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568002462": {
+    "orgnr": "5568002462",
+    "name": "Event- och gastronomitjänster i Stockholm AB",
+    "source": "SCB",
+    "address": "FYRSKEPPSVÄGEN 82",
+    "coAddress": "",
+    "postalCode": "12154",
+    "city": "JOHANNESHOV",
+    "sni": "56110",
+    "industryName": "Restaurangverksamhet",
+    "registrationDate": "2010-02-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "1390197",
+        "netProfit": "103806",
+        "profitAfterFinancialItems": "215882",
+        "totalAssets": "315616",
+        "equity": "453069"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "1853787",
+        "netProfit": "75651",
+        "profitAfterFinancialItems": "92975",
+        "totalAssets": "464685",
+        "equity": "349263"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "694810",
+        "netProfit": "174934",
+        "profitAfterFinancialItems": "174934",
+        "totalAssets": "364947",
+        "equity": "273613"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "880030",
+        "netProfit": "-89120",
+        "profitAfterFinancialItems": "-89120",
+        "totalAssets": "287637",
+        "equity": "98679"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0760784688",
+      "phoneUrl": "tel:+46760784688",
+      "website": "https://www.cateringcompaniet.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.cateringcompaniet.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.cateringcompaniet.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567965727": {
+    "orgnr": "5567965727",
+    "name": "Kron Advokater AB",
+    "source": "SCB",
+    "address": "RUNDELSGATAN 16",
+    "coAddress": "",
+    "postalCode": "21136",
+    "city": "MALMÖ",
+    "sni": "69101",
+    "industryName": "Advokatbyråverksamhet",
+    "registrationDate": "2009-12-09",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget ska uteslutande driva advokatverksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1087006",
+        "netProfit": "7399",
+        "profitAfterFinancialItems": "14335",
+        "totalAssets": "283682",
+        "equity": "166576"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1030611",
+        "netProfit": "9379",
+        "profitAfterFinancialItems": "16916",
+        "totalAssets": "237999",
+        "equity": "159177"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0406270720",
+      "phoneUrl": "tel:+46406270720",
+      "website": "https://www.kronadvokater.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.kronadvokater.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.kronadvokater.se/kontakta-oss/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567936702": {
+    "orgnr": "5567936702",
+    "name": "C. Lycke World AB",
+    "source": "SCB",
+    "address": "VENERÖD 590",
+    "coAddress": "",
+    "postalCode": "44295",
+    "city": "HÅLTA",
+    "sni": "47271",
+    "industryName": "Detaljhandel med hälsokost",
+    "registrationDate": "2009-11-16",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet är att designa, producera och försälja ekologiska-miljövänliga sportkläder, annan konfektion, skor och skönhetsprodukter samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-07-01",
+      "periodEnd": "2026-06-30",
+      "count": "0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-07-01",
+        "periodEnd": "2026-06-30",
+        "netRevenue": "5559",
+        "netProfit": "-38379",
+        "profitAfterFinancialItems": "-38379",
+        "totalAssets": "91786",
+        "equity": "55321"
+      },
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "0",
+        "netProfit": "-46419",
+        "profitAfterFinancialItems": "-46419",
+        "totalAssets": "83214",
+        "equity": "55699"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "39157",
+        "netProfit": "-5489",
+        "profitAfterFinancialItems": "-5489",
+        "totalAssets": "98275",
+        "equity": "52119"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "42088",
+        "netProfit": "-3312",
+        "profitAfterFinancialItems": "-3312",
+        "totalAssets": "91110",
+        "equity": "57607"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "51402",
+        "netProfit": "-25939",
+        "profitAfterFinancialItems": "-25939",
+        "totalAssets": "89199",
+        "equity": "50664"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "67967",
+        "netProfit": "-15519",
+        "profitAfterFinancialItems": "-15519",
+        "totalAssets": "104522",
+        "equity": "54603"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "53765",
+        "netProfit": "-14349",
+        "profitAfterFinancialItems": "-14349",
+        "totalAssets": "104836",
+        "equity": "52377"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0704303497",
+      "phoneUrl": "tel:+46704303497",
+      "website": "https://christinalycke.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://christinalycke.se/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://christinalycke.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567932214": {
+    "orgnr": "5567932214",
+    "name": "Edyte Städ AB",
+    "source": "SCB",
+    "address": "PORTRÄTTVÄGEN 1",
+    "coAddress": "",
+    "postalCode": "17548",
+    "city": "JÄRFÄLLA",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2009-11-09",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall tillhandahålla städtjänster, lokalvård, hushållstjänster samt mindre byggprojekt samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "3278636",
+        "netProfit": "101100",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "3796322",
+        "netProfit": "-5257",
+        "profitAfterFinancialItems": "-5257",
+        "totalAssets": "1303097",
+        "equity": "255437"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "3889968",
+        "netProfit": "92437",
+        "profitAfterFinancialItems": "16885",
+        "totalAssets": "1342318",
+        "equity": "360695"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "3826741",
+        "netProfit": "341706",
+        "profitAfterFinancialItems": "530360",
+        "totalAssets": "1657514",
+        "equity": "568258"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0704532233",
+      "phoneUrl": "tel:+46704532233",
+      "website": "https://edytestad.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://edytestad.com/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://edytestad.com/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567909287": {
+    "orgnr": "5567909287",
+    "name": "Grönqvist Cykelprodukter AB",
+    "source": "SCB",
+    "address": "POLGATAN 33",
+    "coAddress": "",
+    "postalCode": "82330",
+    "city": "KILAFORS",
+    "sni": "47631",
+    "industryName": "Detaljhandel med sport- och fritidsartiklar utom cyklar och båtar",
+    "registrationDate": "2009-10-12",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva import, export, tillverkning, distribution, marknadsföring och försäljning av sport- artiklar, cykeltillbehör, kläder, skor, fordon och fordonstillbehör, arrangerande av events och tävlingar, arrangerande av idrottsresor, marknadsföring, försäljning och genomförande av konsulttjänster inom hälsa och friskvård samt sport och fritid och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "309895",
+        "netProfit": "155139",
+        "profitAfterFinancialItems": "155139",
+        "totalAssets": "285320",
+        "equity": "64203"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "202589",
+        "netProfit": "-131863",
+        "profitAfterFinancialItems": "-131863",
+        "totalAssets": "221672",
+        "equity": "-90937"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "365387",
+        "netProfit": "-89662",
+        "profitAfterFinancialItems": "-89662",
+        "totalAssets": "415919",
+        "equity": "40926"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0703800885",
+      "phoneUrl": "tel:+46703800885",
+      "website": "https://gronqvistcykel.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://gronqvistcykel.se/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://gronqvistcykel.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567888275": {
+    "orgnr": "5567888275",
+    "name": "SG Facility Services AB",
+    "source": "SCB",
+    "address": "ERIK DAHLBERGSALLÉN 15",
+    "coAddress": "",
+    "postalCode": "11520",
+    "city": "STOCKHOLM",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2009-09-10",
+    "employeesStatus": "available",
+    "businessDescription": "Föremålet för bolagets verksamhet skall numera innefatta bemanning och personaluthyrning, homestyling, design och lokalvård av kontor och bostäder, catering, restaurangverksamhet, export och import av konsumtionsvaror, facility service, bygg- verksamhet samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1873418",
+        "netProfit": "315535",
+        "profitAfterFinancialItems": "394267",
+        "totalAssets": "869099",
+        "equity": "494123"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2133527",
+        "netProfit": "237753",
+        "profitAfterFinancialItems": "237753",
+        "totalAssets": "524245",
+        "equity": "338253"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0762215928",
+      "phoneUrl": "tel:+46762215928",
+      "website": "https://www.sgfacility.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.sgfacility.se/contact/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.sgfacility.se/contact/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
