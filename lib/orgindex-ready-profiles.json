@@ -21065,5 +21065,106 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5591164776": {
+    "orgnr": "5591164776",
+    "name": "A Perfect Day AB",
+    "source": "SCB",
+    "address": "NIMRODSGATAN 8",
+    "coAddress": "",
+    "postalCode": "11542",
+    "city": "STOCKHOLM",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2017-06-21",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "663191",
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "343919",
+        "equity": "49721"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "697850",
+        "netProfit": "0",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "376812",
+        "equity": "49721"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "717561",
+        "netProfit": "1",
+        "profitAfterFinancialItems": "1",
+        "totalAssets": "402074",
+        "equity": "49721"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "737330",
+        "netProfit": "-102",
+        "profitAfterFinancialItems": "1",
+        "totalAssets": "336591",
+        "equity": "49720"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "683354",
+        "netProfit": "296",
+        "profitAfterFinancialItems": "499",
+        "totalAssets": "358833",
+        "equity": "49823"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "599034",
+        "netProfit": "-107",
+        "profitAfterFinancialItems": "0",
+        "totalAssets": "350972",
+        "equity": "49527"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0106600717",
+      "phoneUrl": "tel:+46106600717",
+      "website": "https://www.billingpoint.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.billingpoint.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-15",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
