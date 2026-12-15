@@ -19432,5 +19432,932 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5593225955": {
+    "orgnr": "5593225955",
+    "name": "Betong1an AB",
+    "source": "SCB",
+    "address": "KRISTALLVÄGEN 144",
+    "coAddress": "",
+    "postalCode": "12678",
+    "city": "HÄGERSTEN",
+    "sni": "46630",
+    "industryName": "Partihandel med gruv-, bygg- och anläggningsmaskiner",
+    "registrationDate": "2021-06-15",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-01-01",
+      "periodEnd": "2023-12-31",
+      "count": "0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "135999",
+        "netProfit": "39496",
+        "profitAfterFinancialItems": "49742",
+        "totalAssets": "151575",
+        "equity": "116842"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "70000",
+        "netProfit": "48960",
+        "profitAfterFinancialItems": "61659",
+        "totalAssets": "94618",
+        "equity": "77346"
+      },
+      {
+        "periodStart": "2021-06-15",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "54718",
+        "netProfit": "3386",
+        "profitAfterFinancialItems": "4264",
+        "totalAssets": "34584",
+        "equity": "28386"
+      }
+    ],
+    "contactInfo": {
+      "phone": "087609995",
+      "phoneUrl": "tel:+4687609995",
+      "website": "https://betong1an.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://betong1an.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://betong1an.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5593663684": {
+    "orgnr": "5593663684",
+    "name": "Balance Room AB",
+    "source": "SCB",
+    "address": "KUNGSGATAN 22 A",
+    "coAddress": "",
+    "postalCode": "21149",
+    "city": "MALMÖ",
+    "sni": "96230",
+    "industryName": "Dagspa, bastu och ångbastu",
+    "registrationDate": "2022-02-18",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "449764",
+        "netProfit": "-31338",
+        "profitAfterFinancialItems": "-31338",
+        "totalAssets": "38032",
+        "equity": "12830"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "438017",
+        "netProfit": "-24282",
+        "profitAfterFinancialItems": "-24282",
+        "totalAssets": "120998",
+        "equity": "29168"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "573730",
+        "netProfit": "21803",
+        "profitAfterFinancialItems": "27692",
+        "totalAssets": "82846",
+        "equity": "53450"
+      },
+      {
+        "periodStart": "2022-02-18",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "329128",
+        "netProfit": "6647",
+        "profitAfterFinancialItems": "8925",
+        "totalAssets": "53115",
+        "equity": "31647"
+      }
+    ],
+    "contactInfo": {
+      "phone": "040400144",
+      "phoneUrl": "tel:+4640400144",
+      "website": "https://www.balanceroom.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.balanceroom.se/integritetspolicy",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.balanceroom.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568649593": {
+    "orgnr": "5568649593",
+    "name": "Avesta Stadshotell AB",
+    "source": "SCB",
+    "address": "KÖPMANGATAN 14",
+    "coAddress": "",
+    "postalCode": "77430",
+    "city": "AVESTA",
+    "sni": "55103",
+    "industryName": "Hotellverksamhet utan restaurangrörelse",
+    "registrationDate": "2011-09-19",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2.5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2434031",
+        "netProfit": "-218721",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "147279",
+        "equity": "-62183"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "2764344",
+        "netProfit": "-94252",
+        "profitAfterFinancialItems": "-94252",
+        "totalAssets": "280415",
+        "equity": "156538"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2796264",
+        "netProfit": "-125256",
+        "profitAfterFinancialItems": "-125256",
+        "totalAssets": "462921",
+        "equity": "250790"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "2682005",
+        "netProfit": "16835",
+        "profitAfterFinancialItems": "16835",
+        "totalAssets": "1049557",
+        "equity": "376046"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0226-555 43",
+      "phoneUrl": "tel:+4622655543",
+      "website": "https://www.avestastadshotell.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.avestastadshotell.se/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.avestastadshotell.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-06",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5569009292": {
+    "orgnr": "5569009292",
+    "name": "Attention Technical Consultant AB",
+    "source": "SCB",
+    "address": "VIKGRÄND 6",
+    "coAddress": "",
+    "postalCode": "18463",
+    "city": "ÅKERSBERGA",
+    "sni": "71123",
+    "industryName": "Teknisk konsultverksamhet inom elteknik",
+    "registrationDate": "2012-08-16",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget ska bedriva verksamhet inom elteknikområdet såsom installation, service, undersökning, mätning, konstruktion och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2200713",
+        "netProfit": "4810",
+        "profitAfterFinancialItems": "-12794",
+        "totalAssets": "675584",
+        "equity": "172763"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1307468",
+        "netProfit": "204867",
+        "profitAfterFinancialItems": "209623",
+        "totalAssets": "593611",
+        "equity": "371143"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1290962",
+        "netProfit": "138268",
+        "profitAfterFinancialItems": "220626",
+        "totalAssets": "479403",
+        "equity": "266276"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1150633",
+        "netProfit": "28712",
+        "profitAfterFinancialItems": "28712",
+        "totalAssets": "332128",
+        "equity": "178007"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0854025012",
+      "phoneUrl": "tel:+46854025012",
+      "website": "https://attentiontc.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://attentiontc.se/",
+          "name": "Official company website",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://attentiontc.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5563030815": {
+    "orgnr": "5563030815",
+    "name": "Attunda Ekonomi AB",
+    "source": "SCB",
+    "address": "SOLLENTUNAVÄGEN 227",
+    "coAddress": "",
+    "postalCode": "19135",
+    "city": "SOLLENTUNA",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "1987-09-07",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva handel med konsulttjänster och projekt- ledning inom ekonomi, skatterådgivning, personalhantering och implementering av administrativa datasystem, handel med värde- papper samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "9",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "10970100",
+        "netProfit": "1136089",
+        "profitAfterFinancialItems": "2289402",
+        "totalAssets": "9061152",
+        "equity": "3901680"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "10377407",
+        "netProfit": "664944",
+        "profitAfterFinancialItems": "1237795",
+        "totalAssets": "7569949",
+        "equity": "2765590"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "9072107",
+        "netProfit": "1228390",
+        "profitAfterFinancialItems": "2045856",
+        "totalAssets": "6339115",
+        "equity": "2100646"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "8033168",
+        "netProfit": "1408235",
+        "profitAfterFinancialItems": "2250085",
+        "totalAssets": "6200633",
+        "equity": "2372257"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "7145861",
+        "netProfit": "1141169",
+        "profitAfterFinancialItems": "1755293",
+        "totalAssets": "4643982",
+        "equity": "1264022"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "6737458",
+        "netProfit": "584182",
+        "profitAfterFinancialItems": "1219872",
+        "totalAssets": "3982082",
+        "equity": "1212853"
+      }
+    ],
+    "contactInfo": {
+      "phone": "08920970",
+      "phoneUrl": "tel:+468920970",
+      "website": "https://attundaekonomi.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://attundaekonomi.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://attundaekonomi.se/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5594154220": {
+    "orgnr": "5594154220",
+    "name": "Astrasol AB",
+    "source": "SCB",
+    "address": "FORSBYVÄGEN 227",
+    "coAddress": "",
+    "postalCode": "80598",
+    "city": "GÄVLE",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2022-12-27",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-01-01",
+      "periodEnd": "2024-12-31",
+      "count": "3.5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "10470853",
+        "netProfit": "227942",
+        "profitAfterFinancialItems": "227942",
+        "totalAssets": "1786397",
+        "equity": "305253"
+      },
+      {
+        "periodStart": "2022-12-27",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2175559",
+        "netProfit": "-847689",
+        "profitAfterFinancialItems": "-847689",
+        "totalAssets": "530041",
+        "equity": "77311"
+      }
+    ],
+    "contactInfo": {
+      "phone": "026101024",
+      "phoneUrl": "tel:+4626101024",
+      "website": "https://astrasol.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://astrasol.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-09",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://astrasol.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566661947": {
+    "orgnr": "5566661947",
+    "name": "ANSI Group AB",
+    "source": "SCB",
+    "address": "SPRÄNGARVÄGEN 13",
+    "coAddress": "",
+    "postalCode": "18470",
+    "city": "ÅKERSBERGA",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2004-09-13",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva konsultation inom management, marinteknik, friskvård, samt handel med därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "1516922",
+        "netProfit": "-901146",
+        "profitAfterFinancialItems": null,
+        "totalAssets": null,
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1108700",
+        "netProfit": "167829",
+        "profitAfterFinancialItems": "167829",
+        "totalAssets": "2395598",
+        "equity": "1169794"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1060600",
+        "netProfit": "34691",
+        "profitAfterFinancialItems": "34691",
+        "totalAssets": "2140482",
+        "equity": "1001965"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1121714",
+        "netProfit": "-246230",
+        "profitAfterFinancialItems": "-246230",
+        "totalAssets": "1744418",
+        "equity": "967274"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1712844",
+        "netProfit": "370312",
+        "profitAfterFinancialItems": "409903",
+        "totalAssets": "2401085",
+        "equity": "1213504"
+      },
+      {
+        "periodStart": "2020-01-01",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "1368238",
+        "netProfit": "329082",
+        "profitAfterFinancialItems": "390720",
+        "totalAssets": "2314880",
+        "equity": "843192"
+      },
+      {
+        "periodStart": "2019-01-01",
+        "periodEnd": "2019-12-31",
+        "netRevenue": "708576",
+        "netProfit": "79394",
+        "profitAfterFinancialItems": "79394",
+        "totalAssets": "1638527",
+        "equity": "514110"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0708670713",
+      "phoneUrl": "tel:+46708670713",
+      "website": "https://pthemma.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://pthemma.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://pthemma.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5592652563": {
+    "orgnr": "5592652563",
+    "name": "Annell Berger Consulting Group AB",
+    "source": "SCB",
+    "address": "REGEMENTSGATAN 41",
+    "coAddress": "",
+    "postalCode": "46232",
+    "city": "VÄNERSBORG",
+    "sni": "70200",
+    "industryName": "Konsultverksamhet avseende företags organisation",
+    "registrationDate": "2020-07-30",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "710302",
+        "netProfit": "307059",
+        "profitAfterFinancialItems": "307059",
+        "totalAssets": "849187",
+        "equity": "289144"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "514691",
+        "netProfit": "-275182",
+        "profitAfterFinancialItems": "-275182",
+        "totalAssets": "370537",
+        "equity": "-17915"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1363113",
+        "netProfit": "-230695",
+        "profitAfterFinancialItems": "-230695",
+        "totalAssets": "215325",
+        "equity": "-42733"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "755864",
+        "netProfit": "146699",
+        "profitAfterFinancialItems": "211836",
+        "totalAssets": "481339",
+        "equity": "187962"
+      },
+      {
+        "periodStart": "2020-07-30",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "255312",
+        "netProfit": "16263",
+        "profitAfterFinancialItems": "43496",
+        "totalAssets": "124821",
+        "equity": "41263"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+46521207560",
+      "phoneUrl": "tel:+46521207560",
+      "website": "https://www.annellbergerconsultinggroup.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.annellbergerconsultinggroup.se/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-14",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.annellbergerconsultinggroup.se/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5568569940": {
+    "orgnr": "5568569940",
+    "name": "Altunlar AB",
+    "source": "SCB",
+    "address": "VÄRDSHUSVÄGEN 1",
+    "coAddress": "",
+    "postalCode": "91932",
+    "city": "ÅSELE",
+    "sni": "55101",
+    "industryName": "Hotellverksamhet med restaurangrörelse",
+    "registrationDate": "2011-06-22",
+    "employeesStatus": "missing",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2024-08-31",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "3563142",
+        "netProfit": "205307",
+        "profitAfterFinancialItems": "258247",
+        "totalAssets": "392155",
+        "equity": "-75070"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "3718474",
+        "netProfit": "141523",
+        "profitAfterFinancialItems": "178240",
+        "totalAssets": "293543",
+        "equity": "17390"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "3129755",
+        "netProfit": "141269",
+        "profitAfterFinancialItems": "181114",
+        "totalAssets": "459748",
+        "equity": "193367"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0722178913",
+      "phoneUrl": "tel:+46722178913",
+      "website": "https://aselewardshus.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://aselewardshus.com/",
+          "name": "Officiell företagswebb",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://aselewardshus.com/integritetspolicy",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-05",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5566983309": {
+    "orgnr": "5566983309",
+    "name": "ALEGA Software AB",
+    "source": "SCB",
+    "address": "VASAGATAN 4",
+    "coAddress": "",
+    "postalCode": "53232",
+    "city": "SKARA",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2006-02-13",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva produktion och försäljning av dataprogram och läromedel. Förvaltning av värdepapper och fastigheter.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "166287",
+        "netProfit": "103061",
+        "profitAfterFinancialItems": "103061",
+        "totalAssets": "19339847",
+        "equity": "19028018"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "645229",
+        "netProfit": "631588",
+        "profitAfterFinancialItems": "729456",
+        "totalAssets": "20602281",
+        "equity": "19982324"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "465925",
+        "netProfit": "-438394",
+        "profitAfterFinancialItems": "-438396",
+        "totalAssets": "20173009",
+        "equity": "19930737"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "495162",
+        "netProfit": "-280650",
+        "profitAfterFinancialItems": "-247252",
+        "totalAssets": "21352812",
+        "equity": "21069131"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "2955803",
+        "netProfit": "8553063",
+        "profitAfterFinancialItems": "8778962",
+        "totalAssets": "22899442",
+        "equity": "21809781"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0511780600",
+      "phoneUrl": "tel:+46511780600",
+      "website": "https://alegasoftware.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://alegasoftware.se/sv/anvandarvillkor/",
+          "name": "Företagets officiella webbplats",
+          "checkedAt": "2026-12-13",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://alegasoftware.se/sv/anvandarvillkor/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-04",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
