@@ -12337,5 +12337,905 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5567646442": {
+    "orgnr": "5567646442",
+    "name": "Prima Salto AB",
+    "source": "SCB",
+    "address": "HERRHAGSGATAN 1 C",
+    "coAddress": "",
+    "postalCode": "65218",
+    "city": "KARLSTAD",
+    "sni": "46420",
+    "industryName": "Partihandel med kläder och skodon",
+    "registrationDate": "2008-08-28",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolagets verksamhet ska vara att bedriva handel med sportartiklar, textilier, kläder, skor, presentartiklar, kuriosa, äga och förvalta samt uthyrning av fastigheter, konsulttjänster inom redovisning och ekonomi, handel med värdepapper och idka därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "3285217",
+        "netProfit": "160202",
+        "profitAfterFinancialItems": "119904",
+        "totalAssets": "1006199",
+        "equity": "657833"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "3334307",
+        "netProfit": "11089",
+        "profitAfterFinancialItems": "-35030",
+        "totalAssets": "926381",
+        "equity": "647632"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "3434390",
+        "netProfit": "22173",
+        "profitAfterFinancialItems": "-15435",
+        "totalAssets": "897873",
+        "equity": "636542"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0761160707",
+      "phoneUrl": "tel:+46761160707",
+      "website": "https://primasalto.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://primasalto.se/om-oss",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://primasalto.se/om-oss",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567626253": {
+    "orgnr": "5567626253",
+    "name": "Revisorerna i Varberg AB",
+    "source": "SCB",
+    "address": "BIRGER SVENSSONS VÄG 28 D",
+    "coAddress": "",
+    "postalCode": "43240",
+    "city": "VARBERG",
+    "sni": "69201",
+    "industryName": "Redovisning och bokföring; skatterådgivning",
+    "registrationDate": "2008-07-21",
+    "employeesStatus": "available",
+    "businessDescription": "Bolaget skall bedriva redovisnings- och revisionsbyrå och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "1912238",
+        "netProfit": "17961",
+        "profitAfterFinancialItems": "22806",
+        "totalAssets": "1070486",
+        "equity": "333088"
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "2318980",
+        "netProfit": "9748",
+        "profitAfterFinancialItems": "14104",
+        "totalAssets": "1017179",
+        "equity": "315127"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "2921092",
+        "netProfit": "15730",
+        "profitAfterFinancialItems": "16093",
+        "totalAssets": "1070013",
+        "equity": "305379"
+      },
+      {
+        "periodStart": "2021-10-01",
+        "periodEnd": "2022-09-30",
+        "netRevenue": "2673848",
+        "netProfit": "17303",
+        "profitAfterFinancialItems": "25720",
+        "totalAssets": "1139172",
+        "equity": "289649"
+      },
+      {
+        "periodStart": "2020-10-01",
+        "periodEnd": "2021-09-30",
+        "netRevenue": "2819002",
+        "netProfit": "15382",
+        "profitAfterFinancialItems": "22989",
+        "totalAssets": "973668",
+        "equity": "272346"
+      }
+    ],
+    "contactInfo": {
+      "phone": "034086850",
+      "phoneUrl": "tel:+4634086850",
+      "website": "https://revisorerna.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://revisorerna.se/integritetspolicy/",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://revisorerna.se/integritetspolicy/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567621429": {
+    "orgnr": "5567621429",
+    "name": "Speare Sweden AB",
+    "source": "SCB",
+    "address": "BASTEBERGSVÄGEN 6",
+    "coAddress": "",
+    "postalCode": "42166",
+    "city": "VÄSTRA FRÖLUNDA",
+    "sni": "86930",
+    "industryName": "Psykologi- och psykoterapiverksamhet, utom läkare",
+    "registrationDate": "2008-07-10",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2022-01-01",
+      "periodEnd": "2022-12-31",
+      "count": "2",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "5191197",
+        "netProfit": "173550",
+        "profitAfterFinancialItems": "173550",
+        "totalAssets": "2380340",
+        "equity": "616301"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "3066023",
+        "netProfit": "-337660",
+        "profitAfterFinancialItems": "-337660",
+        "totalAssets": "1566656",
+        "equity": "442751"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0103354615",
+      "phoneUrl": "tel:+46103354615",
+      "website": "https://www.speare.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.speare.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.speare.se/kontakt",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567570618": {
+    "orgnr": "5567570618",
+    "name": "Marknadsmedia Holding Uppsala AB",
+    "source": "SCB",
+    "address": "STÅLGATAN 20",
+    "coAddress": "",
+    "postalCode": "75450",
+    "city": "UPPSALA",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2008-04-25",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva handel och förvaltning av aktier och fastigheter, produktion och rådgivning inom digital media samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-07-01",
+      "periodEnd": "2025-06-30",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-07-01",
+        "periodEnd": "2025-06-30",
+        "netRevenue": "73207",
+        "netProfit": "796012",
+        "profitAfterFinancialItems": "569812",
+        "totalAssets": "6728428",
+        "equity": "2175690"
+      },
+      {
+        "periodStart": "2023-07-01",
+        "periodEnd": "2024-06-30",
+        "netRevenue": "554998",
+        "netProfit": "-3433406",
+        "profitAfterFinancialItems": "-3653406",
+        "totalAssets": "8958015",
+        "equity": "4379678"
+      },
+      {
+        "periodStart": "2022-07-01",
+        "periodEnd": "2023-06-30",
+        "netRevenue": "519998",
+        "netProfit": "-283209",
+        "profitAfterFinancialItems": "-283209",
+        "totalAssets": "14504798",
+        "equity": "7813084"
+      },
+      {
+        "periodStart": "2021-07-01",
+        "periodEnd": "2022-06-30",
+        "netRevenue": "689579",
+        "netProfit": "-430598",
+        "profitAfterFinancialItems": "-430598",
+        "totalAssets": "12961024",
+        "equity": "8096292"
+      },
+      {
+        "periodStart": "2020-07-01",
+        "periodEnd": "2021-06-30",
+        "netRevenue": "589251",
+        "netProfit": "69868",
+        "profitAfterFinancialItems": "69868",
+        "totalAssets": "13421491",
+        "equity": "8526890"
+      },
+      {
+        "periodStart": "2019-07-01",
+        "periodEnd": "2020-06-30",
+        "netRevenue": "1442118",
+        "netProfit": "5302531",
+        "profitAfterFinancialItems": "5302531",
+        "totalAssets": "14895250",
+        "equity": "8457022"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0187507909",
+      "phoneUrl": "tel:+46187507909",
+      "website": "https://bokslutsappen.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://bokslutsappen.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://bokslutsappen.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567556500": {
+    "orgnr": "5567556500",
+    "name": "Ringöns Tryckeri AB",
+    "source": "SCB",
+    "address": "TACKJÄRNSGATAN 5",
+    "coAddress": "",
+    "postalCode": "41707",
+    "city": "GÖTEBORG",
+    "sni": "18122",
+    "industryName": "Tryckning av böcker och övriga trycksaker",
+    "registrationDate": "2008-04-09",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2023-09-01",
+      "periodEnd": "2024-08-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "7654284",
+        "netProfit": "107442",
+        "profitAfterFinancialItems": "98420",
+        "totalAssets": "2737153",
+        "equity": "1067969"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "8052181",
+        "netProfit": "393593",
+        "profitAfterFinancialItems": "705491",
+        "totalAssets": "2058593",
+        "equity": "960526"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "5726682",
+        "netProfit": "115844",
+        "profitAfterFinancialItems": "150175",
+        "totalAssets": "1717775",
+        "equity": "566933"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "4701707",
+        "netProfit": "160165",
+        "profitAfterFinancialItems": "193174",
+        "totalAssets": "2076923",
+        "equity": "451089"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0317070890",
+      "phoneUrl": "tel:+46317070890",
+      "website": "https://www.ringonstryckeri.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.ringonstryckeri.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.ringonstryckeri.se/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567539688": {
+    "orgnr": "5567539688",
+    "name": "JTR Lining AB",
+    "source": "SCB",
+    "address": "INDUSTRIVÄGEN 5",
+    "coAddress": "",
+    "postalCode": "91932",
+    "city": "ÅSELE",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "2008-03-14",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "3",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "11330807",
+        "netProfit": "2527098",
+        "profitAfterFinancialItems": null,
+        "totalAssets": "11787869",
+        "equity": "3457541"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "12261410",
+        "netProfit": "69110",
+        "profitAfterFinancialItems": "816791",
+        "totalAssets": "10350355",
+        "equity": "930443"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "9546070",
+        "netProfit": "9010",
+        "profitAfterFinancialItems": "-1096878",
+        "totalAssets": "12006448",
+        "equity": "861333"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "23400619",
+        "netProfit": "287213",
+        "profitAfterFinancialItems": "4386504",
+        "totalAssets": "15231498",
+        "equity": "852323"
+      }
+    ],
+    "contactInfo": {
+      "phone": "094121044",
+      "phoneUrl": "tel:+4694121044",
+      "website": "https://jtrlining.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://jtrlining.com/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://jtrlining.com/kontakt/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567464069": {
+    "orgnr": "5567464069",
+    "name": "Designlampor Sverige AB",
+    "source": "SCB",
+    "address": "KÄLLGATAN 10 F",
+    "coAddress": "",
+    "postalCode": "55453",
+    "city": "JÖNKÖPING",
+    "sni": "47552",
+    "industryName": "Detaljhandel med belysningsartiklar, bordsartiklar och hushållsartiklar utom möbler",
+    "registrationDate": "2007-12-13",
+    "employeesStatus": "available",
+    "businessDescription": "Handel med inredningsvaror såsom belysning, möbler och utsmyckning.",
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "0.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "17775",
+        "netProfit": "-14836",
+        "profitAfterFinancialItems": "-14836",
+        "totalAssets": "54259",
+        "equity": "36646"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "7353",
+        "netProfit": "-14435",
+        "profitAfterFinancialItems": "-14435",
+        "totalAssets": "66252",
+        "equity": "51483"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "31428",
+        "netProfit": "4535",
+        "profitAfterFinancialItems": "5977",
+        "totalAssets": "84353",
+        "equity": "65917"
+      },
+      {
+        "periodStart": "2021-09-01",
+        "periodEnd": "2022-08-31",
+        "netRevenue": "84513",
+        "netProfit": "3878",
+        "profitAfterFinancialItems": "5291",
+        "totalAssets": "168209",
+        "equity": "131382"
+      },
+      {
+        "periodStart": "2020-09-01",
+        "periodEnd": "2021-08-31",
+        "netRevenue": "66407",
+        "netProfit": "6093",
+        "profitAfterFinancialItems": "7751",
+        "totalAssets": "172304",
+        "equity": "147504"
+      },
+      {
+        "periodStart": "2019-09-01",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "100581",
+        "netProfit": "33231",
+        "profitAfterFinancialItems": "42276",
+        "totalAssets": "177886",
+        "equity": "141411"
+      },
+      {
+        "periodStart": "2018-09-01",
+        "periodEnd": "2019-08-31",
+        "netRevenue": "161458",
+        "netProfit": "3932",
+        "profitAfterFinancialItems": "5040",
+        "totalAssets": "160177",
+        "equity": "108180"
+      }
+    ],
+    "contactInfo": {
+      "phone": "036169152",
+      "phoneUrl": "tel:+4636169152",
+      "website": "https://www.designlampor.lampor.nu/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://www.designlampor.lampor.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://www.designlampor.lampor.nu/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567414973": {
+    "orgnr": "5567414973",
+    "name": "KZ Service & Städ AB",
+    "source": "SCB",
+    "address": "NORDALAVÄGEN 44",
+    "coAddress": "",
+    "postalCode": "30259",
+    "city": "HALMSTAD",
+    "sni": "81210",
+    "industryName": "Lokalvård",
+    "registrationDate": "2007-11-01",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget ska bedriva lokalvård, hushållsnära tjänster, handel samt konsultverksamhet inom ovanstående områden, fastighetsförvaltning, handel med värdepapper jämte därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-05-01",
+      "periodEnd": "2025-04-30",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-05-01",
+        "periodEnd": "2025-04-30",
+        "netRevenue": "926390",
+        "netProfit": "-24347",
+        "profitAfterFinancialItems": "-24347",
+        "totalAssets": "202948",
+        "equity": "109102"
+      },
+      {
+        "periodStart": "2023-05-01",
+        "periodEnd": "2024-04-30",
+        "netRevenue": "914551",
+        "netProfit": "-111612",
+        "profitAfterFinancialItems": "-111612",
+        "totalAssets": "291359",
+        "equity": "133449"
+      },
+      {
+        "periodStart": "2022-05-01",
+        "periodEnd": "2023-04-30",
+        "netRevenue": "1399850",
+        "netProfit": "-87179",
+        "profitAfterFinancialItems": "-87179",
+        "totalAssets": "495858",
+        "equity": "245061"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0705851131",
+      "phoneUrl": "tel:+46705851131",
+      "website": "https://stadfirmahalmstad.com/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://stadfirmahalmstad.com/om-oss",
+          "name": "Företagets webbplats, verifierad mot SCB",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://stadfirmahalmstad.com/allmanna-villkor",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567375091": {
+    "orgnr": "5567375091",
+    "name": "Handelshuset i Kungälv AB",
+    "source": "SCB",
+    "address": "MASKINGATAN 5",
+    "coAddress": "",
+    "postalCode": "44240",
+    "city": "KUNGÄLV",
+    "sni": "46499",
+    "industryName": "Partihandel med övriga hushållsvaror",
+    "registrationDate": "2007-09-12",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2024-09-01",
+      "periodEnd": "2025-08-31",
+      "count": "4",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-09-01",
+        "periodEnd": "2025-08-31",
+        "netRevenue": "23709393",
+        "netProfit": "1869737",
+        "profitAfterFinancialItems": "2197839",
+        "totalAssets": "18556669",
+        "equity": "14679357"
+      },
+      {
+        "periodStart": "2023-09-01",
+        "periodEnd": "2024-08-31",
+        "netRevenue": "18385742",
+        "netProfit": "706085",
+        "profitAfterFinancialItems": "956085",
+        "totalAssets": "21106797",
+        "equity": "12809621"
+      },
+      {
+        "periodStart": "2022-09-01",
+        "periodEnd": "2023-08-31",
+        "netRevenue": "10840400",
+        "netProfit": "-1447660",
+        "profitAfterFinancialItems": "-1446055",
+        "totalAssets": "25380395",
+        "equity": "12103536"
+      }
+    ],
+    "contactInfo": {
+      "phone": "030380881",
+      "phoneUrl": "tel:+4630380881",
+      "website": "https://m-spa.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://m-spa.se/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://m-spa.se/produkt/dragkedjelock-och-sidolader-camaro-p-ca069/",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
+  },
+  "5567311906": {
+    "orgnr": "5567311906",
+    "name": "Proffsväskor i Årjäng AB",
+    "source": "SCB",
+    "address": "INDUSTRIGATAN 6 A",
+    "coAddress": "",
+    "postalCode": "67231",
+    "city": "ÅRJÄNG",
+    "sni": "46499",
+    "industryName": "Partihandel med övriga hushållsvaror",
+    "registrationDate": "2007-06-04",
+    "employeesStatus": "missing",
+    "businessDescription": "Bolaget skall bedriva handel, import och export, via internet av varor inom förpackning- och logistiksektorn, såsom väskor, transportlådor och skuminredningar, uthyrning av personal samt därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2024-10-01",
+      "periodEnd": "2025-09-30",
+      "count": null,
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2024-10-01",
+        "periodEnd": "2025-09-30",
+        "netRevenue": "375108",
+        "netProfit": "45522",
+        "profitAfterFinancialItems": "45522",
+        "totalAssets": "105386",
+        "equity": "7279"
+      },
+      {
+        "periodStart": "2023-10-01",
+        "periodEnd": "2024-09-30",
+        "netRevenue": "54110",
+        "netProfit": "6754",
+        "profitAfterFinancialItems": "6754",
+        "totalAssets": "31985",
+        "equity": "-38243"
+      },
+      {
+        "periodStart": "2022-10-01",
+        "periodEnd": "2023-09-30",
+        "netRevenue": "-1",
+        "netProfit": "-31667",
+        "profitAfterFinancialItems": "-31667",
+        "totalAssets": "2562",
+        "equity": "-44997"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0101828510",
+      "phoneUrl": "tel:+46101828510",
+      "website": "https://proffsvaskor.se/",
+      "status": "available",
+      "postalAddress": "",
+      "visitingAddress": "",
+      "deliveryAddress": "",
+      "sources": [
+        {
+          "url": "https://proffsvaskor.se/pages/kontakta",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://proffsvaskor.se/pages/kontakta",
+          "name": "Egen webbplats, verifierad mot myndighetsregister",
+          "checkedAt": "2026-12-10",
+          "fields": [
+            "website"
+          ]
+        }
+      ]
+    },
+    "parentCompany": null,
+    "subsidiaries": [],
+    "beneficialOwnership": {
+      "status": "not_loaded"
+    }
   }
 }
