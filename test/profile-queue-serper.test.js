@@ -10,6 +10,7 @@ const { SAVE, SELECT_PUBLISHED } = require('../lib/profile-queue-sql');
 const row = {
   orgnr: '5560160680',
   name: 'Exempelbolaget AB',
+  city: 'Västerås',
   website_url: null,
   phone: null,
   phone_marketing_block_type: 1,
@@ -25,7 +26,7 @@ test('Serper queries Swedish results and filters duplicate and directory domains
     assert.equal(request.redirect, 'error');
     assert.equal(request.headers['X-API-KEY'], 'test-key');
     assert.deepEqual(JSON.parse(request.body), {
-      q: '"Exempelbolaget AB" ("556016-0680" OR "5560160680")',
+      q: '"Exempelbolaget AB" ("556016-0680" OR "5560160680" OR "Västerås")',
       gl: 'se', hl: 'sv', num: 6,
     });
     return Response.json({ organic: [
@@ -48,6 +49,13 @@ test('Serper only supplies candidates and requires first-party verification', as
   const rejected = await resolveWithDiscovery(row, new Map(), async () =>
     ({ ...verified, orgnr: '5567037485' }), async () => [website]);
   assert.equal(rejected, null);
+});
+
+test('a search result for a subpage can be verified on the same host homepage', async () => {
+  const found = await resolveWithDiscovery(row, new Map(), candidate =>
+    resolveKnown(candidate, async url => url === website ? html : ''),
+  async () => [website + 'om-oss']);
+  assert.equal(evidence(row, found).source, website);
 });
 
 test('verified existing discoveries bypass Serper and provider failures are retryable', async () => {

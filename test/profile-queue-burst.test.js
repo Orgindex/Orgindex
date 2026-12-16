@@ -5,6 +5,8 @@ const { before, test } = require('node:test');
 const { validOrg } = require('../lib/profile-queue-core');
 const { PROD, processStep, verifyPending } = require('../lib/profile-queue-service');
 const { SELECT_PUBLISHED, SAVE, RETRY } = require('../lib/profile-queue-sql');
+const SELECT_KNOWN = SELECT_PUBLISHED.replace('WHERE ct.phone_marketing_block_type=1',
+ "WHERE ct.website_url LIKE 'https://%' AND ct.phone_marketing_block_type=1");
 
 const ids = Array.from({ length: 900 }, (_, i) => String(5568000000 + i)).filter(validOrg);
 const manifestPath = path.join(__dirname, '../lib/profile-queue-published.json');
@@ -22,26 +24,32 @@ function clientFor({ failAt } = {}) {
  let pendingState;
  let selectionCount = 0;
  let pendingSaves = [];
+ let pendingRetries = [];
  const saved = [];
+ const retries = new Set();
  const commits = [];
  const client = {
   async query(sql, params) {
    if (sql === 'BEGIN') {
     pendingState = state;
     pendingSaves = [];
+    pendingRetries = [];
    } else if (sql === 'COMMIT') {
     state = pendingState;
     saved.push(...pendingSaves);
+    pendingRetries.forEach(orgnr => retries.add(orgnr));
     if (state.receipt) commits.push(state);
    } else if (sql === 'ROLLBACK') {
     pendingSaves = [];
+    pendingRetries = [];
    } else if (sql.includes('pg_try_advisory_xact_lock')) {
     return { rows: [{ locked: true }] };
    } else if (sql.startsWith('SELECT * FROM orgindex_profile_queue_state')) {
     return { rows: [state] };
-   } else if (sql === SELECT_PUBLISHED) {
+   } else if (sql === SELECT_PUBLISHED || sql === SELECT_KNOWN) {
     if (++selectionCount === failAt) throw new Error('test connection loss');
-    return { rows: params[0].slice(0, params[2]).map(orgnr => ({ orgnr,
+    return { rows: params[0].filter(orgnr => !saved.includes(orgnr) && !retries.has(orgnr))
+     .slice(0, params[2]).map(orgnr => ({ orgnr,
      website_url: website, phone: null, phone_origin: null, phone_marketing_block_type: 1,
     })) };
    } else if (sql === SAVE) {
@@ -52,7 +60,9 @@ function clientFor({ failAt } = {}) {
     const [, cursor, last_step, enabled, delay, receipt] = params;
     pendingState = { cursor, last_step, enabled, delay, receipt: JSON.parse(receipt) };
     return { rows: [pendingState] };
-   } else if (sql !== RETRY) {
+   } else if (sql === RETRY) {
+    pendingRetries.push(params[0]);
+   } else {
     assert.fail(`Unexpected SQL: ${sql}`);
    }
    return { rows: [] };
@@ -81,7 +91,7 @@ test('one message processes five ordered groups and advances its step once', asy
  const run = await processStep(db.client, PROD, message, verifierRun.resolve);
  assert.deepEqual(db.saved, ids.slice(0, 60));
  assert.deepEqual(db.commits.map(state => state.last_step), [40, 40, 40, 40, 41]);
- assert.equal(run.state.delay, 300);
+ assert.equal(run.state.delay, PROD.delay);
  assert.equal(run.receipt.groups, 5);
  assert.equal(run.receipt.scanned, 60);
  assert.equal(run.receipt.saved, 60);
@@ -104,14 +114,14 @@ test('a retried message resumes committed groups without repeating writes', asyn
  assert.equal(run.state.last_step, 41);
 });
 
-test('source errors stop the burst while the next ordinary run stays scheduled', async () => {
+test('individual site errors are retried while the other groups keep moving', async () => {
  const db = clientFor();
  const run = await processStep(db.client, PROD, message, async () => { throw new Error('timeout'); });
- assert.equal(run.receipt.groups, 1);
- assert.equal(run.receipt.retry, 12);
+ assert.equal(run.receipt.groups, 5);
+ assert.equal(run.receipt.retry, 60);
  assert.equal(run.receipt.saved, 0);
  assert.equal(run.state.last_step, 41);
- assert.equal(run.state.delay, 300);
+ assert.equal(run.state.delay, PROD.delay);
 });
 
 test('public verification can check a full production group', async () => {
