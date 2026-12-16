@@ -20,6 +20,16 @@ const client={async query(sql,v){
 }};
 async function step(step){return (await processStep(client,PROD,{job:PROD.job,step},async row=>{if(row.orgnr===ids[70])throw Error('timeout');return null})).receipt}
 (async()=>{
-let a=await step(1);assert.equal(a.scanned,60);assert.equal(a.errors.site_timeout,1);assert.equal(a.knownPosition.cursor,ids[81]);assert.equal(a.cursor,ids[49]);assert.equal(delay,30);assert.equal(await step(1),null);
-fail=true;let b=await step(2);assert.equal(b.errors.discovery_http_429,12);assert.equal(b.saved,0);assert.equal(b.groups,2);assert.equal(delay,300);assert.equal(nextMessage(PROD,state).options.delaySeconds,300);assert.equal(b.knownPosition.cursor,ids[93]);assert.equal(b.cursor,ids[61]);console.log('PASS');
+let a=await step(1);assert.equal(a.scanned,60);assert.equal(a.errors.site_timeout,1);assert.equal(a.knownPosition.cursor,ids[81]);assert.equal(a.cursor,ids[49]);assert.equal(delay,PROD.delay);assert.equal(await step(1),null);
+fail=true;
+let b=await step(2);
+assert.equal(b.errors.discovery_http_429,12);
+assert.equal(b.saved,0);
+assert.equal(b.groups,5);
+assert.equal(b.knownScanned,48);
+assert.equal(delay,300);
+assert.equal(nextMessage(PROD,state).options.delaySeconds,300);
+assert.equal(b.knownPosition.cursor,ids[129]);
+assert.equal(b.cursor,ids[61]);
+console.log('PASS');
 })();
