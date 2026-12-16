@@ -58,7 +58,7 @@ test('verified existing discoveries bypass Serper and provider failures are retr
     'test-key'), /serper_http_429/);
 });
 
-test('the production queue saves verified Serper evidence and records search counts', async t => {
+test('the production queue uses Serper during a Wikidata outage without delaying its next step', async t => {
   const previous = process.env.SERPER_API_KEY;
   process.env.SERPER_API_KEY = 'test-key';
   t.after(() => {
@@ -68,7 +68,7 @@ test('the production queue saves verified Serper evidence and records search cou
   t.mock.method(fs, 'readFile', async () => JSON.stringify([row.orgnr]));
   t.mock.method(globalThis, 'fetch', async url => {
     if (url.startsWith('https://query.wikidata.org/')) {
-      return Response.json({ results: { bindings: [] } });
+      return new Response(null, { status: 502 });
     }
     assert.equal(url, 'https://google.serper.dev/search');
     return Response.json({ organic: [{ link: website }] });
@@ -86,7 +86,7 @@ test('the production queue saves verified Serper evidence and records search cou
         return { rowCount: 1 };
       }
       if (sql.startsWith('UPDATE orgindex_profile_queue_state SET cursor=')) {
-        return { rows: [{ receipt: JSON.parse(params[5]) }] };
+        return { rows: [{ delay: params[4], receipt: JSON.parse(params[5]) }] };
       }
       assert.fail('Unexpected query');
     },
@@ -99,4 +99,7 @@ test('the production queue saves verified Serper evidence and records search cou
   assert.equal(run.receipt.serperSearches, 1);
   assert.equal(run.receipt.serperCandidates, 1);
   assert.equal(run.receipt.saved, 1);
+  assert.equal(run.receipt.errors.wikidata_http_502, 1);
+  assert.equal(run.receipt.discoveryFailed, false);
+  assert.equal(run.state.delay, PROD.delay);
 });
