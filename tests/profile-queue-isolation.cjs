@@ -20,7 +20,7 @@ const client={async query(sql,v){
 }};
 async function step(step){return (await processStep(client,PROD,{job:PROD.job,step},async row=>{if(row.orgnr===ids[70])throw Error('timeout');return null})).receipt}
 (async()=>{
-let a=await step(1);assert.equal(a.scanned,60);assert.equal(a.errors.site_timeout,1);assert.equal(a.knownPosition.cursor,ids[81]);assert.equal(a.cursor,ids[49]);assert.equal(delay,30);assert.equal(await step(1),null);
+let a=await step(1);assert.equal(a.scanned,60);assert.equal(a.errors.site_timeout,1);assert.equal(a.knownPosition.cursor,ids[81]);assert.equal(a.cursor,ids[49]);assert.equal(delay,PROD.delay);assert.equal(await step(1),null);
 fail=true;
 let b=await step(2);
 assert.equal(b.errors.discovery_http_429,12);

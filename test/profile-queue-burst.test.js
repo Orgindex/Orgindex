@@ -19,7 +19,7 @@ before(t => {
   ? Promise.resolve(JSON.stringify(ids)) : readFile(filename, ...options));
 });
 
-function clientFor({ failAt } = {}) {
+function clientFor({ failAt, noKnownSites } = {}) {
  let state = { cursor: '0000000000', enabled: true, last_step: 40, receipt: null };
  let pendingState;
  let selectionCount = 0;
@@ -48,6 +48,7 @@ function clientFor({ failAt } = {}) {
     return { rows: [state] };
    } else if (sql === SELECT_PUBLISHED || sql === SELECT_KNOWN) {
     if (++selectionCount === failAt) throw new Error('test connection loss');
+    if (sql === SELECT_KNOWN && noKnownSites) return { rows: [] };
     return { rows: params[0].filter(orgnr => !saved.includes(orgnr) && !retries.has(orgnr))
      .slice(0, params[2]).map(orgnr => ({ orgnr,
      website_url: website, phone: null, phone_origin: null, phone_marketing_block_type: 1,
@@ -112,6 +113,16 @@ test('a retried message resumes committed groups without repeating writes', asyn
  assert.deepEqual(db.saved, ids.slice(0, 60));
  assert.equal(run.receipt.saved, 60);
  assert.equal(run.state.last_step, 41);
+});
+
+test('an empty known-site scan preserves all five candidate groups', async () => {
+ const db = clientFor({ noKnownSites: true });
+ const run = await processStep(db.client, PROD, message, verifier().resolve);
+ assert.equal(run.receipt.groups, 6);
+ assert.equal(run.receipt.knownScanned, 0);
+ assert.equal(run.receipt.scanned, 60);
+ assert.equal(run.receipt.saved, 60);
+ assert.equal(run.state.delay, 15);
 });
 
 test('individual site errors are retried while the other groups keep moving', async () => {
