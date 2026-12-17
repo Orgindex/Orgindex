@@ -9,6 +9,8 @@ const { industries } = require('../data/sni-2025.json');
 const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-links');
 const { validateRelatedRoutes } = require('../api/company-seo-extra');
 const baseProfiles = require('../lib/base-profile-seo');
+const verifiedBatch = require('../lib/verified-profile-batch.cjs');
+const verifiedLinks = require('../lib/published-profile-pilot-links.cjs');
 const { writePublishedIds } = require('../lib/profile-queue-published');
 
 const root = path.join(__dirname, '..');
@@ -163,6 +165,7 @@ async function main() {
  const pages = await copySite(root, output);
  const routes = await readPublishedRoutes(root, pages);
  validateRelatedRoutes(routes);
+ verifiedLinks.validatePublished(routes);
  if (!process.env.DATABASE_URL) {
   if (requireSnapshot) throw new Error('Production related-company snapshot requires DATABASE_URL');
   console.warn('Related companies: DATABASE_URL not configured; previewing base pages only.');
@@ -190,6 +193,7 @@ async function main() {
  } finally {
   await client.end().catch(() => {});
  }
+ verifiedBatch.requireMembership(routes, baseIds);
  const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
  await writePublishedIds([...routes.keys(), ...baseIds]);
  console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
@@ -197,6 +201,8 @@ async function main() {
  if (requireSnapshot && stats.enriched < minProductionEnriched) {
   throw new Error(`Related-company coverage below release floor: ${stats.enriched} < ${minProductionEnriched}`);
  }
+ const fullLegacy = await verifiedBatch.writeLegacy(output);
+ console.log('Verified full legacy profiles in this presentation batch: ' + fullLegacy);
  console.log('Related companies snapshot ' + JSON.stringify(stats));
 }
 
@@ -205,3 +211,4 @@ if (require.main === module) main().catch(error => {
  process.exitCode = 1;
 });
 module.exports = { buildGroups, copySite, enrichSeoPage, groupSql, readSnapshot, writeSnapshot };
+
