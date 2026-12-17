@@ -77,3 +77,23 @@ test('Implefy keeps all six paired reporting years',()=>{
   assert.ok(ready.page('5568531155').includes(y+'-12-31'));
  }
 });
+
+test('directory URLs cannot be presented as company websites even with an official label',()=>{
+ const [id,row]=Object.entries(rows)[0];
+ for(const domain of ['www.näringslivsregistret.se','xn--nringslivsregistret-gwb.se','sub.xn--nringslivsregistret-gwb.se.']){
+   const copy=structuredClone(row),c=copy.profile.contactInfo;
+   c.website='https://'+domain+'/foretag/'+id+'/';
+   c.sources=[{url:c.website,name:'Företagets officiella webbplats',fields:['phone','website'],checkedAt:'2026-12-17'}];
+   assert.throws(()=>batch.assertBatch({version:'2026-12-17.1',rows:{[id]:copy}}),/Directory is not an official company website/);
+ }
+});
+
+test('verified replacement keeps its route; unresolved candidates remain untouched',()=>{
+ const id='5565458907',row=rows[id];
+ assert.match(batch.page(row.route),/href="https:\/\/internetvikings\.com\/"/);
+ assert.match(batch.page(row.route),/href="tel:\+4684414499"/);
+ for(const id of ['5565418653','5565426698','5563063139']){
+   assert.equal(batch.page('/bolag/foretag/'+id),null);
+   assert.equal(batch.page('/bolag/'+id),null);
+ }
+});
