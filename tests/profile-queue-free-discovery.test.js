@@ -61,6 +61,15 @@ test('a successful root response may prove the identity with a Swedish VAT numbe
  assert.equal(result.source,homepage);
 });
 
+test('a linked about page can supply the organisation number',async()=>{
+ const result=await resolveFreeWebsite(company,async url=>{
+  if(url===homepage)return '<nav><a href="/om-oss">Om oss</a></nav>';
+  assert.equal(url,homepage+'om-oss');
+  return '<p>Org.nr 556920-6310</p>';
+ });
+ assert.equal(result.source,homepage+'om-oss');
+});
+
 test('Serper credit errors retain their own classification',async()=>{
  await assert.rejects(searchSerper(company,async()=>({
   ok:false,status:400,text:async()=>JSON.stringify({message:'Not enough credits'})
