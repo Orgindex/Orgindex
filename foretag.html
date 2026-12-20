@@ -64,6 +64,7 @@
   <div><dt>Telefon</dt><dd id="company-contact-phone"><span class="contact-missing">Uppgift saknas</span></dd></div>
   <div class="company-postal"><dt>Postadress</dt><dd id="postal-address">Postadress ännu inte tillgänglig.</dd></div>
   <div><dt>Hemsida</dt><dd id="company-contact-website"><span class="contact-missing">Uppgift saknas</span></dd></div>
+  <div id="company-registration" hidden><dt>Registrerat</dt><dd><time id="company-registration-date"></time></dd></div>
  </dl>
  <dl class="contact-links" id="company-contact-details" hidden></dl>
  <p class="contact-source" id="company-contact-source" hidden></p>
@@ -99,7 +100,6 @@
  <dl><div><dt class="label">Bransch</dt><dd id="industry-name">Uppgift saknas</dd></div>
  <div><dt class="label">Ort</dt><dd id="company-city">Uppgift saknas</dd></div>
  <div class="company-employees"><dt class="label">Antal anställda</dt><dd><span class="employee-value" id="company-employees" data-missing="true">Uppgift saknas</span><span class="employee-note" id="company-employees-note"></span></dd></div>
- <div id="company-registration" hidden><dt class="label">Registrerat</dt><dd id="company-registration-date"></dd></div>
  <div class="company-parent" id="company-parent" hidden><dt class="label">Del av</dt><dd><a id="parent-company-link"></a><span class="parent-company-note" id="parent-company-note"></span></dd></div>
  <div class="company-activity" id="company-activity" hidden><dt class="label">Verksamhet</dt><dd id="company-activity-text"></dd></div>
  </dl>
@@ -422,9 +422,13 @@ if (d.employeesStatus === 'unavailable') {
 if (periodStart && periodEnd) employeeNote.title = 'Räkenskapsperiod ' + periodStart + '–' + periodEnd;
 if (typeof d.registrationDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.registrationDate)) {
  const date = new Date(d.registrationDate + 'T00:00:00Z');
- document.getElementById('company-registration-date').textContent =
-  new Intl.DateTimeFormat('sv-SE', {dateStyle:'long',timeZone:'UTC'}).format(date);
- document.getElementById('company-registration').hidden = false;
+ if (Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === d.registrationDate) {
+  const registration = document.getElementById('company-registration-date');
+  registration.dateTime = d.registrationDate;
+  registration.textContent = d.registrationDate.slice(0, 4);
+  registration.title = new Intl.DateTimeFormat('sv-SE', {dateStyle:'long',timeZone:'UTC'}).format(date);
+  document.getElementById('company-registration').hidden = false;
+ }
 }
 
 
