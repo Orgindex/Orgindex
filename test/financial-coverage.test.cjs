@@ -27,8 +27,14 @@ class Node {
 }
 const collect=(node,tag)=>typeof node==='string'?[]:[...(node.tag===tag?[node]:[]),...node.children.flatMap(child=>collect(child,tag))];
 
-function hydrate(accounts) {
+function hydrate(accounts, serverHistory) {
  const ids=new Map();
+ if (serverHistory) {
+  const chart=new Node('financial-chart');
+  chart.append(serverHistory);
+  chart.querySelector=selector=>selector==='[data-company-account-history]' ? serverHistory : null;
+  ids.set('financial-chart',chart);
+ }
  const document={
   createElement:tag=>new Node(tag),
   createElementNS:(_,tag)=>new Node(tag),
@@ -71,4 +77,9 @@ test('no account history means no coverage claim',()=>{
  const {html}=render(template,path,{orgnr,name:'Exempel AB'});
  assert.ok(html.includes('id="financial-coverage" hidden></p>'));
  assert.ok(html.includes('Bokslutsuppgifter saknas ännu'));
+});
+test('the chart keeps the complete server-rendered account table when JavaScript runs',()=>{
+ const table=new Node('table');
+ const ids=hydrate([account('2025-12-31')],table);
+ assert.deepEqual(collect(ids.get('financial-chart'),'table'),[table]);
 });

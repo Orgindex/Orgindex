@@ -15,14 +15,14 @@ async function repositoryManifest() {
  const pages = new Set(Array.from(xml.matchAll(/<loc>https:\/\/www\.orgindex\.se\/bolag\/(\d{10})<\/loc>/g), m => m[1]));
  return readPublishedRoutes(root, pages);
 }
-function request(query, method='GET') {
+async function request(query, method='GET') {
  const result = { headers: {} };
  const response = {
   set statusCode(code) { result.code=code; },
   setHeader(key,value) { result.headers[key.toLowerCase()]=value; },
   end(body) { result.body=body; },
  };
- handler({method,query},response);
+ await handler({method,query},response);
  return result;
 }
 const route = (id, extra=false) => '/bolag/' + (extra ? 'foretag/' : '') + id;
@@ -117,7 +117,7 @@ test('Svensk Kylservice live peer example: one published extra SEO route and thr
 test('actual extra fixture (Lerum) HTML: 200, canonical, robots, full profile and crawlable peers', async () => {
  const routes=await repositoryManifest();
  const id='5569430720';
- const result=request({orgnr:id});
+ const result=await request({orgnr:id});
  assert.equal(result.code,200);
  assert.equal(result.headers['x-robots-tag'],undefined);
  assert.match(result.headers['cache-control'],/s-maxage=86400/);
@@ -129,9 +129,9 @@ test('actual extra fixture (Lerum) HTML: 200, canonical, robots, full profile an
  for(const href of hrefs(result.body).filter(x=>x.startsWith('/bolag/'))) assert.equal(routes.get(href.slice(-10)),href);
 });
 
-test('all three extra XML endpoints emit 30,000 canonical destinations and correct cache policy', () => {
+test('all three extra XML endpoints emit 30,000 canonical destinations and correct cache policy', async () => {
  for(const part of ['1','2','3']){
-  const result=request({part});
+  const result=await request({part});
   assert.equal(result.code,200);
   assert.match(result.headers['content-type'],/application\/xml/);
   assert.equal((result.body.match(/<loc>/g)||[]).length,30000);
@@ -141,13 +141,13 @@ test('all three extra XML endpoints emit 30,000 canonical destinations and corre
  }
 });
 
-test('missing company 404, invalid query 404 and HEAD no body', () => {
+test('missing company 404, invalid query 404 and HEAD no body', async () => {
  for(const query of [{orgnr:'5000000000'},{orgnr:'invalid'},{orgnr:'5569430720',part:'1'}]){
-  const result=request(query);assert.equal(result.code,404);
+  const result=await request(query);assert.equal(result.code,404);
   assert.equal(result.headers['x-robots-tag'],'noindex');
   assert.equal(result.headers['cache-control'],'no-store');
  }
- const head=request({orgnr:'5569430720'},'HEAD');
+ const head=await request({orgnr:'5569430720'},'HEAD');
  assert.equal(head.code,200);assert.equal(head.body,undefined);
 });
 
