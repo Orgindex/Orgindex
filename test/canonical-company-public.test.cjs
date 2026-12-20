@@ -1,0 +1,81 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {createRequire} = require('node:module');
+const {test} = require('node:test');
+const {runInNewContext} = require('node:vm');
+
+const component = path.join(__dirname, '../api/company-seo-extra.js');
+const requireFromRoute = createRequire(component);
+const source = fs.readFileSync(component, 'utf8');
+const baseId = '5560485053';
+const legacyId = '5594357955';
+const baseRoute = '/bolag/foretag/' + baseId;
+const legacyRoute = '/bolag/' + legacyId;
+const periodEnd = '2026-08-31';
+
+async function request(query, { available = true, method = 'GET' } = {}) {
+ const calls = [];
+ const company = {
+  orgnr:query.orgnr, name:'Test & Företag AB', city:'Luleå', address:'Testgatan 1',
+  postalCode:'97231', source:'SCB', registrationDate:'2016-03-04',
+  businessDescription:'Testar <mätinstrument>.', latestEmployees:{ count:'9' },
+  contactInfo:{ phone:'0920-123456', phoneUrl:'tel:+46920123456', website:'https://test.example/' },
+  annualAccounts:[{periodEnd, netRevenue:'1234', netProfit:'-23', totalAssets:'4000', equity:'0'}],
+ };
+ const module = {exports:{}};
+ runInNewContext(source, {
+  module, __dirname:path.dirname(component), Buffer, console:{error(){}},
+  require(name) {
+   if (name === './company') return {loadDatabaseCompany:async id => {
+    calls.push(id);
+    if (!available) throw Error('Simulated database error');
+    return company;
+   }};
+   if (name === '../lib/base-profile-seo') return {...requireFromRoute(name), lookup:async id =>
+    id === baseId ? {orgnr:id,name:company.name,city:company.city,sni:'43210',period_end:periodEnd,net_revenue:'1234'} : null,
+   };
+   return requireFromRoute(name);
+  },
+ }, {filename:component});
+ const response = {headers:{},setHeader(k,v){this.headers[k]=v;},end(body){this.body=body;}};
+ await module.exports({method,query},response);
+ return {response,calls};
+}
+
+test('existing base and legacy URLs serve the full public profile and readable business facts', async () => {
+ for (const [route, query] of [[baseRoute,{orgnr:baseId}],[legacyRoute,{orgnr:legacyId,legacy:'1'}]]) {
+  const {response,calls} = await request(query);
+  assert.equal(response.statusCode,200);
+  assert.deepEqual(calls,[query.orgnr]);
+  assert.match(response.body,/<meta name="robots" content="index,follow">/);
+  assert.ok(response.body.includes('rel="canonical" href="https://www.orgindex.se'+route+'"'));
+  const main = response.body.match(/<main>[\s\S]*?<\/main>/)[0];
+  assert.match(main,/<time id="company-registration-date" datetime="2016-03-04">2016<\/time>/);
+  assert.match(main,/Testar &lt;mätinstrument&gt;\./);
+  assert.match(main,/tel:\+46920123456/);
+  assert.match(main,/href="https:\/\/test.example\/"/);
+  assert.match(main,/Verifierade bokslut från Bolagsverket/);
+  assert.match(main,/<th>Eget kapital<\/th>/);
+  assert.match(main,/2026-08-31/);
+ }
+});
+
+test('the established address continues to serve published facts when the live profile fails', async () => {
+ const {response:base} = await request({orgnr:baseId},{available:false});
+ const {response:legacy} = await request({orgnr:legacyId,legacy:'1'},{available:false});
+ assert.equal(base.statusCode,200);
+ assert.equal(legacy.statusCode,200);
+ assert.match(base.body,/Senaste tillgängliga bokslut/);
+ assert.match(legacy.body,/NT i Luleå AB/);
+ for (const legacy of ['1','pilot']) {
+  const {response,calls} = await request({orgnr:'5000000000',legacy});
+  assert.equal(response.statusCode,404);
+  assert.equal(calls.length,0);
+ }
+ const {response:head} = await request({orgnr:legacyId,legacy:'1'},{method:'HEAD'});
+ assert.equal(head.statusCode,200);
+ assert.equal(head.body,undefined);
+});

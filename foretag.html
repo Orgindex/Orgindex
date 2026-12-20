@@ -185,10 +185,12 @@
   .filter(item => Number.isFinite(row[item.column]))
   .map(item => row[item.column] * 1000));
  const box = document.getElementById('financial-chart');
+ const history = box.querySelector?.('[data-company-account-history]');
  box.className = 'chartbox';
  box.replaceChildren();
  if (!hasIncome && !balanceOnly && !financeOnly) {
   box.textContent = 'Bokslutet saknar uppgifter om nettoomsättning och årets resultat.';
+  if (history) box.append(history);
   return;
  }
  const viewControls = document.createElement('div');
@@ -234,6 +236,7 @@
   const missing = document.createElement('p');
   missing.textContent = 'Uppgifter saknas för valt diagram. Välj en annan vy.';
   box.append(missing);
+  if (history) box.append(history);
   return;
  }
  const formatAmount = amount => amount.toLocaleString('sv-SE', {maximumFractionDigits: 2});
@@ -319,6 +322,11 @@
  const detailSummary = document.createElement('summary');
  detailSummary.textContent = 'Visa belopp per period';
  details.append(detailSummary);
+ if (history) {
+  details.append(history);
+  box.append(details);
+  return;
+ }
  const tableScroll = document.createElement('div');
  tableScroll.className = 'chart-table-scroll';
  const table = document.createElement('table');
