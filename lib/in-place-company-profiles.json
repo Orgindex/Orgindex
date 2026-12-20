@@ -26439,5 +26439,285 @@
       ],
       "status": "available"
     }
+  },
+  "5560634437": {
+    "orgnr": "5560634437",
+    "name": "iVisby Tryckeri AB",
+    "source": "SCB",
+    "address": "BOX 1181",
+    "coAddress": "",
+    "postalCode": "62122",
+    "city": "VISBY",
+    "sni": "18122",
+    "industryName": "Tryckning av böcker och övriga trycksaker",
+    "registrationDate": "1956-08-17",
+    "employeesStatus": "available",
+    "businessDescription": "Aktiebolaget ska bedriva bokbinderi, efterbehandling av trycksaker, distribution, tryckning av dekaler och etiketter, digital- tryck och bokproduktion, försäljning av emballage- och hygienprodukter, tryckerirörelse och förlagsverksamhet jämte härmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "13",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "16361150",
+        "netProfit": "9719",
+        "profitAfterFinancialItems": "-300281",
+        "totalAssets": "8968065",
+        "equity": "5584867"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "16859535",
+        "netProfit": "-259845",
+        "profitAfterFinancialItems": "-1004845",
+        "totalAssets": "8372177",
+        "equity": "5575148"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "17868089",
+        "netProfit": "62186",
+        "profitAfterFinancialItems": "-1762079",
+        "totalAssets": "8989189",
+        "equity": "5834993"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "17179685",
+        "netProfit": "-201507",
+        "profitAfterFinancialItems": "-2096621",
+        "totalAssets": "11084805",
+        "equity": "5772807"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0498-257770",
+      "phoneUrl": "tel:+46498257770",
+      "website": "https://ivisby.se/",
+      "sources": [
+        {
+          "url": "https://ivisby.se/pages/kontakta-oss",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5560737750": {
+    "orgnr": "5560737750",
+    "name": "AKTIEBOLAGET KNUT WESTERBERGS REPSLAGERI",
+    "source": "SCB",
+    "address": "FJÄRILSGATAN 27",
+    "coAddress": "",
+    "postalCode": "60361",
+    "city": "NORRKÖPING",
+    "sni": "13940",
+    "industryName": "Tågvirkes- och bindgarnstillverkning",
+    "registrationDate": "1960-09-21",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "18091485",
+        "netProfit": "1518360",
+        "profitAfterFinancialItems": "2163169",
+        "totalAssets": "24271016",
+        "equity": "13247153"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "16660222",
+        "netProfit": "1645701",
+        "profitAfterFinancialItems": "2034071",
+        "totalAssets": "20382151",
+        "equity": "16684793"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "14311707",
+        "netProfit": "1345865",
+        "profitAfterFinancialItems": "1699673",
+        "totalAssets": "20259938",
+        "equity": "15702523"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "13326660",
+        "netProfit": "1988342",
+        "profitAfterFinancialItems": "2504551",
+        "totalAssets": "29052258",
+        "equity": "28282495"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+4611149037",
+      "phoneUrl": "tel:+4611149037",
+      "website": "https://swedishrope.com/",
+      "sources": [
+        {
+          "url": "https://swedishrope.com/se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "url": "https://swedishrope.com/se/integritetspolicy/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5564347390": {
+    "orgnr": "5564347390",
+    "name": "Bolest AB",
+    "source": "SCB",
+    "address": "KARDANVÄGEN 5",
+    "coAddress": "",
+    "postalCode": "43232",
+    "city": "VARBERG",
+    "sni": "25110",
+    "industryName": "Tillverkning av metallstommar och delar därav",
+    "registrationDate": "1991-10-11",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "14",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "34065224",
+        "netProfit": "-3407598",
+        "profitAfterFinancialItems": "-3407598",
+        "totalAssets": "21291148",
+        "equity": null
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "51430545",
+        "netProfit": "3980581",
+        "profitAfterFinancialItems": "5048167",
+        "totalAssets": "17083488",
+        "equity": "12462217"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+46340201100",
+      "phoneUrl": "tel:+46340201100",
+      "website": "https://bolest.se/",
+      "sources": [
+        {
+          "url": "https://bolest.se/integritetspolicy",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5566053327": {
+    "orgnr": "5566053327",
+    "name": "nds Nordic Drilling System AB",
+    "source": "SCB",
+    "address": "KUNGSLADUVÄGEN 10",
+    "coAddress": "",
+    "postalCode": "80267",
+    "city": "GÄVLE",
+    "sni": "43120",
+    "industryName": "Mark- och grundarbeten",
+    "registrationDate": "2001-02-08",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "13",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "65897764",
+        "netProfit": "-120813",
+        "profitAfterFinancialItems": "21467431",
+        "totalAssets": "66486724",
+        "equity": "31865309"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "52195349",
+        "netProfit": "22088",
+        "profitAfterFinancialItems": "12030593",
+        "totalAssets": "42434713",
+        "equity": "15370480"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "51712673",
+        "netProfit": "2503099",
+        "profitAfterFinancialItems": "4369596",
+        "totalAssets": "37802791",
+        "equity": "16548392"
+      }
+    ],
+    "contactInfo": {
+      "phone": "026-760 00",
+      "phoneUrl": "tel:+462676000",
+      "website": "https://nds.se/",
+      "sources": [
+        {
+          "url": "https://nds.se/kontakta-oss/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
   }
 }
