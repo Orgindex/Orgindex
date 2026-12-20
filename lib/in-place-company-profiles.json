@@ -26719,5 +26719,194 @@
       ],
       "status": "available"
     }
+  },
+  "5565919106": {
+    "orgnr": "5565919106",
+    "name": "ELCIRKELN I LUND AB",
+    "source": "SCB",
+    "address": "HÖSTBRUKSVÄGEN 12 C",
+    "coAddress": "",
+    "postalCode": "22660",
+    "city": "LUND",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2000-05-19",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "8",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "8245427",
+        "netProfit": "-693136",
+        "profitAfterFinancialItems": "-693136",
+        "totalAssets": "1818560",
+        "equity": "281025"
+      }
+    ],
+    "contactInfo": {
+      "phone": "046131390",
+      "phoneUrl": "tel:+4646131390",
+      "website": "https://elcirkeln.se/",
+      "sources": [
+        {
+          "url": "https://elcirkeln.se/kontakt",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5565969127": {
+    "orgnr": "5565969127",
+    "name": "Bärgningstjänsten Sverige AB",
+    "source": "SCB",
+    "address": "ORREKULLA INDUSTRIGATA 25",
+    "coAddress": "",
+    "postalCode": "42536",
+    "city": "HISINGS KÄRRA",
+    "sni": "52211",
+    "industryName": "Bärgning avseende landtransport",
+    "registrationDate": "2000-09-04",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "23",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "26448426",
+        "netProfit": "50672",
+        "profitAfterFinancialItems": "-1955185",
+        "totalAssets": "22214586",
+        "equity": "305365"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "46114264",
+        "netProfit": "53861",
+        "profitAfterFinancialItems": "9726968",
+        "totalAssets": "28825591",
+        "equity": "254693"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "45532281",
+        "netProfit": "24979",
+        "profitAfterFinancialItems": "8985449",
+        "totalAssets": "40851933",
+        "equity": "3400832"
+      }
+    ],
+    "contactInfo": {
+      "phone": "+4631-151010",
+      "phoneUrl": "tel:+4631151010",
+      "website": "https://www.bargningstjansten.org/",
+      "sources": [
+        {
+          "url": "https://www.bargningstjansten.org/kontakt",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5566071444": {
+    "orgnr": "5566071444",
+    "name": "ProFutura Stil & Design AB",
+    "source": "SCB",
+    "address": "SKOLGATAN 7",
+    "coAddress": "",
+    "postalCode": "26534",
+    "city": "ÅSTORP",
+    "sni": "47712",
+    "industryName": "Detaljhandel via internet eller postorder med kläder",
+    "registrationDate": "2001-04-02",
+    "employeesStatus": "available",
+    "businessDescription": "Företaget ska bedriva handel med kläder, smycken, skor samt heminredning via webshop och därmed förenlig verksamhet.",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "4048719",
+        "netProfit": "10921",
+        "profitAfterFinancialItems": "3413969",
+        "totalAssets": "5098836",
+        "equity": "404218"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "1904770",
+        "netProfit": "145769",
+        "profitAfterFinancialItems": "958296",
+        "totalAssets": "779859",
+        "equity": "393297"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "1321525",
+        "netProfit": "3334",
+        "profitAfterFinancialItems": "124065",
+        "totalAssets": "369444",
+        "equity": "247528"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "1281363",
+        "netProfit": "3645",
+        "profitAfterFinancialItems": "-95334",
+        "totalAssets": "577868",
+        "equity": "244194"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0722049999",
+      "phoneUrl": "tel:+46722049999",
+      "website": "https://stilanddesign.se/",
+      "sources": [
+        {
+          "url": "https://stilanddesign.se/kopvillkor/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
   }
 }
