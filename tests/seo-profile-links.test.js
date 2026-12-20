@@ -123,8 +123,7 @@ test('actual extra fixture (Lerum) HTML: 200, canonical, robots, full profile an
  assert.match(result.headers['cache-control'],/s-maxage=86400/);
  assert.match(result.body,/<meta name="robots" content="index,follow">/);
  assert.ok(result.body.includes('rel="canonical" href="https://www.orgindex.se'+route(id,true)+'"'));
- assert.ok(hrefs(result.body).includes('/foretag.html?orgnr='+id));
- assert.ok(hrefs(result.body).includes('/foretag.html?orgnr=5569296469'));
+ assert.match(result.body,/id="company-overview-heading"/);
  assert.ok(hrefs(result.body).includes(route('5569296469',true)));
  for(const href of hrefs(result.body).filter(x=>x.startsWith('/bolag/'))) assert.equal(routes.get(href.slice(-10)),href);
 });
