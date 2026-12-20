@@ -10,6 +10,7 @@ const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-
 const { validateRelatedRoutes } = require('../api/company-seo-extra');
 const baseProfiles = require('../lib/base-profile-seo');
 const verifiedBatch = require('../lib/verified-profile-batch.cjs');
+const staticFinance = require('../lib/static-financial-history.cjs');
 const verifiedLinks = require('../lib/published-profile-pilot-links.cjs');
 const { writePublishedIds } = require('../lib/profile-queue-published');
 
@@ -203,6 +204,8 @@ async function main() {
  }
  const fullLegacy = await verifiedBatch.writeLegacy(output);
  console.log('Verified full legacy profiles in this presentation batch: ' + fullLegacy);
+ const financialPilot = await staticFinance.writePilot(output, pages, routes);
+ console.log('Financial history on existing legacy profiles: ' + financialPilot);
  console.log('Related companies snapshot ' + JSON.stringify(stats));
 }
 
