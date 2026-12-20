@@ -16,14 +16,14 @@ const baseRoute = '/bolag/foretag/' + baseId;
 const legacyRoute = '/bolag/' + legacyId;
 const periodEnd = '2026-08-31';
 
-async function request(query, { available = true, method = 'GET' } = {}) {
+async function request(query, { available = true, method = 'GET', annualAccounts } = {}) {
  const calls = [];
  const company = {
   orgnr:query.orgnr, name:'Test & Företag AB', city:'Luleå', address:'Testgatan 1',
   postalCode:'97231', source:'SCB', registrationDate:'2016-03-04',
   businessDescription:'Testar <mätinstrument>.', latestEmployees:{ count:'9' },
   contactInfo:{ phone:'0920-123456', phoneUrl:'tel:+46920123456', website:'https://test.example/' },
-  annualAccounts:[{periodEnd, netRevenue:'1234', netProfit:'-23', totalAssets:'4000', equity:'0'}],
+  annualAccounts:annualAccounts ?? [{periodEnd, netRevenue:'1234', netProfit:'-23', totalAssets:'4000', equity:'0'}],
  };
  const module = {exports:{}};
  runInNewContext(source, {
@@ -35,7 +35,8 @@ async function request(query, { available = true, method = 'GET' } = {}) {
     return company;
    }};
    if (name === '../lib/base-profile-seo') return {...requireFromRoute(name), lookup:async id =>
-    id === baseId ? {orgnr:id,name:company.name,city:company.city,sni:'43210',period_end:periodEnd,net_revenue:'1234'} : null,
+    id === baseId ? {orgnr:id,name:company.name,city:company.city,sni:'43210',period_end:periodEnd,
+     net_revenue:company.annualAccounts.find(a=>a.periodEnd===periodEnd)?.netRevenue} : null,
    };
    return requireFromRoute(name);
   },
@@ -68,7 +69,9 @@ test('the established address continues to serve published facts when the live p
  const {response:legacy} = await request({orgnr:legacyId,legacy:'1'},{available:false});
  assert.equal(base.statusCode,200);
  assert.equal(legacy.statusCode,200);
- assert.match(base.body,/Senaste tillgängliga bokslut/);
+ assert.match(base.body,/Företaget i korthet/);
+ assert.match(base.body,/<td>1\s234<\/td>/);
+ assert.match(legacy.body,/Företaget i korthet/);
  assert.match(legacy.body,/NT i Luleå AB/);
  for (const legacy of ['1','pilot']) {
   const {response,calls} = await request({orgnr:'5000000000',legacy});
@@ -78,4 +81,23 @@ test('the established address continues to serve published facts when the live p
  const {response:head} = await request({orgnr:legacyId,legacy:'1'},{method:'HEAD'});
  assert.equal(head.statusCode,200);
  assert.equal(head.body,undefined);
+});
+
+test('a base profile with a missing turnover still renders its other accounts in the full view', async () => {
+ const {response} = await request({orgnr:baseId}, {annualAccounts:[{
+  periodEnd, netRevenue:null, netProfit:'-41738', totalAssets:'178882', equity:'138582',
+ }]});
+ assert.equal(response.statusCode,200);
+ assert.match(response.body,/Företaget i korthet/);
+ assert.match(response.body,/<td>Uppgift saknas<\/td><td>[−-]41\s738<\/td>/);
+});
+
+test('the legacy view retains its prior verified period when the live lookup returns only newer accounts', async () => {
+ const {response} = await request({orgnr:legacyId,legacy:'1'}, {annualAccounts:[{
+  periodEnd:'2026-09-30',netRevenue:'5000',netProfit:'400',
+ }]});
+ assert.equal(response.statusCode,200);
+ assert.match(response.body,/Företaget i korthet/);
+ assert.match(response.body,/<th scope="row">2026-08-31<\/th><td>1\s124\s843<\/td><td>219\s136<\/td>/);
+ assert.match(response.body,/<th scope="row">2026-09-30<\/th><td>5\s000<\/td><td>400<\/td>/);
 });

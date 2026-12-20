@@ -94,15 +94,61 @@ function companyPage(id, [name, city, date, revenue, profit]) {
     '<p><a href="/foretag.html?orgnr=' + id + '">Se diagram och fler företagsuppgifter</a></p>' + relatedSection(id) + '</main></body></html>';
 }
 
-async function fullCompanyPage(id, route, bookedPeriod) {
+function publishedProfile(id, [name, city, periodEnd, netRevenue, netProfit]) {
+  return { orgnr: id, name, city, annualAccounts: [{ periodEnd, netRevenue, netProfit }] };
+}
+
+function legacyProfile(id, html) {
+  const name = html.match(/<h1>([^<]+)<\/h1>/)?.[1];
+  const city = html.match(/<\/strong> · Ort: ([^<]+)<\/p>/)?.[1] ?? '';
+  const end = html.match(/Räkenskapsperioden slutade (\d{4}-\d{2}-\d{2})/)?.[1];
+  const revenue = html.match(/<dt>Nettoomsättning<\/dt><dd>([^<]+)<\/dd>/)?.[1];
+  const profit = html.match(/<dt>Årets resultat<\/dt><dd>([^<]+)<\/dd>/)?.[1];
+  if (!name || !end || !revenue || !profit) return null;
+  const entities = { '&amp;':'&', '&lt;':'<', '&gt;':'>', '&quot;':'"', '&#39;':"'" };
+  const decode = value => value.replace(/&(?:amp|lt|gt|quot|#39);/g, match => entities[match]);
+  const amount = value => value.replace(/\s*kr\s*$/, '').replace(/\s/g, '').replace('−', '-').replace(',', '.');
+  const amounts = [amount(revenue), amount(profit)];
+  if (!amounts.every(value => /^-?\d+(?:\.\d+)?$/.test(value))) return null;
+  return publishedProfile(id, [decode(name), decode(city), end, ...amounts]);
+}
+
+function baseProfile(company) {
+  return {
+    orgnr: company.orgnr, name: company.name, city: company.city, source: 'SCB',
+    address: company.address, postalCode: company.postal_code, registrationDate: company.registration_date,
+    sni: company.sni, industryName: industries[company.sni] || 'SNI ' + company.sni,
+    annualAccounts: company.period_end ? [{
+      periodEnd: company.period_end, netRevenue: company.net_revenue, netProfit: company.net_profit,
+      profitAfterFinancialItems: company.profit_after_financial_items, totalAssets: company.total_assets,
+      equity: company.equity,
+    }] : [],
+  };
+}
+
+async function fullCompanyPage(id, route, published) {
+  let company;
   try {
-    const company = await require('./company').loadDatabaseCompany(id);
-    if (!company) return null;
-    // Keep serving an existing verified report until the live data can supply it.
-    if (bookedPeriod && !company.annualAccounts.some(account => account.periodEnd === bookedPeriod &&
-      account.netRevenue != null && account.netProfit != null)) return null;
+    company = await require('./company').loadDatabaseCompany(id);
+  } catch (error) {
+    console.error('Orgindex full SEO profile lookup failed:', error.code || error.name);
+  }
+  let profile = company ?? published;
+  if (!profile) return null;
+  const archived = published?.annualAccounts?.[0];
+  if (company && archived) {
+    const accounts = company.annualAccounts;
+    const matches = accounts.filter(account => account.periodEnd === archived.periodEnd);
+    if (matches.length === 0) profile = { ...company, annualAccounts: [...accounts, archived] };
+    if (matches.length === 1) {
+      const current = matches[0];
+      const combined = { ...current, netRevenue: current.netRevenue ?? archived.netRevenue, netProfit: current.netProfit ?? archived.netProfit };
+      profile = { ...company, annualAccounts: accounts.map(account => account === current ? combined : account) };
+    }
+  }
+  try {
     profileTemplate ||= fs.readFileSync(path.join(__dirname, '../foretag.html'), 'utf8');
-    return render(profileTemplate, route, company, relatedPeers(id), { live: true }).html;
+    return render(profileTemplate, route, profile, relatedPeers(id), { live: true }).html;
   } catch (error) {
     console.error('Orgindex full SEO profile could not be served:', error.code || error.name);
     return null;
@@ -142,8 +188,7 @@ module.exports = async (req, res) => {
       }
       if (!original.includes('rel="canonical" href="' + host + route + '"')) return msg(404, 'Företagssidan hittades inte');
       const verified = verifiedBatch.page(route);
-      const bookedPeriod = original.match(/Räkenskapsperioden slutade (\d{4}-\d{2}-\d{2})/)?.[1];
-      const current = verified ?? await fullCompanyPage(id, route, bookedPeriod);
+      const current = verified ?? await fullCompanyPage(id, route, legacyProfile(id, original));
       return send(200, 'text/html', current ?? original, true);
     }
     if (ready !== undefined) {
@@ -163,7 +208,7 @@ module.exports = async (req, res) => {
     const entries = load(bucket(id));
     if (Object.hasOwn(entries, id)) {
       const upgraded = inPlaceProfiles.page(id);
-      const current = upgraded ?? await fullCompanyPage(id, base + id, entries[id][2]);
+      const current = upgraded ?? await fullCompanyPage(id, base + id, publishedProfile(id, entries[id]));
       return send(200, 'text/html', current ?? companyPage(id, entries[id]), true);
     }
     // Preserve the established canonical URL for existing static company pages.
@@ -175,7 +220,7 @@ module.exports = async (req, res) => {
     }
     const company = await baseProfiles.lookup(id);
     if (!company) return msg(404, 'Företagssidan hittades inte');
-    const current = await fullCompanyPage(id, base + id, company.period_end);
+    const current = await fullCompanyPage(id, base + id, baseProfile(company));
     return send(200, 'text/html', current ?? baseProfiles.page(id, company, industries), true);
   } catch (error) {
     console.error('Orgindex SEO snapshot could not be served:', error.code || error.name);
