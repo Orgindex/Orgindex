@@ -97,3 +97,27 @@ test('verified replacement keeps its route; unresolved candidates remain untouch
    assert.equal(batch.page('/bolag/'+id),null);
  }
 });
+
+test('GS Material uses only its existing base route and retains four reporting years',()=>{
+ const id='5566370036';
+ const row=rows[id];
+ assert.equal(row.route,'/bolag/foretag/'+id);
+ assert.equal(ready.has(id),false);
+ assert.equal(inplace.page(id),null);
+ assert.deepEqual(row.profile.annualAccounts.map(a=>a.periodEnd),['2025-12-31','2024-12-31','2023-12-31','2022-12-31']);
+ const routes=new Map(Object.entries(rows).filter(([key])=>key!==id).map(([key,value])=>[key,value.route]));
+ assert.doesNotThrow(()=>batch.requireMembership(routes,[id]));
+ assert.throws(()=>batch.requireMembership(routes,[]),/matches an existing sitemap URL/);
+ routes.set(id,row.route);
+ assert.throws(()=>batch.requireMembership(routes,[id]),/matches an existing sitemap URL/);
+});
+test('reviewed presentation remains bounded to 33 entries and 64 KiB',()=>{
+ const fixture=structuredClone(require('../lib/verified-profile-batch.json'));
+ assert.equal(Object.keys(fixture.rows).length,33);
+ assert.doesNotThrow(()=>batch.assertBatch(fixture));
+ const id='5566370036',oversize=structuredClone(fixture);
+ oversize.rows[id].profile.businessDescription+='x'.repeat(65536);
+ assert.throws(()=>batch.assertBatch(oversize),/outside budget/);
+ fixture.rows['5000000000']=structuredClone(fixture.rows[id]);
+ assert.throws(()=>batch.assertBatch(fixture),/outside budget/);
+});
