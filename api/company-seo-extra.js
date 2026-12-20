@@ -148,7 +148,11 @@ async function fullCompanyPage(id, route, published) {
   }
   try {
     profileTemplate ||= fs.readFileSync(path.join(__dirname, '../foretag.html'), 'utf8');
-    return render(profileTemplate, route, profile, relatedPeers(id), { live: true }).html;
+    const { html } = render(profileTemplate, route, profile, relatedPeers(id), { live: true });
+    if (company) return html;
+    const note = '<p class="source-note">Visar senast tillgängliga uppgifter. <a href="/foretag.html?orgnr=' +
+      id + '" rel="nofollow">Hämta aktuella företagsuppgifter</a>.</p>';
+    return html.replace('</main>', () => note + '</main>');
   } catch (error) {
     console.error('Orgindex full SEO profile could not be served:', error.code || error.name);
     return null;
