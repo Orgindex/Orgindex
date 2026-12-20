@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { before, test } = require('node:test');
 const { validOrg } = require('../lib/profile-queue-core');
-const { PROD, processStep, verifyPending } = require('../lib/profile-queue-service');
+const { PROD, CLAIM_DEPLOYMENT, claimDeployment, processStep, verifyPending } = require('../lib/profile-queue-service');
 const { SELECT_PUBLISHED, SAVE, RETRY } = require('../lib/profile-queue-sql');
 const SELECT_KNOWN = SELECT_PUBLISHED.replace('WHERE ct.phone_marketing_block_type=1',
  "WHERE ct.website_url LIKE 'https://%' AND ct.phone_marketing_block_type=1");
@@ -87,6 +87,30 @@ function verifier() {
   peak: () => peak,
  };
 }
+
+test('deployment claims wait for the active writer and roll back on a lock timeout', async () => {
+ const state = { last_step: 40, cursor: '5568000000' };
+ const queries = [];
+ let timeout = false;
+ const client = {
+  async query(sql, params) {
+   queries.push(sql);
+   if (timeout && sql === 'SELECT pg_advisory_xact_lock(728495)') {
+    throw Object.assign(new Error('lock timeout'), { code: '55P03' });
+   }
+   if (sql === CLAIM_DEPLOYMENT) {
+    assert.deepEqual(params, [PROD.job, 'new-deployment']);
+    return { rows: [state] };
+   }
+  },
+ };
+ const lockQueries = ['BEGIN', "SET LOCAL lock_timeout = '6s'", 'SELECT pg_advisory_xact_lock(728495)'];
+ assert.deepEqual(await claimDeployment(client, PROD.job, 'new-deployment'), state);
+ assert.deepEqual(queries.splice(0), [...lockQueries, CLAIM_DEPLOYMENT, 'COMMIT']);
+ timeout = true;
+ assert.equal(await claimDeployment(client, PROD.job, 'new-deployment'), null);
+ assert.deepEqual(queries, [...lockQueries, 'ROLLBACK']);
+});
 
 test('one message adds two known-site groups without adding discovery groups or duplicate writes', async () => {
  const db = clientFor();
