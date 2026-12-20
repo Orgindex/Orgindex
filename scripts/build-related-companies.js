@@ -52,13 +52,13 @@ const groupSql = `
  LIMIT $4
 `;
 
-async function readSnapshot(client, published) {
+async function readSnapshot(client, published, preferred = published) {
  await client.query('BEGIN READ ONLY');
  try {
   await client.query("SET LOCAL statement_timeout = '35s'");
   await client.query("SET LOCAL idle_in_transaction_session_timeout = '45s'");
   await client.query("SET LOCAL work_mem = '12MB'");
-  const candidates = await client.query(groupSql, [published, allowedCodes, groupSize, maxRows + 1]);
+  const candidates = await client.query(groupSql, [preferred, allowedCodes, groupSize, maxRows + 1]);
   if (candidates.rows.length === 0 || candidates.rows.length > maxRows) throw new Error('Invalid snapshot size');
   const profiles = await client.query(`
    SELECT orgnr, replace(btrim(sni), '.', '') AS code, btrim(city) AS city
@@ -72,7 +72,7 @@ async function readSnapshot(client, published) {
  }
 }
 
-function buildGroups(rows) {
+function buildGroups(rows, routes) {
  const groups = Object.create(null);
  for (const { code, city, orgnr, name, canonical } of rows) {
   const place = normalizeCity(city);
@@ -81,7 +81,10 @@ function buildGroups(rows) {
   const key = code + '|' + place;
   const group = groups[key] ||= [];
   if (group.length < groupSize && !group.some(([id]) => id === orgnr)) {
-   group.push(canonical ? [orgnr, name, 1] : [orgnr, name]);
+   const route = routes?.get(orgnr);
+   const family = route === '/bolag/foretag/' + orgnr ? 2
+    : route === '/bolag/' + orgnr || (!routes && canonical) ? 1 : 0;
+   group.push(family ? [orgnr, name, family] : [orgnr, name]);
   }
  }
  return groups;
@@ -118,7 +121,7 @@ async function copySite(source, output) {
 }
 
 async function writeSnapshot(output, pages, snapshot, routes) {
- const groups = buildGroups(snapshot.candidates);
+ const groups = buildGroups(snapshot.candidates, routes);
  const count = Object.keys(groups).length;
  if (!count) throw new Error('No eligible groups');
  const shards = Array.from({length: 256}, () => Object.create(null));
@@ -176,7 +179,6 @@ async function main() {
  let snapshot, baseIds;
  try {
   await client.connect();
-  snapshot = await readSnapshot(client, [...pages.keys()]);
   await client.query('BEGIN READ ONLY');
   try {
    await client.query("SET LOCAL statement_timeout = '35s'");
@@ -186,6 +188,9 @@ async function main() {
    await client.query('ROLLBACK').catch(() => {});
    throw error;
   }
+  verifiedBatch.requireMembership(routes, baseIds);
+  for (const id of baseIds) routes.set(id, '/bolag/foretag/' + id);
+  snapshot = await readSnapshot(client, [...pages.keys()], [...routes.keys()]);
  } catch (error) {
   if (requireSnapshot) throw new Error('Required related-company snapshot unavailable (' + (error.code || error.name) + ')');
   console.warn('Related companies: snapshot unavailable (' + (error.code || error.name) + '); previewing base pages only.');
@@ -193,11 +198,11 @@ async function main() {
  } finally {
   await client.end().catch(() => {});
  }
- verifiedBatch.requireMembership(routes, baseIds);
  const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
- await writePublishedIds([...routes.keys(), ...baseIds]);
+ await writePublishedIds([...routes.keys()]);
  console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
  const stats = await writeSnapshot(output, pages, snapshot, routes);
+ await fs.cp(path.join(output, indexPath), path.join(root, 'lib', 'related-company-index'), { recursive: true });
  if (requireSnapshot && stats.enriched < minProductionEnriched) {
   throw new Error(`Related-company coverage below release floor: ${stats.enriched} < ${minProductionEnriched}`);
  }

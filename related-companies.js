@@ -116,7 +116,9 @@
    if (typeof id !== 'string' || !personSafeOrgnr.test(id) || seen.has(id) ||
        typeof name !== 'string' || !name.trim()) continue;
    seen.add(id);
-   peers.push({ id, name, href: canonical === 1 ? '/bolag/' + id : '/foretag.html?orgnr=' + id });
+   const href = canonical === 2 ? '/bolag/foretag/' + id
+    : canonical === 1 ? '/bolag/' + id : '/foretag.html?orgnr=' + id;
+   peers.push({ id, name, href });
    if (peers.length === groupSize - 1) break;
   }
   return peers;
@@ -153,12 +155,10 @@
   const more = section.querySelector('.related-search');
   more.href = related.href;
   function show(peers) {
-   const items = peers.map(({ id, name }) => {
+   const items = peers.map(({ href, name }) => {
     const item = document.createElement('li');
     const link = document.createElement('a');
-    // In the full profile, keep users in the full profile experience.
-    // The static SEO renderer still consumes getRelated() canonical links.
-    link.href = '/foretag.html?orgnr=' + encodeURIComponent(id);
+    link.href = href;
     link.textContent = name;
     item.append(link);
     return item;

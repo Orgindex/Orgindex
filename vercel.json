@@ -36,7 +36,7 @@
       ]
     },
     "api/company-seo-extra.js": {
-      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html,sitemap-bolag.xml,seo-company-pages/*.html,seo-pilot-pages/*.html}"
+      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,lib/related-company-index/*.json,foretag.html,sitemap-bolag.xml,seo-company-pages/*.html,seo-pilot-pages/*.html}"
     },
     "api/profile-queue-start.js": {
       "includeFiles": "lib/profile-queue-published.json"
