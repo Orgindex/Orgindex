@@ -15,7 +15,7 @@ const { writePublishedIds } = require('../lib/profile-queue-published');
 
 const root = path.join(__dirname, '..');
 const staticFiles = [
- 'index.html', 'foretag.html', 'related-companies.js', 'favicon.ico', 'favicon.svg', 'robots.txt', 'sitemap.xml',
+ 'index.html', 'foretag.html', 'related-companies.js', 'orgindex-analytics.js', 'favicon.ico', 'favicon.svg', 'robots.txt', 'sitemap.xml',
  'sitemap-bolag.xml', 'sitemap-bolag-extra.xml',
 ];
 const seoFolders = ['seo-pilot-pages', 'seo-company-pages'];

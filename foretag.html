@@ -448,6 +448,7 @@ const owners = ownership?.status === 'reported' && Array.isArray(ownership.owner
  ? ownership.owners.filter(owner => typeof owner?.name === 'string' && owner.name.trim())
  : [];
 if (owners.length) {
+ ownershipList.replaceChildren();
  for (const owner of owners) {
   const row = document.createElement('div');
   const name = document.createElement('dt');
@@ -469,7 +470,7 @@ if (owners.length) {
    sourceLink.textContent = ownership.sourceName;
    sourceLink.target = '_blank';
    sourceLink.rel = 'noopener noreferrer';
-   sourceNote.append('Källa: ', sourceLink);
+   sourceNote.replaceChildren('Källa: ', sourceLink);
    if (/^\d{4}-\d{2}-\d{2}$/.test(ownership.sourceUpdatedAt || '')) {
     sourceNote.append(' · Källan uppdaterad ' + ownership.sourceUpdatedAt);
    }
@@ -511,6 +512,7 @@ if (parentCompany && typeof parentCompany.name === 'string' && parentCompany.nam
 }
 
 const subsidiariesList = document.getElementById('company-subsidiaries');
+subsidiariesList.replaceChildren();
 for (const child of Array.isArray(d.subsidiaries) ? d.subsidiaries : []) {
  if (typeof child?.orgnr !== 'string' || !/^\d{10}$/.test(child.orgnr) || child.orgnr === d.orgnr ||
      typeof child.name !== 'string' || !child.name.trim()) continue;
@@ -560,6 +562,7 @@ if (activity) {
 const address=[d.coAddress,d.address,[d.postalCode,d.city].filter(Boolean).join(' ')].filter(Boolean).join(', ');document.getElementById('postal-address').textContent=address?address:'Postadress ännu inte tillgänglig.';const accounts = Array.isArray(d.annualAccounts) ? d.annualAccounts : [];
 const contact = d.contactInfo && typeof d.contactInfo === 'object' ? d.contactInfo : {};
 const contactDetails = document.getElementById('company-contact-details');
+contactDetails.replaceChildren();
 const phoneMissing = document.querySelector('#company-contact-phone .contact-missing');
 phoneMissing.textContent = contact.status === 'not_loaded' || !contact.status
  ? 'Ännu inte inläst'
@@ -616,7 +619,7 @@ const validSources = contactSources.filter(source =>
 );
 if (validSources.length) {
  const sourceNote = document.getElementById('company-contact-source');
- sourceNote.append('Källa: ');
+ sourceNote.replaceChildren('Källa: ');
  validSources.forEach((source, index) => {
   if (index) sourceNote.append(' · ');
   if (validSources.length > 1) {
@@ -650,11 +653,4 @@ if (accounts.length) {
  showFinancial(financialRows.map(([year, revenue, profit]) => [String(year), revenue, profit]),
   'Electrolux årsredovisningar', 'https://www.electroluxgroup.com/en/annual-reports-27641/', null, 'Årets resultat');
 }
-document.title=d.name+' – Orgindex';s.hidden=true;document.getElementById('profile').hidden=false}catch(e){s.textContent=e.message}})();</script><script>
-  if (window.self === window.top) {
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    const analytics = document.createElement('script');
-    analytics.src = '/_vercel/insights/script.js';
-    document.head.appendChild(analytics);
-  }
-</script></body></html>
+document.title=d.name+' – Orgindex';s.hidden=true;document.getElementById('profile').hidden=false}catch(e){s.textContent=e.message}})();</script><script defer src="/orgindex-analytics.js"></script></body></html>

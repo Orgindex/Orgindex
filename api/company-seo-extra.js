@@ -166,7 +166,11 @@ module.exports = async (req, res) => {
     if (cacheable) res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=86400, stale-while-revalidate=3600');
     else res.setHeader('Cache-Control', 'no-store');
     if (status !== 200) res.setHeader('X-Robots-Tag', 'noindex');
-    res.end(req.method === 'HEAD' ? undefined : body);
+    if (req.method === 'HEAD') return res.end();
+    if (status === 200 && mime === 'text/html' && !body.includes('src="/orgindex-analytics.js"')) {
+      body = body.replace(/<\/(?:body|html)>/, close => '<script defer src="/orgindex-analytics.js"></script>' + close);
+    }
+    res.end(body);
   }
   const msg = (code, body) => send(code, 'text/plain', body);
   if (!['GET', 'HEAD'].includes(req.method)) {
