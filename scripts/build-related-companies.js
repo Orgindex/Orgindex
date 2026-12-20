@@ -22,6 +22,7 @@ const seoFolders = ['seo-pilot-pages', 'seo-company-pages'];
 const allowedCodes = Object.keys(industries).filter(code => /^\d{5}$/.test(code) && code !== '00000' &&
  isUsefulIndustry(industries[code]));
 const allowed = new Set(allowedCodes);
+const targetPublishedProfiles = 700000;
 const maxRows = 350_000;
 const maxShardBytes = 256 * 1024;
 const maxIndexBytes = 32 * 1024 * 1024;
@@ -178,11 +179,12 @@ async function main() {
  const client = new Client({connectionString:process.env.DATABASE_URL,connectionTimeoutMillis:8000});
  let snapshot, baseIds;
  try {
+  const previous = await baseProfiles.readPublicationSeed();
   await client.connect();
   await client.query('BEGIN READ ONLY');
   try {
    await client.query("SET LOCAL statement_timeout = '35s'");
-   baseIds = await baseProfiles.selectIds(client, routes);
+   baseIds = await baseProfiles.selectIds(client, routes, Math.max(0, targetPublishedProfiles - routes.size), previous);
    await client.query('COMMIT');
   } catch (error) {
    await client.query('ROLLBACK').catch(() => {});
@@ -201,6 +203,7 @@ async function main() {
  const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
  await writePublishedIds([...routes.keys()]);
  console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
+ console.log('Published company URLs: ' + routes.size);
  const stats = await writeSnapshot(output, pages, snapshot, routes);
  await fs.cp(path.join(output, indexPath), path.join(root, 'lib', 'related-company-index'), { recursive: true });
  if (requireSnapshot && stats.enriched < minProductionEnriched) {

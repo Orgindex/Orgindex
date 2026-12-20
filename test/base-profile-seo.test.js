@@ -11,37 +11,45 @@ function idFor(n) {
  for(let i=0;i<10;i++) if (base.validId(prefix+i)) return prefix+i;
  throw Error('cannot generate test orgnr');
 }
-test('400k unique verified-format IDs, no overlap, valid XML partitions', async () => {
+test('preserves 400k published base profiles and appends beyond the former limit', async () => {
  const existing = new Map(Array.from({length: 100}, (_,i) => [idFor(i), '/bolag/' + idFor(i)]));
- const rows = Array.from({length: 400200}, (_,i) => ({orgnr:idFor(i)}));
- rows.unshift({orgnr:'9001011234'}, rows[100]);
+ const previous = Array.from({length: 400000}, (_,i) => idFor(i+101));
+ const rows = [idFor(99), idFor(100), idFor(101), idFor(400101)].map(orgnr => ({orgnr}));
  const selected = await base.selectIds({query: async (sql, params) => {
-  assert.match(sql,/LEFT JOIN published/); assert.match(sql,/c.source = 'SCB'/);
-  assert.equal(params[0].length,100); assert.equal(params[1],480000);
+  assert.match(sql,/c.orgnr > \$1/); assert.match(sql,/c.source = 'SCB'/);
+  assert.deepEqual(params,['0000000000',5000]);
   return {rows};
- }}, existing);
- assert.equal(selected.length,400000);
- const previous = await base.selectIds({query: async () => ({rows})}, existing, 200000);
- assert.deepEqual(selected.slice(0,200000), previous);
+ }}, existing, 400002, previous);
+ assert.deepEqual(selected.slice(0,400000),previous);
+ assert.deepEqual(selected.slice(400000),[idFor(100),idFor(400101)]);
+ assert.equal(selected.length,400002);
  assert.ok(selected.every(id => !existing.has(id) && base.validId(id)));
  const dir = await fs.mkdtemp(path.join(os.tmpdir(),'base-seo-test-'));
  try {
-  assert.deepEqual(await base.writeSitemaps(dir,selected), {profiles:400000,parts:16});
+  assert.deepEqual(await base.writeSitemaps(dir,selected), {profiles:400002,parts:17});
   const index = await fs.readFile(path.join(dir,'sitemap-bolag-base.xml'),'utf8');
-  assert.equal((index.match(/<sitemap>/g)||[]).length,16);
+  assert.equal((index.match(/<sitemap>/g)||[]).length,17);
   const all = [];
-  for(let i=1;i<=16;i++) {
+  for(let i=1;i<=17;i++) {
    const xml = await fs.readFile(path.join(dir,'sitemap-bolag-base-'+i+'.xml'),'utf8');
    const part = [...xml.matchAll(/<loc>https:\/\/www\.orgindex\.se\/bolag\/foretag\/(\d{10})<\/loc>/g)].map(m=>m[1]);
-   assert.equal(part.length,25000); all.push(...part);
+   assert.equal(part.length,i===17?2:25000); all.push(...part);
   }
-  assert.equal(new Set(all).size,400000);
+  assert.equal(new Set(all).size,400002);
   assert.deepEqual(all,selected);
  } finally { await fs.rm(dir,{recursive:true,force:true}); }
 });
 test('refuses incomplete selection and duplicate sitemap IDs', async () => {
- await assert.rejects(base.selectIds({query:async()=>({rows:[{orgnr:idFor(1)}]})},new Map(),2), /Not enough/);
+ await assert.rejects(base.selectIds({query:async(_, [cursor])=>({rows:cursor==='0000000000'?[{orgnr:idFor(1)}]:[]})},new Map(),2), /Not enough/);
  await assert.rejects(base.writeSitemaps('/tmp',[idFor(1),idFor(1)]),/Invalid/);
+});
+test('keeps published IDs even when the target is lower and recognizes same-address promotions', async () => {
+ const retained = [idFor(1),idFor(2),idFor(3)];
+ const sameRoute = new Map([[retained[0],'/bolag/foretag/'+retained[0]]]);
+ const changedRoute = new Map([[retained[0],'/bolag/'+retained[0]]]);
+ const client = {query:async()=>{throw Error('Unexpected database query');}};
+ assert.deepEqual(await base.selectIds(client,sameRoute,1,retained),retained.slice(1));
+ await assert.rejects(base.selectIds(client,changedRoute,1,retained),/Published company URL changed/);
 });
 test('base profile uses real identity and escaped, accurate fields', () => {
  const id=idFor(1);
