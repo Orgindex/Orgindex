@@ -84,7 +84,7 @@ function companyPage(id, [name, city, date, revenue, profit]) {
   const cityLabel = city ? ' · Ort: ' + esc(city) : '';
   const description = esc(name + (city ? ' i ' + city : '') + ': organisationsnummer och verifierade bokslutsuppgifter.');
   return '<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<title>' + title + ' – bokslut och organisationsnummer | Orgindex</title><meta name="description" content="' + description + '">' +
+    '<title>' + title + ' – org.nr ' + id.slice(0,6) + '-' + id.slice(6) + ' | Orgindex</title><meta name="description" content="' + description + '">' +
     '<meta name="robots" content="index,follow"><link rel="canonical" href="' + host + base + id + '">' +
     '<link rel="icon" href="/favicon.svg" type="image/svg+xml"></head><body><main><p><a href="/">Orgindex</a></p>' +
     '<h1>' + title + '</h1><p>Organisationsnummer: <strong>' + id.slice(0,6) + '-' + id.slice(6) + '</strong>' + cityLabel + '</p>' +
