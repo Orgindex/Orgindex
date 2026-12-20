@@ -25765,5 +25765,679 @@
         }
       ]
     }
+  },
+  "5592413735": {
+    "orgnr": "5592413735",
+    "name": "Boards on Fire AB",
+    "source": "SCB",
+    "address": "STORGATAN 82 A",
+    "coAddress": "",
+    "postalCode": "35227",
+    "city": "VÄXJÖ",
+    "sni": "62100",
+    "industryName": "Dataprogrammering",
+    "registrationDate": "2020-02-10",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "21",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "18131228",
+        "netProfit": "-2842516",
+        "profitAfterFinancialItems": "-2842516",
+        "totalAssets": "8809794",
+        "equity": "2050343"
+      },
+      {
+        "periodStart": "2020-02-10",
+        "periodEnd": "2020-08-31",
+        "netRevenue": "0",
+        "netProfit": "-7115",
+        "profitAfterFinancialItems": "-7115",
+        "totalAssets": "297985",
+        "equity": "17885"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0470524150",
+      "phoneUrl": "tel:+46470524150",
+      "website": "https://boardsonfire.com/",
+      "sources": [
+        {
+          "url": "https://boardsonfire.com/demo",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://boardsonfire.com/sv/general-conditions",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592498397": {
+    "orgnr": "5592498397",
+    "name": "Bostadsagenturen i Stockholm AB",
+    "source": "SCB",
+    "address": "PALMBLADSVÄGEN 3",
+    "coAddress": "",
+    "postalCode": "11258",
+    "city": "STOCKHOLM",
+    "sni": "68320",
+    "industryName": "Annan fastighetsförmedling och fastighetsförvaltning på uppdrag",
+    "registrationDate": "2020-03-26",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "28543707",
+        "netProfit": "805841",
+        "profitAfterFinancialItems": "1015744",
+        "totalAssets": "4645155",
+        "equity": "1406938"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "12520603",
+        "netProfit": "-585732",
+        "profitAfterFinancialItems": "-585732",
+        "totalAssets": "2742507",
+        "equity": "131732"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "10109234",
+        "netProfit": "158543",
+        "profitAfterFinancialItems": "205372",
+        "totalAssets": "2079031",
+        "equity": "217464"
+      },
+      {
+        "periodStart": "2020-03-26",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "2112947",
+        "netProfit": "33921",
+        "profitAfterFinancialItems": "43518",
+        "totalAssets": "608422",
+        "equity": "58921"
+      }
+    ],
+    "contactInfo": {
+      "phone": "086279910",
+      "phoneUrl": "tel:+4686279910",
+      "website": "https://bostadsagenturen.se/",
+      "sources": [
+        {
+          "url": "https://bostadsagenturen.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://bostadsagenturen.se/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592554967": {
+    "orgnr": "5592554967",
+    "name": "Planevo Industri AB",
+    "source": "SCB",
+    "address": "TEGELBRUKSGATAN 1",
+    "coAddress": "",
+    "postalCode": "53530",
+    "city": "KVÄNUM",
+    "sni": "25400",
+    "industryName": "Smidning och formning av metall och pulvermetallurgi",
+    "registrationDate": "2020-05-12",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "19",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "31497112",
+        "netProfit": "-430296",
+        "profitAfterFinancialItems": "-2239042",
+        "totalAssets": "14950409",
+        "equity": "2538411"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "38189668",
+        "netProfit": "7540",
+        "profitAfterFinancialItems": "1192682",
+        "totalAssets": "16567856",
+        "equity": "3968706"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "40483936",
+        "netProfit": "966473",
+        "profitAfterFinancialItems": "1780930",
+        "totalAssets": "21171817",
+        "equity": "5961166"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "25494049",
+        "netProfit": "1283234",
+        "profitAfterFinancialItems": "2352020",
+        "totalAssets": "11499590",
+        "equity": "2260792"
+      },
+      {
+        "periodStart": "2020-05-12",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "0",
+        "netProfit": "-1525",
+        "profitAfterFinancialItems": "-1525",
+        "totalAssets": "23475",
+        "equity": "23475"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0512797990",
+      "phoneUrl": "tel:+46512797990",
+      "website": "https://planevo.se/",
+      "sources": [
+        {
+          "url": "https://planevo.se/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://planevo.se/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592581226": {
+    "orgnr": "5592581226",
+    "name": "Modern Bygg MB AB",
+    "source": "SCB",
+    "address": "EKEBYVÄGEN 20",
+    "coAddress": "",
+    "postalCode": "25374",
+    "city": "HELSINGBORG",
+    "sni": "43320",
+    "industryName": "Byggnadssnickeriarbeten",
+    "registrationDate": "2020-06-03",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "6",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "7744657",
+        "netProfit": "10519",
+        "profitAfterFinancialItems": "30664",
+        "totalAssets": "1273289",
+        "equity": "35994"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "8733986",
+        "netProfit": "784121",
+        "profitAfterFinancialItems": "855603",
+        "totalAssets": "1406124",
+        "equity": "265475"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "2897409",
+        "netProfit": "-696577",
+        "profitAfterFinancialItems": "-830625",
+        "totalAssets": "553694",
+        "equity": "-518645"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "3244395",
+        "netProfit": "12418",
+        "profitAfterFinancialItems": "33123",
+        "totalAssets": "788676",
+        "equity": "177932"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "1993378",
+        "netProfit": "159113",
+        "profitAfterFinancialItems": "272453",
+        "totalAssets": "575011",
+        "equity": "185514"
+      },
+      {
+        "periodStart": "2020-06-03",
+        "periodEnd": "2020-12-31",
+        "netRevenue": "568180",
+        "netProfit": "111401",
+        "profitAfterFinancialItems": "187780",
+        "totalAssets": "351302",
+        "equity": "136401"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0767200001",
+      "phoneUrl": "tel:+46767200001",
+      "website": "https://modernbyggmbab.se/",
+      "sources": [
+        {
+          "url": "https://modernbyggmbab.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://modernbyggmbab.se/integritetspolicy/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592601354": {
+    "orgnr": "5592601354",
+    "name": "Collega Arbetsliv AB",
+    "source": "SCB",
+    "address": "KIVRA: 559260-1354",
+    "coAddress": "",
+    "postalCode": "10631",
+    "city": "STOCKHOLM",
+    "sni": "88102",
+    "industryName": "Öppna sociala insatser för personer med funktionsnedsättning",
+    "registrationDate": "2020-06-18",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "39",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "20581998",
+        "netProfit": "1348638",
+        "profitAfterFinancialItems": "2253555",
+        "totalAssets": "5671869",
+        "equity": "2085819"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "11129017",
+        "netProfit": "350168",
+        "profitAfterFinancialItems": "585263",
+        "totalAssets": "3330961",
+        "equity": "737181"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "5949750",
+        "netProfit": "151182",
+        "profitAfterFinancialItems": "270515",
+        "totalAssets": "1960171",
+        "equity": "387013"
+      },
+      {
+        "periodStart": "2021-01-01",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "904923",
+        "netProfit": "61632",
+        "profitAfterFinancialItems": "71443",
+        "totalAssets": "1141759",
+        "equity": "102788"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0852516436",
+      "phoneUrl": "tel:+46852516436",
+      "website": "https://collega.se/",
+      "sources": [
+        {
+          "url": "https://collega.se/kontakt.html",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://collega.se/kontakt.html",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592620305": {
+    "orgnr": "5592620305",
+    "name": "Form Arkitektur Stockholm AB",
+    "source": "SCB",
+    "address": "STRÖMFALLSVÄGEN 34",
+    "coAddress": "",
+    "postalCode": "13549",
+    "city": "TYRESÖ",
+    "sni": "71121",
+    "industryName": "Teknisk konsultverksamhet inom bygg- och anläggningsteknik",
+    "registrationDate": "2020-07-02",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "5",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "7154125",
+        "netProfit": "39880",
+        "profitAfterFinancialItems": "120125",
+        "totalAssets": "1908043",
+        "equity": "1054074"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "5649592",
+        "netProfit": "431344",
+        "profitAfterFinancialItems": "547682",
+        "totalAssets": "3329375",
+        "equity": "2014194"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "5148237",
+        "netProfit": "1535804",
+        "profitAfterFinancialItems": "1935161",
+        "totalAssets": "2692259",
+        "equity": "1582850"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "0",
+        "netProfit": "-1404",
+        "profitAfterFinancialItems": "-1404",
+        "totalAssets": "47046",
+        "equity": "47046"
+      },
+      {
+        "periodStart": "2020-07-02",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "0",
+        "netProfit": "-1550",
+        "profitAfterFinancialItems": "-1550",
+        "totalAssets": "48450",
+        "equity": "48450"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0101484660",
+      "phoneUrl": "tel:+46101484660",
+      "website": "https://www.bygglovstjanst.se/",
+      "sources": [
+        {
+          "url": "https://www.bygglovstjanst.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://www.bygglovstjanst.se/kontakt/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592654916": {
+    "orgnr": "5592654916",
+    "name": "Hierta Vårdcentral Vilbergen AB",
+    "source": "SCB",
+    "address": "Urbergsgatan 90",
+    "coAddress": "",
+    "postalCode": "60356",
+    "city": "NORRKÖPING",
+    "sni": "86211",
+    "industryName": "Primärvårdsmottagningar med läkare m.m.",
+    "registrationDate": "2020-07-31",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "30",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "53136515",
+        "netProfit": "240421",
+        "profitAfterFinancialItems": "6428923",
+        "totalAssets": "7078646",
+        "equity": "1549385"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "47459784",
+        "netProfit": "108051",
+        "profitAfterFinancialItems": "2653208",
+        "totalAssets": "6660271",
+        "equity": "1308964"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "42585004",
+        "netProfit": "4716",
+        "profitAfterFinancialItems": "2627817",
+        "totalAssets": "6122603",
+        "equity": "1200913"
+      },
+      {
+        "periodStart": "2022-01-01",
+        "periodEnd": "2022-12-31",
+        "netRevenue": "38470705",
+        "netProfit": "1156534",
+        "profitAfterFinancialItems": "1756901",
+        "totalAssets": "6233322",
+        "equity": "1196197"
+      },
+      {
+        "periodStart": "2020-07-31",
+        "periodEnd": "2021-12-31",
+        "netRevenue": "30433353",
+        "netProfit": "-1185337",
+        "profitAfterFinancialItems": "-1185337",
+        "totalAssets": "5961691",
+        "equity": "39663"
+      }
+    ],
+    "contactInfo": {
+      "phone": "011-338 33 00",
+      "phoneUrl": "tel:+46113383300",
+      "website": "https://www.hierta.se/",
+      "sources": [
+        {
+          "url": "https://www.hierta.se/om-hierta-v%C3%A5rdcentral/transparens",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://www.hierta.se/om-hierta-v%C3%A5rdcentral/transparens",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
+  },
+  "5592680739": {
+    "orgnr": "5592680739",
+    "name": "A.R.C Fastighetspartner AB",
+    "source": "SCB",
+    "address": "BOX 3053",
+    "coAddress": "",
+    "postalCode": "35033",
+    "city": "VÄXJÖ",
+    "sni": "68320",
+    "industryName": "Annan fastighetsförmedling och fastighetsförvaltning på uppdrag",
+    "registrationDate": "2020-08-24",
+    "employeesStatus": "available",
+    "businessDescription": null,
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "110",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "112890935",
+        "netProfit": "6655",
+        "profitAfterFinancialItems": "62511",
+        "totalAssets": "34488347",
+        "equity": "9001167"
+      },
+      {
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "80560103",
+        "netProfit": "97798",
+        "profitAfterFinancialItems": "263391",
+        "totalAssets": "24007164",
+        "equity": "6801262"
+      },
+      {
+        "periodStart": "2023-01-01",
+        "periodEnd": "2023-12-31",
+        "netRevenue": "59648896",
+        "netProfit": "-17368",
+        "profitAfterFinancialItems": "-5691",
+        "totalAssets": "15601695",
+        "equity": "4203463"
+      }
+    ],
+    "contactInfo": {
+      "phone": "0105514700",
+      "phoneUrl": "tel:+46105514700",
+      "website": "https://arcfast.se/",
+      "sources": [
+        {
+          "url": "https://arcfast.se/kontakt/",
+          "name": "Företagets egen webbplats",
+          "checkedAt": "2026-12-20",
+          "fields": [
+            "phone"
+          ]
+        },
+        {
+          "name": "Företagets egen webbplats",
+          "url": "https://arcfast.se/gdpr-policy/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "website"
+          ]
+        }
+      ],
+      "status": "available"
+    }
   }
 }
