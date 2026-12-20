@@ -80,6 +80,7 @@
  <div><h2>Ekonomisk utveckling</h2></div>
  <article class="card financial-chart" aria-labelledby="financial-chart-heading">
   <h3 id="financial-chart-heading">Omsättning och resultat</h3>
+  <p class="source-note" id="financial-coverage" hidden></p>
   <div class="empty" id="financial-chart">Bokslutsuppgifter saknas ännu</div>
  </article>
  <section class="card latest-financial" id="latest-financial" aria-labelledby="latest-financial-year" hidden>
@@ -142,6 +143,15 @@
  showRoundedAmount('latest-assets', summary.totalAssets);
  showRoundedAmount('latest-equity', summary.equity);
  document.getElementById('latest-financial').hidden = false;
+
+ const coverageNote = document.getElementById('financial-coverage');
+ const periods = rows.map(([end]) => end.length === 4 ? end : end.slice(0, 7));
+ const firstPeriod = periods[0];
+ const lastPeriod = periods[periods.length - 1];
+ const range = firstPeriod === lastPeriod ? firstPeriod : firstPeriod + '–' + lastPeriod;
+ coverageNote.textContent = rows.length + (rows.length === 1 ? ' bokslutsperiod' : ' bokslutsperioder')
+  + ' visas (' + range + '). Uppgifter för övriga perioder visas inte här.';
+ coverageNote.hidden = false;
 
  const note = document.getElementById('financial-note');
  note.textContent = 'Bokslut för det enskilda bolaget · Källa: ';
@@ -619,9 +629,7 @@ const inMillions = value => {
 if (accounts.length) {
  const accountsSource = 'https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/nedladdningsbarafiler.2517.html';
  showCompanyOverview(accounts[0], 'Bolagsverket', accountsSource);
- const firstYear = Number(accounts[0].periodEnd.slice(0, 4)) - 9;
  const rows = accounts
-  .filter(account => Number(account.periodEnd.slice(0, 4)) >= firstYear)
   .map(account => [account.periodEnd, inMillions(account.netRevenue), inMillions(account.netProfit), inMillions(account.totalAssets), inMillions(account.equity), inMillions(account.profitAfterFinancialItems)])
   .reverse();
  showFinancial(rows, 'Bolagsverket', accountsSource, accounts[0]);
