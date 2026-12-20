@@ -22,7 +22,13 @@ async function request(query, { available = true, method = 'GET', annualAccounts
   orgnr:query.orgnr, name:'Test & Företag AB', city:'Luleå', address:'Testgatan 1',
   postalCode:'97231', source:'SCB', registrationDate:'2016-03-04',
   businessDescription:'Testar <mätinstrument>.', latestEmployees:{ count:'9' },
-  contactInfo:{ phone:'0920-123456', phoneUrl:'tel:+46920123456', website:'https://test.example/' },
+  contactInfo:{ phone:'0920-123456', phoneUrl:'tel:+46920123456', website:'https://test.example/',
+   visitingAddress:'Hamngatan & 1', deliveryAddress:'Port 4',
+   sources:[{name:'Officiell kontaktsida',url:'https://test.example/kontakt',fields:['phone','website'],checkedAt:'2026-12-19'}] },
+  parentCompany:{orgnr:'5566370036',name:'Test Moder AB',sourceName:'Verifierat bokslut',sourceUrl:'https://test.example/report'},
+  subsidiaries:[{orgnr:'5569430720',name:'Test Dotter AB'}],
+  beneficialOwnership:{status:'reported',sourceName:'Offentlig källa',sourceUrl:'https://test.example/owners',
+   owners:[{name:'Ägare i provdata', controlExtent:'25 procent', privateReference:'INTERNAL-TEST'}]},
   annualAccounts:annualAccounts ?? [{periodEnd, netRevenue:'1234', netProfit:'-23', totalAssets:'4000', equity:'0'}],
  };
  const module = {exports:{}};
@@ -58,9 +64,17 @@ test('existing base and legacy URLs serve the full public profile and readable b
   assert.match(main,/Testar &lt;mätinstrument&gt;\./);
   assert.match(main,/tel:\+46920123456/);
   assert.match(main,/href="https:\/\/test.example\/"/);
+  assert.match(main,/<dl class="contact-links" id="company-contact-details"><div><dt>Besöksadress<\/dt><dd>Hamngatan &amp; 1<\/dd>/);
+  assert.match(main,/<dt>Godsleverans<\/dt><dd>Port 4<\/dd>/);
+  assert.match(main,/id="company-contact-source">Källa: <a href="https:\/\/test.example\/kontakt"/);
+  assert.match(main,/id="parent-company-link" href="\/foretag\.html\?orgnr=5566370036">Test Moder AB<\/a>/);
+  assert.match(main,/id="company-subsidiaries"><li><a href="\/foretag\.html\?orgnr=5569430720">Test Dotter AB<\/a>/);
+  assert.match(main,/id="beneficial-owners-list"><div><dt>Ägare i provdata<\/dt><dd>Kontroll: 25 procent<\/dd><\/div>/);
+  assert.doesNotMatch(response.body,/INTERNAL-TEST/);
   assert.match(main,/Verifierade bokslut från Bolagsverket/);
   assert.match(main,/<th>Eget kapital<\/th>/);
   assert.match(main,/2026-08-31/);
+  assert.equal((response.body.match(/src="\/orgindex-analytics\.js"/g) ?? []).length,1);
  }
 });
 
@@ -73,6 +87,7 @@ test('the established address continues to serve published facts when the live p
  assert.match(base.body,/<td>1\s234<\/td>/);
  assert.match(legacy.body,/Företaget i korthet/);
  assert.match(legacy.body,/NT i Luleå AB/);
+ assert.equal((legacy.body.match(/src="\/orgindex-analytics\.js"/g) ?? []).length,1);
  for (const legacy of ['1','pilot']) {
   const {response,calls} = await request({orgnr:'5000000000',legacy});
   assert.equal(response.statusCode,404);
