@@ -6,6 +6,7 @@ const readyProfiles = require('../lib/ready-profile-snapshot');
 const baseProfiles = require('../lib/base-profile-seo');
 const inPlaceProfiles = require('../lib/in-place-company-profiles');
 const verifiedBatch = require('../lib/verified-profile-batch.cjs');
+const { render } = require('../lib/canonical-company.cjs');
 const { industries } = require('../data/sni-2025.json');
 
 const host = 'https://www.orgindex.se';
@@ -14,6 +15,7 @@ const orgPattern = /^5[0-9]{9}$/;
 const root = path.join(__dirname, '../lib/orgindex-seo-extra-data');
 const cache = new Map();
 let staticIds;
+let profileTemplate;
 function isStaticProfile(id) {
   if (!staticIds) {
     const xml = fs.readFileSync(path.join(__dirname, '../sitemap-bolag.xml'), 'utf8');
@@ -56,17 +58,23 @@ const initialPeers = new Map([
   ['5569296469', '5569430720']
 ]);
 
-function relatedSection(id) {
+function relatedPeers(id) {
   const match = relatedById.get(id);
-  if (!match) return '';
-  const [sni, town, all] = match;
+  if (!match) return [];
+  const [, , all] = match;
   const offset = all.findIndex(([orgnr]) => orgnr === id);
   const preferred = initialPeers.get(id);
   const peers = [...all.slice(offset + 1), ...all.slice(0, offset)];
   const first = peers.find(([peer]) => peer === preferred);
   const chosen = first ? [first, ...peers.filter(([peer]) => peer !== preferred)] : peers;
-  const items = chosen.slice(0, 4).map(([peer, name, extra]) =>
-    relatedCompanyItem(peer, name, (extra === 1 ? base : '/bolag/') + peer)).join('');
+  return chosen.slice(0, 4).map(([peer, name, extra]) => [(extra === 1 ? base : '/bolag/') + peer, name]);
+}
+
+function relatedSection(id) {
+  const match = relatedById.get(id);
+  if (!match) return '';
+  const [sni, town] = match;
+  const items = relatedPeers(id).map(([route, name]) => relatedCompanyItem(route.slice(-10), name, route)).join('');
   return '<section aria-labelledby="related-companies"><h2 id="related-companies">Företag i samma registrerade bransch och ort</h2>' +
     '<p>' + esc(relatedLabels[sni]) + ' · ' + esc(town) + '</p><ul>' + items + '</ul></section>';
 }
@@ -86,6 +94,21 @@ function companyPage(id, [name, city, date, revenue, profit]) {
     '<p><a href="/foretag.html?orgnr=' + id + '">Se diagram och fler företagsuppgifter</a></p>' + relatedSection(id) + '</main></body></html>';
 }
 
+async function fullCompanyPage(id, route, bookedPeriod) {
+  try {
+    const company = await require('./company').loadDatabaseCompany(id);
+    if (!company) return null;
+    // Keep serving an existing verified report until the live data can supply it.
+    if (bookedPeriod && !company.annualAccounts.some(account => account.periodEnd === bookedPeriod &&
+      account.netRevenue != null && account.netProfit != null)) return null;
+    profileTemplate ||= fs.readFileSync(path.join(__dirname, '../foretag.html'), 'utf8');
+    return render(profileTemplate, route, company, relatedPeers(id), { live: true }).html;
+  } catch (error) {
+    console.error('Orgindex full SEO profile could not be served:', error.code || error.name);
+    return null;
+  }
+}
+
 module.exports = async (req, res) => {
   function send(status, mime, body, cacheable = false) {
     res.statusCode = status;
@@ -103,7 +126,26 @@ module.exports = async (req, res) => {
   const id = req.query?.orgnr;
   const part = req.query?.part;
   const ready = req.query?.ready;
+  const legacy = req.query?.legacy;
   try {
+    if (legacy !== undefined) {
+      if (!['1', 'pilot'].includes(legacy) || part !== undefined || ready !== undefined ||
+        typeof id !== 'string' || !orgPattern.test(id)) return msg(404, 'Företagssidan hittades inte');
+      const directory = legacy === 'pilot' ? 'seo-pilot-pages' : 'seo-company-pages';
+      const route = '/bolag/' + id;
+      let original;
+      try {
+        original = fs.readFileSync(path.join(__dirname, '..', directory, id + '.html'), 'utf8');
+      } catch (error) {
+        if (error.code === 'ENOENT') return msg(404, 'Företagssidan hittades inte');
+        throw error;
+      }
+      if (!original.includes('rel="canonical" href="' + host + route + '"')) return msg(404, 'Företagssidan hittades inte');
+      const verified = verifiedBatch.page(route);
+      const bookedPeriod = original.match(/Räkenskapsperioden slutade (\d{4}-\d{2}-\d{2})/)?.[1];
+      const current = verified ?? await fullCompanyPage(id, route, bookedPeriod);
+      return send(200, 'text/html', current ?? original, true);
+    }
     if (ready !== undefined) {
       if (ready !== '1' || id !== undefined || part !== undefined) return msg(404, 'Företagssidan hittades inte');
       return send(200, 'application/xml', readyProfiles.sitemap(), true);
@@ -121,7 +163,8 @@ module.exports = async (req, res) => {
     const entries = load(bucket(id));
     if (Object.hasOwn(entries, id)) {
       const upgraded = inPlaceProfiles.page(id);
-      return send(200, 'text/html', upgraded ?? companyPage(id, entries[id]), true);
+      const current = upgraded ?? await fullCompanyPage(id, base + id, entries[id][2]);
+      return send(200, 'text/html', current ?? companyPage(id, entries[id]), true);
     }
     // Preserve the established canonical URL for existing static company pages.
     if (isStaticProfile(id)) {
@@ -132,7 +175,8 @@ module.exports = async (req, res) => {
     }
     const company = await baseProfiles.lookup(id);
     if (!company) return msg(404, 'Företagssidan hittades inte');
-    return send(200, 'text/html', baseProfiles.page(id, company, industries), true);
+    const current = await fullCompanyPage(id, base + id, company.period_end);
+    return send(200, 'text/html', current ?? baseProfiles.page(id, company, industries), true);
   } catch (error) {
     console.error('Orgindex SEO snapshot could not be served:', error.code || error.name);
     return msg(503, 'Sidan kunde inte öppnas just nu');

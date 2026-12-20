@@ -36,7 +36,7 @@
       ]
     },
     "api/company-seo-extra.js": {
-      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html,sitemap-bolag.xml}"
+      "includeFiles": "{lib/orgindex-seo-extra-data/*.b64,foretag.html,sitemap-bolag.xml,seo-company-pages/*.html,seo-pilot-pages/*.html}"
     },
     "api/profile-queue-start.js": {
       "includeFiles": "lib/profile-queue-published.json"
@@ -61,407 +61,407 @@
   "rewrites": [
     {
       "source": "/bolag/5561592048",
-      "destination": "/seo-pilot-pages/5561592048.html"
+      "destination": "/api/company-seo-extra?orgnr=5561592048&legacy=pilot"
     },
     {
       "source": "/bolag/5566733472",
-      "destination": "/seo-pilot-pages/5566733472.html"
+      "destination": "/api/company-seo-extra?orgnr=5566733472&legacy=pilot"
     },
     {
       "source": "/bolag/5568257850",
-      "destination": "/seo-pilot-pages/5568257850.html"
+      "destination": "/api/company-seo-extra?orgnr=5568257850&legacy=pilot"
     },
     {
       "source": "/bolag/5560673195",
-      "destination": "/seo-pilot-pages/5560673195.html"
+      "destination": "/api/company-seo-extra?orgnr=5560673195&legacy=pilot"
     },
     {
       "source": "/bolag/5560954462",
-      "destination": "/seo-pilot-pages/5560954462.html"
+      "destination": "/api/company-seo-extra?orgnr=5560954462&legacy=pilot"
     },
     {
       "source": "/bolag/5562073568",
-      "destination": "/seo-pilot-pages/5562073568.html"
+      "destination": "/api/company-seo-extra?orgnr=5562073568&legacy=pilot"
     },
     {
       "source": "/bolag/5562480813",
-      "destination": "/seo-pilot-pages/5562480813.html"
+      "destination": "/api/company-seo-extra?orgnr=5562480813&legacy=pilot"
     },
     {
       "source": "/bolag/5562818285",
-      "destination": "/seo-pilot-pages/5562818285.html"
+      "destination": "/api/company-seo-extra?orgnr=5562818285&legacy=pilot"
     },
     {
       "source": "/bolag/5563719664",
-      "destination": "/seo-pilot-pages/5563719664.html"
+      "destination": "/api/company-seo-extra?orgnr=5563719664&legacy=pilot"
     },
     {
       "source": "/bolag/5563762953",
-      "destination": "/seo-pilot-pages/5563762953.html"
+      "destination": "/api/company-seo-extra?orgnr=5563762953&legacy=pilot"
     },
     {
       "source": "/bolag/5563808194",
-      "destination": "/seo-pilot-pages/5563808194.html"
+      "destination": "/api/company-seo-extra?orgnr=5563808194&legacy=pilot"
     },
     {
       "source": "/bolag/5564493400",
-      "destination": "/seo-pilot-pages/5564493400.html"
+      "destination": "/api/company-seo-extra?orgnr=5564493400&legacy=pilot"
     },
     {
       "source": "/bolag/5565054482",
-      "destination": "/seo-pilot-pages/5565054482.html"
+      "destination": "/api/company-seo-extra?orgnr=5565054482&legacy=pilot"
     },
     {
       "source": "/bolag/5565126223",
-      "destination": "/seo-pilot-pages/5565126223.html"
+      "destination": "/api/company-seo-extra?orgnr=5565126223&legacy=pilot"
     },
     {
       "source": "/bolag/5565332516",
-      "destination": "/seo-pilot-pages/5565332516.html"
+      "destination": "/api/company-seo-extra?orgnr=5565332516&legacy=pilot"
     },
     {
       "source": "/bolag/5565400800",
-      "destination": "/seo-pilot-pages/5565400800.html"
+      "destination": "/api/company-seo-extra?orgnr=5565400800&legacy=pilot"
     },
     {
       "source": "/bolag/5565865366",
-      "destination": "/seo-pilot-pages/5565865366.html"
+      "destination": "/api/company-seo-extra?orgnr=5565865366&legacy=pilot"
     },
     {
       "source": "/bolag/5566285614",
-      "destination": "/seo-pilot-pages/5566285614.html"
+      "destination": "/api/company-seo-extra?orgnr=5566285614&legacy=pilot"
     },
     {
       "source": "/bolag/5566596630",
-      "destination": "/seo-pilot-pages/5566596630.html"
+      "destination": "/api/company-seo-extra?orgnr=5566596630&legacy=pilot"
     },
     {
       "source": "/bolag/5566623962",
-      "destination": "/seo-pilot-pages/5566623962.html"
+      "destination": "/api/company-seo-extra?orgnr=5566623962&legacy=pilot"
     },
     {
       "source": "/bolag/5566630793",
-      "destination": "/seo-pilot-pages/5566630793.html"
+      "destination": "/api/company-seo-extra?orgnr=5566630793&legacy=pilot"
     },
     {
       "source": "/bolag/5566945506",
-      "destination": "/seo-pilot-pages/5566945506.html"
+      "destination": "/api/company-seo-extra?orgnr=5566945506&legacy=pilot"
     },
     {
       "source": "/bolag/5567294789",
-      "destination": "/seo-pilot-pages/5567294789.html"
+      "destination": "/api/company-seo-extra?orgnr=5567294789&legacy=pilot"
     },
     {
       "source": "/bolag/5567305270",
-      "destination": "/seo-pilot-pages/5567305270.html"
+      "destination": "/api/company-seo-extra?orgnr=5567305270&legacy=pilot"
     },
     {
       "source": "/bolag/5567402192",
-      "destination": "/seo-pilot-pages/5567402192.html"
+      "destination": "/api/company-seo-extra?orgnr=5567402192&legacy=pilot"
     },
     {
       "source": "/bolag/5568195928",
-      "destination": "/seo-pilot-pages/5568195928.html"
+      "destination": "/api/company-seo-extra?orgnr=5568195928&legacy=pilot"
     },
     {
       "source": "/bolag/5568199730",
-      "destination": "/seo-pilot-pages/5568199730.html"
+      "destination": "/api/company-seo-extra?orgnr=5568199730&legacy=pilot"
     },
     {
       "source": "/bolag/5568289135",
-      "destination": "/seo-pilot-pages/5568289135.html"
+      "destination": "/api/company-seo-extra?orgnr=5568289135&legacy=pilot"
     },
     {
       "source": "/bolag/5568435738",
-      "destination": "/seo-pilot-pages/5568435738.html"
+      "destination": "/api/company-seo-extra?orgnr=5568435738&legacy=pilot"
     },
     {
       "source": "/bolag/5568443641",
-      "destination": "/seo-pilot-pages/5568443641.html"
+      "destination": "/api/company-seo-extra?orgnr=5568443641&legacy=pilot"
     },
     {
       "source": "/bolag/5568451537",
-      "destination": "/seo-pilot-pages/5568451537.html"
+      "destination": "/api/company-seo-extra?orgnr=5568451537&legacy=pilot"
     },
     {
       "source": "/bolag/5568493240",
-      "destination": "/seo-pilot-pages/5568493240.html"
+      "destination": "/api/company-seo-extra?orgnr=5568493240&legacy=pilot"
     },
     {
       "source": "/bolag/5568493414",
-      "destination": "/seo-pilot-pages/5568493414.html"
+      "destination": "/api/company-seo-extra?orgnr=5568493414&legacy=pilot"
     },
     {
       "source": "/bolag/5568512601",
-      "destination": "/seo-pilot-pages/5568512601.html"
+      "destination": "/api/company-seo-extra?orgnr=5568512601&legacy=pilot"
     },
     {
       "source": "/bolag/5568529209",
-      "destination": "/seo-pilot-pages/5568529209.html"
+      "destination": "/api/company-seo-extra?orgnr=5568529209&legacy=pilot"
     },
     {
       "source": "/bolag/5568546575",
-      "destination": "/seo-pilot-pages/5568546575.html"
+      "destination": "/api/company-seo-extra?orgnr=5568546575&legacy=pilot"
     },
     {
       "source": "/bolag/5568616451",
-      "destination": "/seo-pilot-pages/5568616451.html"
+      "destination": "/api/company-seo-extra?orgnr=5568616451&legacy=pilot"
     },
     {
       "source": "/bolag/5568633449",
-      "destination": "/seo-pilot-pages/5568633449.html"
+      "destination": "/api/company-seo-extra?orgnr=5568633449&legacy=pilot"
     },
     {
       "source": "/bolag/5568690043",
-      "destination": "/seo-pilot-pages/5568690043.html"
+      "destination": "/api/company-seo-extra?orgnr=5568690043&legacy=pilot"
     },
     {
       "source": "/bolag/5568704240",
-      "destination": "/seo-pilot-pages/5568704240.html"
+      "destination": "/api/company-seo-extra?orgnr=5568704240&legacy=pilot"
     },
     {
       "source": "/bolag/5568706526",
-      "destination": "/seo-pilot-pages/5568706526.html"
+      "destination": "/api/company-seo-extra?orgnr=5568706526&legacy=pilot"
     },
     {
       "source": "/bolag/5568724339",
-      "destination": "/seo-pilot-pages/5568724339.html"
+      "destination": "/api/company-seo-extra?orgnr=5568724339&legacy=pilot"
     },
     {
       "source": "/bolag/5568768310",
-      "destination": "/seo-pilot-pages/5568768310.html"
+      "destination": "/api/company-seo-extra?orgnr=5568768310&legacy=pilot"
     },
     {
       "source": "/bolag/5568779176",
-      "destination": "/seo-pilot-pages/5568779176.html"
+      "destination": "/api/company-seo-extra?orgnr=5568779176&legacy=pilot"
     },
     {
       "source": "/bolag/5568787922",
-      "destination": "/seo-pilot-pages/5568787922.html"
+      "destination": "/api/company-seo-extra?orgnr=5568787922&legacy=pilot"
     },
     {
       "source": "/bolag/5568790421",
-      "destination": "/seo-pilot-pages/5568790421.html"
+      "destination": "/api/company-seo-extra?orgnr=5568790421&legacy=pilot"
     },
     {
       "source": "/bolag/5568798226",
-      "destination": "/seo-pilot-pages/5568798226.html"
+      "destination": "/api/company-seo-extra?orgnr=5568798226&legacy=pilot"
     },
     {
       "source": "/bolag/5568802341",
-      "destination": "/seo-pilot-pages/5568802341.html"
+      "destination": "/api/company-seo-extra?orgnr=5568802341&legacy=pilot"
     },
     {
       "source": "/bolag/5568833312",
-      "destination": "/seo-pilot-pages/5568833312.html"
+      "destination": "/api/company-seo-extra?orgnr=5568833312&legacy=pilot"
     },
     {
       "source": "/bolag/5568834732",
-      "destination": "/seo-pilot-pages/5568834732.html"
+      "destination": "/api/company-seo-extra?orgnr=5568834732&legacy=pilot"
     },
     {
       "source": "/bolag/5568867823",
-      "destination": "/seo-pilot-pages/5568867823.html"
+      "destination": "/api/company-seo-extra?orgnr=5568867823&legacy=pilot"
     },
     {
       "source": "/bolag/5568870348",
-      "destination": "/seo-pilot-pages/5568870348.html"
+      "destination": "/api/company-seo-extra?orgnr=5568870348&legacy=pilot"
     },
     {
       "source": "/bolag/5568881774",
-      "destination": "/seo-pilot-pages/5568881774.html"
+      "destination": "/api/company-seo-extra?orgnr=5568881774&legacy=pilot"
     },
     {
       "source": "/bolag/5568885114",
-      "destination": "/seo-pilot-pages/5568885114.html"
+      "destination": "/api/company-seo-extra?orgnr=5568885114&legacy=pilot"
     },
     {
       "source": "/bolag/5568889082",
-      "destination": "/seo-pilot-pages/5568889082.html"
+      "destination": "/api/company-seo-extra?orgnr=5568889082&legacy=pilot"
     },
     {
       "source": "/bolag/5568927692",
-      "destination": "/seo-pilot-pages/5568927692.html"
+      "destination": "/api/company-seo-extra?orgnr=5568927692&legacy=pilot"
     },
     {
       "source": "/bolag/5568950405",
-      "destination": "/seo-pilot-pages/5568950405.html"
+      "destination": "/api/company-seo-extra?orgnr=5568950405&legacy=pilot"
     },
     {
       "source": "/bolag/5568957756",
-      "destination": "/seo-pilot-pages/5568957756.html"
+      "destination": "/api/company-seo-extra?orgnr=5568957756&legacy=pilot"
     },
     {
       "source": "/bolag/5568962749",
-      "destination": "/seo-pilot-pages/5568962749.html"
+      "destination": "/api/company-seo-extra?orgnr=5568962749&legacy=pilot"
     },
     {
       "source": "/bolag/5568968159",
-      "destination": "/seo-pilot-pages/5568968159.html"
+      "destination": "/api/company-seo-extra?orgnr=5568968159&legacy=pilot"
     },
     {
       "source": "/bolag/5568984024",
-      "destination": "/seo-pilot-pages/5568984024.html"
+      "destination": "/api/company-seo-extra?orgnr=5568984024&legacy=pilot"
     },
     {
       "source": "/bolag/5569002453",
-      "destination": "/seo-pilot-pages/5569002453.html"
+      "destination": "/api/company-seo-extra?orgnr=5569002453&legacy=pilot"
     },
     {
       "source": "/bolag/5569020257",
-      "destination": "/seo-pilot-pages/5569020257.html"
+      "destination": "/api/company-seo-extra?orgnr=5569020257&legacy=pilot"
     },
     {
       "source": "/bolag/5569058489",
-      "destination": "/seo-pilot-pages/5569058489.html"
+      "destination": "/api/company-seo-extra?orgnr=5569058489&legacy=pilot"
     },
     {
       "source": "/bolag/5569060758",
-      "destination": "/seo-pilot-pages/5569060758.html"
+      "destination": "/api/company-seo-extra?orgnr=5569060758&legacy=pilot"
     },
     {
       "source": "/bolag/5569131757",
-      "destination": "/seo-pilot-pages/5569131757.html"
+      "destination": "/api/company-seo-extra?orgnr=5569131757&legacy=pilot"
     },
     {
       "source": "/bolag/5569195380",
-      "destination": "/seo-pilot-pages/5569195380.html"
+      "destination": "/api/company-seo-extra?orgnr=5569195380&legacy=pilot"
     },
     {
       "source": "/bolag/5569272874",
-      "destination": "/seo-pilot-pages/5569272874.html"
+      "destination": "/api/company-seo-extra?orgnr=5569272874&legacy=pilot"
     },
     {
       "source": "/bolag/5569273799",
-      "destination": "/seo-pilot-pages/5569273799.html"
+      "destination": "/api/company-seo-extra?orgnr=5569273799&legacy=pilot"
     },
     {
       "source": "/bolag/5569284473",
-      "destination": "/seo-pilot-pages/5569284473.html"
+      "destination": "/api/company-seo-extra?orgnr=5569284473&legacy=pilot"
     },
     {
       "source": "/bolag/5569306318",
-      "destination": "/seo-pilot-pages/5569306318.html"
+      "destination": "/api/company-seo-extra?orgnr=5569306318&legacy=pilot"
     },
     {
       "source": "/bolag/5569328494",
-      "destination": "/seo-pilot-pages/5569328494.html"
+      "destination": "/api/company-seo-extra?orgnr=5569328494&legacy=pilot"
     },
     {
       "source": "/bolag/5569338501",
-      "destination": "/seo-pilot-pages/5569338501.html"
+      "destination": "/api/company-seo-extra?orgnr=5569338501&legacy=pilot"
     },
     {
       "source": "/bolag/5569352478",
-      "destination": "/seo-pilot-pages/5569352478.html"
+      "destination": "/api/company-seo-extra?orgnr=5569352478&legacy=pilot"
     },
     {
       "source": "/bolag/5569353062",
-      "destination": "/seo-pilot-pages/5569353062.html"
+      "destination": "/api/company-seo-extra?orgnr=5569353062&legacy=pilot"
     },
     {
       "source": "/bolag/5569363350",
-      "destination": "/seo-pilot-pages/5569363350.html"
+      "destination": "/api/company-seo-extra?orgnr=5569363350&legacy=pilot"
     },
     {
       "source": "/bolag/5569381311",
-      "destination": "/seo-pilot-pages/5569381311.html"
+      "destination": "/api/company-seo-extra?orgnr=5569381311&legacy=pilot"
     },
     {
       "source": "/bolag/5569439218",
-      "destination": "/seo-pilot-pages/5569439218.html"
+      "destination": "/api/company-seo-extra?orgnr=5569439218&legacy=pilot"
     },
     {
       "source": "/bolag/5569470130",
-      "destination": "/seo-pilot-pages/5569470130.html"
+      "destination": "/api/company-seo-extra?orgnr=5569470130&legacy=pilot"
     },
     {
       "source": "/bolag/5569470924",
-      "destination": "/seo-pilot-pages/5569470924.html"
+      "destination": "/api/company-seo-extra?orgnr=5569470924&legacy=pilot"
     },
     {
       "source": "/bolag/5569493215",
-      "destination": "/seo-pilot-pages/5569493215.html"
+      "destination": "/api/company-seo-extra?orgnr=5569493215&legacy=pilot"
     },
     {
       "source": "/bolag/5569498487",
-      "destination": "/seo-pilot-pages/5569498487.html"
+      "destination": "/api/company-seo-extra?orgnr=5569498487&legacy=pilot"
     },
     {
       "source": "/bolag/5569520678",
-      "destination": "/seo-pilot-pages/5569520678.html"
+      "destination": "/api/company-seo-extra?orgnr=5569520678&legacy=pilot"
     },
     {
       "source": "/bolag/5569527038",
-      "destination": "/seo-pilot-pages/5569527038.html"
+      "destination": "/api/company-seo-extra?orgnr=5569527038&legacy=pilot"
     },
     {
       "source": "/bolag/5569575714",
-      "destination": "/seo-pilot-pages/5569575714.html"
+      "destination": "/api/company-seo-extra?orgnr=5569575714&legacy=pilot"
     },
     {
       "source": "/bolag/5569609943",
-      "destination": "/seo-pilot-pages/5569609943.html"
+      "destination": "/api/company-seo-extra?orgnr=5569609943&legacy=pilot"
     },
     {
       "source": "/bolag/5569644163",
-      "destination": "/seo-pilot-pages/5569644163.html"
+      "destination": "/api/company-seo-extra?orgnr=5569644163&legacy=pilot"
     },
     {
       "source": "/bolag/5569694689",
-      "destination": "/seo-pilot-pages/5569694689.html"
+      "destination": "/api/company-seo-extra?orgnr=5569694689&legacy=pilot"
     },
     {
       "source": "/bolag/5569704504",
-      "destination": "/seo-pilot-pages/5569704504.html"
+      "destination": "/api/company-seo-extra?orgnr=5569704504&legacy=pilot"
     },
     {
       "source": "/bolag/5569708687",
-      "destination": "/seo-pilot-pages/5569708687.html"
+      "destination": "/api/company-seo-extra?orgnr=5569708687&legacy=pilot"
     },
     {
       "source": "/bolag/5569713984",
-      "destination": "/seo-pilot-pages/5569713984.html"
+      "destination": "/api/company-seo-extra?orgnr=5569713984&legacy=pilot"
     },
     {
       "source": "/bolag/5569718280",
-      "destination": "/seo-pilot-pages/5569718280.html"
+      "destination": "/api/company-seo-extra?orgnr=5569718280&legacy=pilot"
     },
     {
       "source": "/bolag/5569776247",
-      "destination": "/seo-pilot-pages/5569776247.html"
+      "destination": "/api/company-seo-extra?orgnr=5569776247&legacy=pilot"
     },
     {
       "source": "/bolag/5569791626",
-      "destination": "/seo-pilot-pages/5569791626.html"
+      "destination": "/api/company-seo-extra?orgnr=5569791626&legacy=pilot"
     },
     {
       "source": "/bolag/5569806366",
-      "destination": "/seo-pilot-pages/5569806366.html"
+      "destination": "/api/company-seo-extra?orgnr=5569806366&legacy=pilot"
     },
     {
       "source": "/bolag/5569814923",
-      "destination": "/seo-pilot-pages/5569814923.html"
+      "destination": "/api/company-seo-extra?orgnr=5569814923&legacy=pilot"
     },
     {
       "source": "/bolag/5569823411",
-      "destination": "/seo-pilot-pages/5569823411.html"
+      "destination": "/api/company-seo-extra?orgnr=5569823411&legacy=pilot"
     },
     {
       "source": "/bolag/5569829368",
-      "destination": "/seo-pilot-pages/5569829368.html"
+      "destination": "/api/company-seo-extra?orgnr=5569829368&legacy=pilot"
     },
     {
       "source": "/bolag/5569830564",
-      "destination": "/seo-pilot-pages/5569830564.html"
+      "destination": "/api/company-seo-extra?orgnr=5569830564&legacy=pilot"
     },
     {
       "source": "/bolag/5569834285",
-      "destination": "/seo-pilot-pages/5569834285.html"
+      "destination": "/api/company-seo-extra?orgnr=5569834285&legacy=pilot"
     },
     {
       "source": "/bolag/:orgnr(\\d{10})",
-      "destination": "/seo-company-pages/:orgnr.html"
+      "destination": "/api/company-seo-extra?orgnr=:orgnr&legacy=1"
     },
     {
       "source": "/bolag/foretag/:orgnr(\\d{10})",

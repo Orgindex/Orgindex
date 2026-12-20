@@ -51,5 +51,23 @@ test('base profile uses real identity and escaped, accurate fields', () => {
  assert.match(result,/Test &amp; &lt;Company&gt;/);
  assert.match(result,/Elinstallationer/); assert.match(result,/Källa: SCB/);
  assert.ok(!result.includes('Nettoomsättning'));
+ assert.doesNotMatch(result, /Postadress|Registrerat|Senaste tillgängliga bokslut/);
  assert.throws(()=>base.page(id,{orgnr:idFor(2)},{}),/Invalid/);
+});
+test('base profile serves source-backed registration, postal address and financial values as HTML', () => {
+ const id = idFor(1);
+ const company = {
+  orgnr: id, name: 'Testbolag AB', city: 'Göteborg', sni: '43210',
+  address: 'A & B 1', postal_code: '41101', registration_date: '2016-03-04',
+  period_end: '2025-08-31', net_revenue: '0', net_profit: '-1234.5', total_assets: '9999999999999999',
+ };
+ const html = base.page(id, company, {});
+ assert.match(html, /<dt>Postadress<\/dt><dd>A &amp; B 1, 41101 Göteborg<\/dd>/);
+ assert.match(html, /<dt>Registrerat<\/dt><dd><time datetime="2016-03-04">2016<\/time><\/dd>/);
+ assert.match(html, /<time datetime="2025-08-31">2025-08-31<\/time>/);
+ assert.match(html, /<dt>Nettoomsättning<\/dt><dd>0 kr<\/dd>/);
+ assert.match(html, /<dt>Årets resultat<\/dt><dd>[−-]1\s234,5 kr<\/dd>/);
+ assert.match(html, /<dt>Summa tillgångar<\/dt><dd>9\s999\s999\s999\s999\s999 kr<\/dd>/);
+ assert.doesNotMatch(html, /Eget kapital/);
+ assert.match(html, /Källa: Bolagsverket/);
 });
