@@ -28,6 +28,7 @@ function clientFor({ failAt, noKnownSites } = {}) {
  const saved = [];
  const retries = new Set();
  const commits = [];
+ const selections = [];
  const client = {
   async query(sql, params) {
    if (sql === 'BEGIN') {
@@ -48,6 +49,7 @@ function clientFor({ failAt, noKnownSites } = {}) {
     return { rows: [state] };
    } else if (sql === SELECT_PUBLISHED || sql === SELECT_KNOWN) {
     if (++selectionCount === failAt) throw new Error('test connection loss');
+    selections.push(sql === SELECT_KNOWN ? 'known' : 'regular');
     if (sql === SELECT_KNOWN && noKnownSites) return { rows: [] };
     return { rows: params[0].filter(orgnr => !saved.includes(orgnr) && !retries.has(orgnr))
      .slice(0, params[2]).map(orgnr => ({ orgnr,
@@ -69,7 +71,7 @@ function clientFor({ failAt, noKnownSites } = {}) {
    return { rows: [] };
   },
  };
- return { client, saved, commits, state: () => state };
+ return { client, saved, commits, selections, state: () => state };
 }
 
 function verifier() {
@@ -86,20 +88,21 @@ function verifier() {
  };
 }
 
-test('one message processes five ordered groups and advances its step once', async () => {
+test('one message adds two known-site groups without adding discovery groups or duplicate writes', async () => {
  const db = clientFor();
  const verifierRun = verifier();
  const run = await processStep(db.client, PROD, message, verifierRun.resolve);
- assert.deepEqual(db.saved, ids.slice(0, 60));
- assert.deepEqual(db.commits.map(state => state.last_step), [40, 40, 40, 40, 41]);
+ assert.deepEqual(db.saved, ids.slice(0, 84));
+ assert.deepEqual(db.selections, ['known','regular','regular','regular','regular','known','known']);
+ assert.deepEqual(db.commits.map(state => state.last_step), [40, 40, 40, 40, 40, 40, 41]);
  assert.equal(run.state.delay, PROD.delay);
- assert.equal(run.receipt.groups, 5);
- assert.equal(run.receipt.scanned, 60);
- assert.equal(run.receipt.saved, 60);
+ assert.equal(run.receipt.groups, 7);
+ assert.equal(run.receipt.scanned, 84);
+ assert.equal(run.receipt.saved, 84);
  assert.equal(run.receipt.partial, false);
  assert.equal(verifierRun.peak(), 12);
  assert.equal((await processStep(db.client, PROD, message, verifierRun.resolve)).receipt, null);
- assert.equal(db.saved.length, 60);
+ assert.equal(db.saved.length, 84);
 });
 
 test('a retried message resumes committed groups without repeating writes', async () => {
@@ -110,8 +113,8 @@ test('a retried message resumes committed groups without repeating writes', asyn
  assert.equal(db.state().receipt.groups, 2);
  assert.equal(db.state().last_step, 40);
  const run = await processStep(db.client, PROD, message, verifierRun.resolve);
- assert.deepEqual(db.saved, ids.slice(0, 60));
- assert.equal(run.receipt.saved, 60);
+ assert.deepEqual(db.saved, ids.slice(0, 84));
+ assert.equal(run.receipt.saved, 84);
  assert.equal(run.state.last_step, 41);
 });
 
@@ -128,8 +131,8 @@ test('an empty known-site scan preserves all five candidate groups', async () =>
 test('individual site errors are retried while the other groups keep moving', async () => {
  const db = clientFor();
  const run = await processStep(db.client, PROD, message, async () => { throw new Error('timeout'); });
- assert.equal(run.receipt.groups, 5);
- assert.equal(run.receipt.retry, 60);
+ assert.equal(run.receipt.groups, 7);
+ assert.equal(run.receipt.retry, 84);
  assert.equal(run.receipt.saved, 0);
  assert.equal(run.state.last_step, 41);
  assert.equal(run.state.delay, PROD.delay);

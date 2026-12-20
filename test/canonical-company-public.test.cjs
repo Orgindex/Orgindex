@@ -59,6 +59,8 @@ test('existing base and legacy URLs serve the full public profile and readable b
   assert.deepEqual(calls,[query.orgnr]);
   assert.match(response.body,/<meta name="robots" content="index,follow">/);
   assert.ok(response.body.includes('rel="canonical" href="https://www.orgindex.se'+route+'"'));
+  assert.match(response.body,/<title>Test &amp; Företag AB – org\.nr \d{6}-\d{4} \| Orgindex<\/title>/);
+  assert.match(response.body,/name="description" content="Test &amp; Företag AB i Luleå, organisationsnummer \d{6}-\d{4}\. Se bokslut, telefonnummer och hemsida\."/);
   const main = response.body.match(/<main>[\s\S]*?<\/main>/)[0];
   assert.match(main,/<time id="company-registration-date" datetime="2016-03-04">2016<\/time>/);
   assert.match(main,/Testar &lt;mätinstrument&gt;\./);

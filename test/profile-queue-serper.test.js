@@ -27,7 +27,7 @@ test('Serper queries Swedish results and filters duplicate and directory domains
     assert.equal(request.headers['X-API-KEY'], 'test-key');
     assert.deepEqual(JSON.parse(request.body), {
       q: '"Exempelbolaget AB" ("556016-0680" OR "5560160680" OR "Västerås")',
-      gl: 'se', hl: 'sv', num: 6,
+      gl: 'se', hl: 'sv',
     });
     return Response.json({ organic: [
       { link: 'https://www.allabolag.se/organisation' },

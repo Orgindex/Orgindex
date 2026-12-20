@@ -83,6 +83,18 @@ test('an entirely empty scan respects the eight-page query cap', async () => {
  assert.equal(result.exhausted, false);
 });
 
+test('a wider known-site scan preserves the cursor after the last selected firm', async () => {
+ const many = Array.from({ length: 46000 }, (_, i) => String(5568000000 + i)).filter(validOrg);
+ const first = { cursor: '0000000000', pass: 'other' };
+ const result = await findPublishedCandidates(many, first, async (page, limit) => {
+  assert.equal(page.length,2048);
+  return page.slice(1024,1024+limit).map(orgnr=>({orgnr}));
+ },Date.now,12,2048);
+ assert.equal(result.checked,1036);
+ assert.equal(nextPage(many,result.next.cursor)[0],many[1036]);
+ assert.equal(result.pages,1);
+});
+
 test('website discovery is only a lead and never bypasses existing publication protections', async () => {
  const binding = {
   orgnr: { value: orgnr }, website: { value: website }, item: { value: 'https://www.wikidata.org/entity/Q123' },
