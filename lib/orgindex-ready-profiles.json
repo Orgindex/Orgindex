@@ -21404,5 +21404,61 @@
     "beneficialOwnership": {
       "status": "not_loaded"
     }
+  },
+  "5594833914": {
+    "orgnr": "5594833914",
+    "name": "4 EL AB",
+    "source": "SCB",
+    "address": "OXELBACKEN 1",
+    "coAddress": "",
+    "postalCode": "13831",
+    "city": "ÄLTA",
+    "sni": "43210",
+    "industryName": "Elinstallationer",
+    "registrationDate": "2024-05-14",
+    "employeesStatus": "available",
+    "latestEmployees": {
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "count": "1.0",
+      "source": "Bolagsverket"
+    },
+    "annualAccounts": [
+      {
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "netRevenue": "2060387",
+        "netProfit": "137384",
+        "profitAfterFinancialItems": "173730",
+        "totalAssets": "586957",
+        "equity": "235263"
+      },
+      {
+        "periodStart": "2024-05-14",
+        "periodEnd": "2024-12-31",
+        "netRevenue": "792092",
+        "netProfit": "72879",
+        "profitAfterFinancialItems": "92516",
+        "totalAssets": "293891",
+        "equity": "97879"
+      }
+    ],
+    "contactInfo": {
+      "phone": "070-200 06 25",
+      "phoneUrl": "tel:+46702000625",
+      "website": "https://4el.se/",
+      "status": "available",
+      "sources": [
+        {
+          "name": "Företagets officiella webbplats",
+          "url": "https://4el.se/",
+          "checkedAt": "2026-12-19",
+          "fields": [
+            "phone",
+            "website"
+          ]
+        }
+      ]
+    }
   }
 }
