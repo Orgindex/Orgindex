@@ -10,6 +10,7 @@ const {
 const {
  buildGroups, enrichSeoPage, readSnapshot, writeSnapshot,
 } = require('../scripts/build-related-companies');
+const { findRelated } = require('../lib/related-company-snapshot.cjs');
 
 const kyl = { orgnr:'5566733472', sni:'43.221', industryName:'Värme- och sanitetsarbeten' };
 const newCompany = { orgnr:'5568519754', sni:'43.320', industryName:'Byggnadssnickeriarbeten' };
@@ -80,7 +81,7 @@ test('dynamic profile reads exactly one static shard, renders safe text and does
   requests++;
   assert.equal(url,'/related-index/v1/'+shardFor('43320|lerum')+'.json');
   return {ok:true,json:async()=>({version:1,groups:{'43320|lerum':[
-   ['5569430720',name,1],['5569430720','Duplicate'],[newCompany.orgnr,'Self'],
+   ['5569430720',name,2],['5569430720','Duplicate'],[newCompany.orgnr,'Self'],
   ]}})};
  };
  await render(newCompany,'Lerum',page.document,load);
@@ -88,7 +89,7 @@ test('dynamic profile reads exactly one static shard, renders safe text and does
  assert.equal(page.section.hidden,false);
  assert.equal(page.els.ul.children.length,1);
  assert.equal(page.els.ul.children[0].children[0].textContent,name);
- assert.equal(page.els.ul.children[0].children[0].href,'/bolag/5569430720');
+ assert.equal(page.els.ul.children[0].children[0].href,'/bolag/foretag/5569430720');
  assert.match(page.els['.related-search'].href,/ort=Lerum/);
 });
 
@@ -114,13 +115,15 @@ test('embedded profiles and unusable groups cause no network request', async () 
 test('static SEO pages get escaped links and keep existing content and canonical', () => {
  const source = '<link rel="canonical" href="/bolag/5568519754"><main><h1>Original</h1></main>';
  const profile = {orgnr:newCompany.orgnr,code:'43320',city:'LERUM'};
+ const routes = new Map([['5569430720','/bolag/foretag/5569430720']]);
  const result = enrichSeoPage(source,profile,buildGroups([
   candidate('5569430720','A & B <C>',{canonical:true}),
- ]));
+ ],routes),routes);
  assert.match(result,/<link rel="canonical" href="\/bolag\/5568519754">/);
  assert.match(result,/<h1>Original<\/h1>/);
- assert.match(result,/<a href="\/bolag\/5569430720">A &amp; B &lt;C&gt;<\/a>/);
- assert.equal(enrichSeoPage(source,profile,{}),source);
+ assert.match(result,/href="\/bolag\/foretag\/5569430720"/);
+ assert.match(result,/A &amp; B &lt;C&gt;/);
+ assert.equal(enrichSeoPage(source,profile,{},routes),source);
 });
 
 test('snapshot writes all cacheable shards and enriches only mapped static pages', async () => {
@@ -129,15 +132,18 @@ test('snapshot writes all cacheable shards and enriches only mapped static pages
   const page = path.join(output,'page.html');
   await fs.writeFile(page,'<main>Original</main>');
   const stats = await writeSnapshot(output,new Map([[newCompany.orgnr,[page]]]),{
-   candidates:[candidate('5569430720','Any')],
+   candidates:[candidate('5569430720','Any'),candidate('5569296469','Legacy'),candidate('5568519754','Self')],
    profiles:[{orgnr:newCompany.orgnr,code:'43320',city:'LERUM'}],
-  });
+  },new Map([['5569430720','/bolag/foretag/5569430720'],['5569296469','/bolag/5569296469']]));
   assert.equal(stats.groups,1);
   assert.equal(stats.enriched,1);
   const index = path.join(output,'related-index','v1');
   assert.equal((await fs.readdir(index)).length,256);
   const payload = JSON.parse(await fs.readFile(path.join(index,shardFor('43320|lerum')+'.json'),'utf8'));
-  assert.deepEqual(payload,{version:1,groups:{'43320|lerum':[['5569430720','Any']]}});
+  assert.deepEqual(payload,{version:1,groups:{'43320|lerum':[['5569430720','Any',2],['5569296469','Legacy',1],['5568519754','Self']]}});
+  const found = findRelated({...newCompany,city:'LERUM'},index);
+  assert.deepEqual(found.peers.map(peer=>peer.href),['/bolag/foretag/5569430720','/bolag/5569296469']);
+  assert.equal(findRelated({...newCompany,city:'Floda'},index)?.peers.length ?? 0,0);
   assert.match(await fs.readFile(page,'utf8'),/Liknande företag i Lerum/);
  } finally {
   await fs.rm(output,{recursive:true,force:true});

@@ -7,6 +7,7 @@ const path = require('node:path');
 const { relatedCompanyItem, readPublishedRoutes } = require('../lib/seo-profile-links');
 const { enrichSeoPage, groupSql, readSnapshot } = require('../scripts/build-related-companies');
 const handler = require('../api/company-seo-extra');
+const ready = require('../lib/ready-profile-snapshot');
 const root = path.join(__dirname, '..');
 
 async function repositoryManifest() {
@@ -58,11 +59,11 @@ test('input validation and HTML escaping', () => {
  assert.match(html,/A &lt; B &amp; &quot;C&quot;/);
 });
 
-test('all 100,229 repository sitemap URLs are unique with exact canonical route', async () => {
+test('repository sitemap URLs are unique with exact canonical routes', async () => {
  const routes=await repositoryManifest();
- assert.equal(routes.size,100229);
+ assert.equal(routes.size,100000+ready.ids.length);
  assert.equal([...routes.values()].filter(x=>/^\/bolag\/\d{10}$/.test(x)).length,10000);
- assert.equal([...routes.values()].filter(x=>/^\/bolag\/foretag\/\d{10}$/.test(x)).length,90229);
+ assert.equal([...routes.values()].filter(x=>/^\/bolag\/foretag\/\d{10}$/.test(x)).length,90000+ready.ids.length);
  assert.equal(routes.get('5561592048'),route('5561592048'));
  assert.equal(routes.get('5569430720'),route('5569430720',true));
  assert.doesNotThrow(()=>handler.validateRelatedRoutes(routes));
