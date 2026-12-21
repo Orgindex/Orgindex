@@ -7,7 +7,20 @@ const html='<p>Organisationsnummer: 556957-9757</p><a href="tel:01373330">Telefo
 const facts='<p>Företagsfakta</p><ul><li>Organisationsnummer: 556957-9757</li><li>Kontakt: e-post eller 013-73330</li></ul>';
 const parse=x=>extract(x,row.orgnr,row.website_source_url,row.website_url);
 test('verified evidence first',async()=>{const calls=[];const e=await resolveKnown(row,async u=>{calls.push(u);return u===row.website_source_url?html:''});assert.deepEqual(calls,[row.website_source_url]);assert.ok(evidence(row,e));});
-test('other domains and unverified evidence not fetched',async()=>{for(const r of [{...row,website_source_url:'https://other.example/contact'},{...row,website_origin:'registry'}]){const calls=[];await resolveKnown(r,async u=>{calls.push(u);return ''});assert.equal(calls.length,3);assert.ok(calls.every(u=>u.startsWith(row.website_url)));assert.ok(!calls.includes(r.website_source_url));}});
+test('other domains and unverified evidence not fetched',async()=>{for(const r of [{...row,website_source_url:'https://other.example/contact'},{...row,website_origin:'registry'}]){const calls=[];await resolveKnown(r,async u=>{calls.push(u);return ''});assert.equal(calls.length,7);assert.ok(calls.every(u=>u.startsWith(row.website_url)));assert.ok(!calls.includes(r.website_source_url));}});
+test('an exact company can corroborate an existing registry landline alongside unlabelled staff links',()=>{
+ const company='<p>VAT: SE556957975701</p><a href="tel:01373330">013-73330</a><a href="tel:0701234567">Medarbetare</a>';
+ const result=extract(company,row.orgnr,row.website_source_url,row.website_url,'013-73330');
+ assert.equal(result.phone,'013-73330');
+ assert.equal(extract(company,row.orgnr,row.website_source_url,row.website_url),null);
+ assert.equal(extract(company+'<p>Växel: 031-7245428</p>',row.orgnr,row.website_source_url,row.website_url,'013-73330'),null);
+ assert.equal(extract(company.replace('5569579757','5569592057'),row.orgnr,row.website_source_url,row.website_url,'013-73330'),null);
+});
+test('a labelled switchboard in the company facts works without a telephone link',()=>{
+ const company='<p>Org.nr 556957–9757</p><dl><dt>Växel</dt><dd>013-73330</dd></dl>';
+ assert.equal(parse(company).phone,'+461373330');
+ assert.equal(parse(company+'<dl><dt>Växel</dt><dd>031-7245428</dd></dl>'),null);
+});
 test('ambiguity, wrong orgnr, mobile and protected existing contacts rejected',()=>{assert.equal(parse(html.replace('556957-9757','556959-2057')),null);assert.equal(parse(html+'<a href="tel:0317245428">Telefon</a>'),null);assert.equal(parse(html.replaceAll('01373330','0701234567')),null);const e=parse(html);assert.equal(evidence({...row,phone_marketing_block_type:0},e),null);assert.equal(evidence({...row,phone:'0317245428',phone_origin:'verified_site'},e),null);assert.equal(evidence({...row,company_status:9},e),null);});
 test('private IPs blocked',()=>{for(const ip of ['127.0.0.1','10.1.1.1','192.168.1.1','169.254.169.254','100.64.0.1','::1'])assert.equal(publicV4(ip),false);assert.equal(publicV4('8.8.8.8'),true)});
 test('a matching registry number becomes verified without replacing an already verified number',()=>{

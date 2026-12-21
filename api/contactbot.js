@@ -32,7 +32,8 @@ function publicationSource(value, row) {
 async function verifySuggestion(proposal, row, reader = read) {
  const source = publicationSource(proposal.source, row);
  if (!source) return null;
- const result = extract(await reader(source), row.orgnr, source, row.website_url);
+ const registered = row.phone_origin === 'registry' ? row.phone : null;
+ const result = extract(await reader(source), row.orgnr, source, row.website_url, registered);
  if (!result || phone(result.phone) !== phone(proposal.phone)) return null;
  return evidence(row, result);
 }
