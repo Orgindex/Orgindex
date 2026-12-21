@@ -70,6 +70,69 @@ test('a linked about page can supply the organisation number',async()=>{
  assert.equal(result.source,homepage+'om-oss');
 });
 
+test('a company with both contacts missing can receive the verified pair',async()=>{
+ const missing={...company,phone:null,phone_origin:null};
+ const visited=[];
+ const result=await resolveFreeWebsite(missing,async url=>{
+  visited.push(url);
+  if(url===homepage)return '<p>Org.nr 556920-6310</p>';
+  return '<p>Org.nr 556920-6310</p><p><a href="tel:+4681234567">Växel</a></p>';
+ });
+ assert.deepEqual(visited,[homepage,homepage+'kontakt/']);
+ const proof=core.evidence(missing,result);
+ assert.equal(proof.website,homepage);
+ assert.equal(proof.source,homepage+'kontakt/');
+ assert.equal(proof.phoneUri,'tel:+4681234567');
+ assert.equal(proof.writeWebsite,true);
+ assert.equal(proof.writePhone,true);
+});
+
+test('known public contact links can be followed on a www-only site',async()=>{
+ const missing={...company,phone:null,phone_origin:null};
+ const www='https://www.testpower.se/';
+ const contact=www+'sv/page/kontaktuppgifter';
+ const visited=[];
+ const result=await resolveFreeWebsite(missing,async url=>{
+  visited.push(url);
+  if(url===homepage)throw Object.assign(Error('name not found'),{code:'ENOTFOUND'});
+  if(url===www)return '<a href="/om-oss">Om oss</a><a href="/sv/page/kontaktuppgifter">Kontaktuppgifter</a>';
+  assert.equal(url,contact);
+  return '<p>Org-nr: 556920-6310</p><p>Telefon: 08-1234567</p>';
+ });
+ assert.deepEqual(visited,[homepage,www,contact]);
+ assert.equal(core.evidence(missing,result).source,contact);
+});
+
+test('contact navigation stays on the checked host and rejects action URLs',async()=>{
+ const visited=[];
+ const result=await resolveFreeWebsite(company,async url=>{
+  visited.push(url);
+  return url===homepage?
+   '<a href="https://other.example/kontakt">Kontakt</a><a href="/kontakt?logout=1">Kontakt</a>'+
+   '<!-- <a href="/kontaktuppgifter">Kontakt</a> -->':
+   '<p>Org.nr 556920-6310</p>';
+ });
+ assert.deepEqual(visited,[homepage,homepage+'kontakt/']);
+ assert.equal(result.source,homepage+'kontakt/');
+});
+
+test('the free lookup cannot fill both fields from split, ambiguous or personal evidence',async()=>{
+ const missing={...company,phone:null,phone_origin:null};
+ const identity='<p>Org.nr 556920-6310</p>';
+ for(const html of [
+  '<a href="tel:+4681234567">Växel</a>',
+  identity+'<a href="tel:+46701234567">Växel</a>',
+  identity+'<a href="tel:+4681234567">Växel</a><a href="tel:+4687654321">Telefon</a>',
+  identity+'<a href="tel:+4681234567">Anna</a>',
+  identity
+ ]){
+  assert.equal(await resolveFreeWebsite(missing,async url=>url===homepage?identity:html),null);
+ }
+ assert.equal(await resolveFreeWebsite({...missing,phone_marketing_block_type:2},()=>{
+  assert.fail('unexpected network request');
+ }),null);
+});
+
 test('Serper credit errors retain their own classification',async()=>{
  await assert.rejects(searchSerper(company,async()=>({
   ok:false,status:400,text:async()=>JSON.stringify({message:'Not enough credits'})
