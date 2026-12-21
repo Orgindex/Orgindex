@@ -87,6 +87,35 @@ test('a company with both contacts missing can receive the verified pair',async(
  assert.equal(proof.writePhone,true);
 });
 
+test('known public contact links can be followed on a www-only site',async()=>{
+ const missing={...company,phone:null,phone_origin:null};
+ const www='https://www.testpower.se/';
+ const contact=www+'sv/page/kontaktuppgifter';
+ const visited=[];
+ const result=await resolveFreeWebsite(missing,async url=>{
+  visited.push(url);
+  if(url===homepage)throw Object.assign(Error('name not found'),{code:'ENOTFOUND'});
+  if(url===www)return '<a href="/om-oss">Om oss</a><a href="/sv/page/kontaktuppgifter">Kontaktuppgifter</a>';
+  assert.equal(url,contact);
+  return '<p>Org-nr: 556920-6310</p><p>Telefon: 08-1234567</p>';
+ });
+ assert.deepEqual(visited,[homepage,www,contact]);
+ assert.equal(core.evidence(missing,result).source,contact);
+});
+
+test('contact navigation stays on the checked host and rejects action URLs',async()=>{
+ const visited=[];
+ const result=await resolveFreeWebsite(company,async url=>{
+  visited.push(url);
+  return url===homepage?
+   '<a href="https://other.example/kontakt">Kontakt</a><a href="/kontakt?logout=1">Kontakt</a>'+
+   '<!-- <a href="/kontaktuppgifter">Kontakt</a> -->':
+   '<p>Org.nr 556920-6310</p>';
+ });
+ assert.deepEqual(visited,[homepage,homepage+'kontakt/']);
+ assert.equal(result.source,homepage+'kontakt/');
+});
+
 test('the free lookup cannot fill both fields from split, ambiguous or personal evidence',async()=>{
  const missing={...company,phone:null,phone_origin:null};
  const identity='<p>Org.nr 556920-6310</p>';
