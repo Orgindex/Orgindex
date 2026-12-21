@@ -3,11 +3,11 @@
 const { timingSafeEqual } = require('node:crypto');
 const { evidence, phone, site, validOrg } = require('../lib/profile-queue-core');
 const { extract, read } = require('../lib/profile-queue-source');
-const { SELECT_KNOWN_CONTACTS, SAVE } = require('../lib/profile-queue-sql');
+const { SELECT_CONTACTBOT_CANDIDATES, SAVE } = require('../lib/profile-queue-sql');
 const { V10, connect } = require('../lib/profile-queue-service');
 const { findPublishedContactCandidates, readPublishedIds } = require('../lib/profile-queue-published');
 
-const SELECT_ONE = SELECT_KNOWN_CONTACTS.replace('ct.orgnr > $1', 'ct.orgnr = $1');
+const SELECT_ONE = SELECT_CONTACTBOT_CANDIDATES.replace('ct.orgnr > $1', 'ct.orgnr = $1');
 const CONTACT_PATH = /(?:kontakt|contact|kundservice|kundtjanst|customer.service|about|om[-_]oss|information|impressum)/i;
 const PHONE_BATCH = 4;
 
@@ -86,7 +86,7 @@ async function handler(req, res) {
   if (getting) {
    const { cursor, pass } = req.query;
    const result = await findPublishedContactCandidates(ids, { cursor, pass }, async (after, preferred, limit) =>
-    (await client.query(SELECT_KNOWN_CONTACTS, [after, preferred, limit])).rows, PHONE_BATCH);
+    (await client.query(SELECT_CONTACTBOT_CANDIDATES, [after, preferred, limit])).rows, PHONE_BATCH);
    return res.status(200).json({
     companies: result.rows.map(row => ({
      orgnr: row.orgnr, name: row.name, website: row.website_url, expectedPhone: row.phone, pass,
