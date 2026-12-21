@@ -157,7 +157,7 @@ test('a retried message resumes committed groups without repeating writes', asyn
 test('preverified contacts enter the normal public queue once and only for published profiles', async () => {
  const [first, second, third] = ids.slice(-3);
  const db = clientFor({ failAt: 3, ready: ['5567999999', first, second, third] });
- const cfg = { ...PROD, preverifiedPerStep: 2 };
+ const cfg = { ...PROD, preverifiedPerStep: 2, preverifiedDelay: 5 };
  const resolve = verifier().resolve;
  await assert.rejects(processStep(db.client, cfg, message, resolve), /test connection loss/);
  assert.deepEqual(db.readyQueued, [first, second]);
@@ -165,10 +165,12 @@ test('preverified contacts enter the normal public queue once and only for publi
  const run = await processStep(db.client, cfg, message, resolve);
  assert.deepEqual(db.readyQueued, [first, second]);
  assert.equal(run.receipt.preverifiedQueued, 2);
+ assert.equal(run.state.delay, 5);
  assert.equal(run.receipt.saved, db.saved.length);
  const next = await processStep(db.client, cfg, {...message,step:message.step+1}, resolve);
  assert.deepEqual(db.readyQueued, [first, second, third]);
  assert.equal(next.receipt.preverifiedQueued, 1);
+ assert.equal(next.state.delay, PROD.delay);
 });
 
 test('an empty known-site scan preserves all five candidate groups', async () => {
