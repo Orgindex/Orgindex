@@ -4,7 +4,7 @@ const path = require('node:path');
 const { before, test } = require('node:test');
 const { validOrg } = require('../lib/profile-queue-core');
 const { PROD, CLAIM_DEPLOYMENT, claimDeployment, processStep, verifyPending } = require('../lib/profile-queue-service');
-const { SELECT_PUBLISHED, SAVE, RETRY } = require('../lib/profile-queue-sql');
+const { SELECT_PUBLISHED, SELECT_PREVERIFIED_CONTACTS, ENQUEUE_PREVERIFIED_CONTACTS, SAVE, RETRY } = require('../lib/profile-queue-sql');
 const SELECT_KNOWN = SELECT_PUBLISHED.replace('WHERE ct.phone_marketing_block_type=1',
  "WHERE ct.website_url LIKE 'https://%' AND ct.phone_marketing_block_type=1");
 
@@ -19,13 +19,15 @@ before(t => {
   ? Promise.resolve(JSON.stringify(ids)) : readFile(filename, ...options));
 });
 
-function clientFor({ failAt, noKnownSites } = {}) {
+function clientFor({ failAt, noKnownSites, ready = [] } = {}) {
  let state = { cursor: '0000000000', enabled: true, last_step: 40, receipt: null };
  let pendingState;
  let selectionCount = 0;
  let pendingSaves = [];
  let pendingRetries = [];
+ let pendingReady = [];
  const saved = [];
+ const readyQueued = [];
  const retries = new Set();
  const commits = [];
  const selections = [];
@@ -35,23 +37,33 @@ function clientFor({ failAt, noKnownSites } = {}) {
     pendingState = state;
     pendingSaves = [];
     pendingRetries = [];
+    pendingReady = [];
    } else if (sql === 'COMMIT') {
     state = pendingState;
     saved.push(...pendingSaves);
     pendingRetries.forEach(orgnr => retries.add(orgnr));
+    readyQueued.push(...pendingReady);
     if (state.receipt) commits.push(state);
    } else if (sql === 'ROLLBACK') {
     pendingSaves = [];
     pendingRetries = [];
+    pendingReady = [];
    } else if (sql.includes('pg_try_advisory_xact_lock')) {
     return { rows: [{ locked: true }] };
    } else if (sql.startsWith('SELECT * FROM orgindex_profile_queue_state')) {
     return { rows: [state] };
+   } else if (sql === SELECT_PREVERIFIED_CONTACTS) {
+    const [after, limit] = params;
+    return { rows: ready.filter(orgnr => orgnr > after && !readyQueued.includes(orgnr) && !saved.includes(orgnr))
+     .slice(0, limit).map(orgnr => ({ orgnr })) };
+   } else if (sql === ENQUEUE_PREVERIFIED_CONTACTS) {
+    pendingReady.push(...params[0]);
+    return { rowCount: params[0].length };
    } else if (sql === SELECT_PUBLISHED || sql === SELECT_KNOWN) {
     if (++selectionCount === failAt) throw new Error('test connection loss');
     selections.push(sql === SELECT_KNOWN ? 'known' : 'regular');
     if (sql === SELECT_KNOWN && noKnownSites) return { rows: [] };
-    return { rows: params[0].filter(orgnr => !saved.includes(orgnr) && !retries.has(orgnr))
+    return { rows: params[0].filter(orgnr => !saved.includes(orgnr) && !retries.has(orgnr) && !readyQueued.includes(orgnr) && !pendingReady.includes(orgnr))
      .slice(0, params[2]).map(orgnr => ({ orgnr,
      website_url: website, phone: null, phone_origin: null, phone_marketing_block_type: 1,
     })) };
@@ -71,7 +83,7 @@ function clientFor({ failAt, noKnownSites } = {}) {
    return { rows: [] };
   },
  };
- return { client, saved, commits, selections, state: () => state };
+ return { client, saved, readyQueued, commits, selections, state: () => state };
 }
 
 function verifier() {
@@ -140,6 +152,23 @@ test('a retried message resumes committed groups without repeating writes', asyn
  assert.deepEqual(db.saved, ids.slice(0, 84));
  assert.equal(run.receipt.saved, 84);
  assert.equal(run.state.last_step, 41);
+});
+
+test('preverified contacts enter the normal public queue once and only for published profiles', async () => {
+ const [first, second, third] = ids.slice(-3);
+ const db = clientFor({ failAt: 3, ready: ['5567999999', first, second, third] });
+ const cfg = { ...PROD, preverifiedPerStep: 2 };
+ const resolve = verifier().resolve;
+ await assert.rejects(processStep(db.client, cfg, message, resolve), /test connection loss/);
+ assert.deepEqual(db.readyQueued, [first, second]);
+ assert.equal(db.state().receipt.readyCursor, second);
+ const run = await processStep(db.client, cfg, message, resolve);
+ assert.deepEqual(db.readyQueued, [first, second]);
+ assert.equal(run.receipt.preverifiedQueued, 2);
+ assert.equal(run.receipt.saved, db.saved.length);
+ const next = await processStep(db.client, cfg, {...message,step:message.step+1}, resolve);
+ assert.deepEqual(db.readyQueued, [first, second, third]);
+ assert.equal(next.receipt.preverifiedQueued, 1);
 });
 
 test('an empty known-site scan preserves all five candidate groups', async () => {
