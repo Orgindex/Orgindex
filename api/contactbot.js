@@ -47,6 +47,25 @@ function validProposal(body) {
   typeof body.source === 'string' && body.source.length <= 500 && ['preferred', 'other'].includes(body.pass);
 }
 
+function statusIds(query) {
+ if (typeof query?.check !== 'string' || query.check.length > 1100) return null;
+ const ids = [...new Set(query.check.split(','))];
+ return ids.length <= 100 && ids.every(validOrg) ? ids : null;
+}
+
+async function annualFacts(client, ids) {
+ if (!ids.length) return new Map();
+ const { rows } = await client.query(`
+  SELECT DISTINCT ON (orgnr) orgnr,period_end::text AS "periodEnd",
+   net_revenue::text AS "netRevenue",net_profit::text AS "netProfit",source
+  FROM orgindex_annual_accounts
+  WHERE orgnr=ANY($1::text[]) AND reporting_scope='company' AND currency='SEK'
+   AND source='Bolagsverket' AND net_revenue IS NOT NULL AND net_profit IS NOT NULL
+  ORDER BY orgnr,period_end DESC,period_start DESC
+ `, [ids]);
+ return new Map(rows.map(({ orgnr, ...account }) => [orgnr, account]));
+}
+
 async function save(client, proof) {
  await client.query('BEGIN');
  try {
@@ -74,7 +93,9 @@ async function handler(req, res) {
   return res.status(405).json({ error: 'method_not_allowed' });
  }
  const getting = req.method === 'GET';
- if (getting ? !validPosition(req.query) : !validProposal(req.body)) {
+ const checking = getting && req.query?.check !== undefined;
+ const check = checking ? statusIds(req.query) : null;
+ if (getting ? (checking ? !check : !validPosition(req.query)) : !validProposal(req.body)) {
   return res.status(400).json({ error: 'invalid_request' });
  }
  let client;
@@ -82,15 +103,22 @@ async function handler(req, res) {
   client = await connect(V10);
   const enabled = await client.query('SELECT enabled FROM orgindex_profile_queue_state WHERE job=$1', [V10.job]);
   if (!enabled.rows[0]?.enabled) return res.status(503).json({ error: 'v10_not_running' });
+  if (checking) {
+   const { rows } = await client.query(
+    'SELECT orgnr,status,verified_at AS "verifiedAt" FROM orgindex_profile_queue_journal WHERE orgnr=ANY($1::text[])', [check]);
+   return res.status(200).json({ statuses: rows });
+  }
   const ids = await readPublishedIds();
   if (getting) {
    const { cursor, pass } = req.query;
    const result = await findPublishedContactCandidates(ids, { cursor, pass }, async (after, preferred, limit) =>
     (await client.query(SELECT_CONTACTBOT_CANDIDATES, [after, preferred, limit])).rows, PHONE_BATCH);
+   const accounts = await annualFacts(client, result.rows.map(row => row.orgnr));
    return res.status(200).json({
     companies: result.rows.map(row => ({
      orgnr: row.orgnr, name: row.name, website: row.website_url, expectedPhone: row.phone, pass,
      websiteSource: row.website_origin === 'verified_site' ? row.website_source_url : null,
+     annualAccount: accounts.get(row.orgnr) ?? null,
     })),
     next: result.next,
     swept: result.exhausted && pass === 'other',
