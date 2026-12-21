@@ -8,6 +8,26 @@ const facts='<p>Företagsfakta</p><ul><li>Organisationsnummer: 556957-9757</li><
 const parse=x=>extract(x,row.orgnr,row.website_source_url,row.website_url);
 test('verified evidence first',async()=>{const calls=[];const e=await resolveKnown(row,async u=>{calls.push(u);return u===row.website_source_url?html:''});assert.deepEqual(calls,[row.website_source_url]);assert.ok(evidence(row,e));});
 test('other domains and unverified evidence not fetched',async()=>{for(const r of [{...row,website_source_url:'https://other.example/contact'},{...row,website_origin:'registry'}]){const calls=[];await resolveKnown(r,async u=>{calls.push(u);return ''});assert.equal(calls.length,7);assert.ok(calls.every(u=>u.startsWith(row.website_url)));assert.ok(!calls.includes(r.website_source_url));}});
+test('known sites use a linked public contact page within the original request limit',async()=>{
+ const company={...row,website_source_url:null};
+ const firstParty=row.website_url+'kontakta-ijakt/';
+ const linked=`<a href="https://other.example/kontakta-ijakt/">Kontakt</a>
+  <a href="/kontakta-ijakt/?action=checkout">Kontakt</a>
+  <a href="/kontakta-ijakt/">Kontakta iJakt</a><a href="/sv/contact/">Contact</a>`;
+ const calls=[];
+ const found=await resolveKnown(company,async url=>{
+  calls.push(url);
+  if(url===row.website_url)return linked;
+  return url===firstParty?html:'';
+ });
+ assert.equal(found.source,firstParty);
+ assert.deepEqual(calls,[row.website_url+'kontakt',row.website_url+'kontakta-oss',row.website_url,firstParty]);
+ calls.length=0;
+ await resolveKnown(company,async url=>{calls.push(url);return url===row.website_url?linked:''});
+ assert.equal(calls.length,7);
+ assert.equal(new Set(calls).size,7);
+ assert.ok(calls.every(url=>url.startsWith(row.website_url)&&!url.includes('?')));
+});
 test('an exact company can corroborate an existing registry landline alongside unlabelled staff links',()=>{
  const company='<p>VAT: SE556957975701</p><a href="tel:01373330">013-73330</a><a href="tel:0701234567">Medarbetare</a>';
  const result=extract(company,row.orgnr,row.website_source_url,row.website_url,'013-73330');
