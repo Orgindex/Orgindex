@@ -67,20 +67,13 @@ async function annualFacts(client, ids) {
 }
 
 async function save(client, proof) {
- await client.query('BEGIN');
- try {
-  await client.query("SET LOCAL lock_timeout='3s'");
-  await client.query('SELECT pg_advisory_xact_lock(728495)');
-  const updated = await client.query(SAVE, [
-   proof.orgnr, proof.phone, proof.phoneUri, proof.website, proof.source, proof.previousPhone,
-   proof.writePhone, proof.writeWebsite, proof.previousOrigin, proof.previousWebsite,
-  ]);
-  await client.query('COMMIT');
-  return updated.rowCount === 1;
- } catch (error) {
-  await client.query('ROLLBACK');
-  throw error;
- }
+ // SAVE compares the current contact values and changes the company row and
+ // its journal together. The V10-wide lock protects worker cursor ownership.
+ const updated = await client.query(SAVE, [
+  proof.orgnr, proof.phone, proof.phoneUri, proof.website, proof.source, proof.previousPhone,
+  proof.writePhone, proof.writeWebsite, proof.previousOrigin, proof.previousWebsite,
+ ]);
+ return updated.rowCount === 1;
 }
 
 async function handler(req, res) {
