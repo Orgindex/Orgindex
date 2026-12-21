@@ -170,7 +170,7 @@ test('public verification can check a full production group', async () => {
  const verified = [];
  const client = {
   async query(sql, params) {
-   if (sql.startsWith('SELECT orgnr,expected_phone')) {
+   if (sql.includes('ORDER BY (age_rank=1) DESC, likely_ready DESC, age_rank')) {
     assert.deepEqual(params, [12]);
     return { rows: pending };
    }
