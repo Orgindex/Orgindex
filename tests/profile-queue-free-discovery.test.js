@@ -86,6 +86,7 @@ test('a credit error keeps normal scheduling and the next step saves verified fr
   pg:{Client:class{}},
   '@vercel/queue':{QueueClient:class{}},
   './profile-queue-core':core,
+  './profile-queue-public':require('../lib/profile-queue-public'),
   './profile-queue-source':{
    resolveKnown:async()=>null,
    resolveFreeWebsite:async row=>resolveFreeWebsite(row,async()=>'<p>Org.nr 556920-6310</p>')
