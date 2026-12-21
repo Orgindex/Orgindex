@@ -41,6 +41,10 @@
     "api/profile-queue-start.js": {
       "includeFiles": "lib/profile-queue-published.json"
     },
+    "api/contactbot.js": {
+      "maxDuration": 35,
+      "includeFiles": "lib/profile-queue-published.json"
+    },
     "api/profile-queue-worker.js": {
       "maxDuration": 90,
       "includeFiles": "lib/profile-queue-published.json",
