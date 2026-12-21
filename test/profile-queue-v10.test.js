@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const test = require('node:test');
 const { findPublishedContactCandidates } = require('../lib/profile-queue-published');
 const { matchesPublicProfile, verifyPublicPage } = require('../lib/profile-queue-public');
-const { verifyPending, V10 } = require('../lib/profile-queue-service');
+const { verifyPending, handoffQueue, HANDOFF, V10 } = require('../lib/profile-queue-service');
 
 const orgnr = '5566894209';
 const dynamic = 'https://www.orgindex.se/bolag/foretag/' + orgnr;
@@ -73,4 +73,28 @@ test('V10 reschedules a profile whose API is complete when its page does not mat
  };
  assert.deepEqual(await verifyPending(client, V10, async () => profile, async () => false), { checked: 1, verified: 0 });
  assert.match(actions[0], /next_attempt_at=now\(\)\+interval '15 minutes'/);
+});
+
+test('V10 waits on the active V9 writer before attempting the atomic handoff', async () => {
+ const calls = [];
+ let lockBusy = false;
+ const client = {
+  async query(sql, params) {
+   calls.push([sql, params]);
+   if (lockBusy && sql === 'SELECT pg_advisory_xact_lock(728495)') {
+    throw Object.assign(new Error('lock timeout'), { code: '55P03' });
+   }
+  },
+ };
+ await handoffQueue(client, V10.previousJob, V10.job);
+ assert.deepEqual(calls.map(([sql]) => sql), [
+  'BEGIN', "SET LOCAL statement_timeout = '20s'", "SET LOCAL lock_timeout = '15s'",
+  'SELECT pg_advisory_xact_lock(728495)', HANDOFF, 'COMMIT',
+ ]);
+ assert.deepEqual(calls[4][1], ['profile-queue-v9', 'profile-queue-v10']);
+ calls.length = 0;
+ lockBusy = true;
+ await handoffQueue(client, V10.previousJob, V10.job);
+ assert.equal(calls.at(-1)[0], 'ROLLBACK');
+ assert.equal(calls.some(([sql]) => sql === HANDOFF), false);
 });
