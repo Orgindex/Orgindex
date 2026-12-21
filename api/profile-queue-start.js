@@ -1,5 +1,5 @@
 const {timingSafeEqual}=require('node:crypto');
-const {watchdog,PROD}=require('../lib/profile-queue-service');
+const {watchdog,V10}=require('../lib/profile-queue-service');
 const {readPublishedIds}=require('../lib/profile-queue-published');
 module.exports=async function(req,res){
  res.setHeader('Cache-Control','no-store');
@@ -12,5 +12,5 @@ module.exports=async function(req,res){
  if(process.env.VERCEL_ENV!=='production'||req.method!=='GET'||!expected||typeof given!=='string')return res.status(404).end();
  const a=Buffer.from(given),b=Buffer.from('Bearer '+expected);
  if(a.length!==b.length||!timingSafeEqual(a,b))return res.status(404).end();
- try{return res.status(200).json(await watchdog(PROD))}catch(e){console.error('profile_queue_watchdog_failed',e.message);return res.status(503).json({error:'profile_queue_watchdog_failed'})}
+ try{return res.status(200).json(await watchdog(V10))}catch(e){console.error('profile_queue_watchdog_failed',e.message);return res.status(503).json({error:'profile_queue_watchdog_failed'})}
 };
