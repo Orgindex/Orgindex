@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {findFinancialCandidates}=require('../lib/profile-queue-financial-keyset');
+(async()=>{
+ const ids=Array.from({length:8},(_,i)=>String(i+1).padStart(10,'0'));
+ const pos={cursor:'0000000000',pass:'preferred'};
+ const keys=async(cursor,size)=>ids.filter(x=>x>cursor).slice(0,size);
+ const pick=async(page,limit)=>page.filter(x=>Number(x)%2===0).slice(0,limit).map(orgnr=>({orgnr}));
+ let t=0,calls=0;
+ let res=await findFinancialCandidates(ids,pos,async(c,n,left)=>{assert.equal(left,4000);t+=4500;return keys(c,n)},async(p,n,left)=>{calls++;return pick(p,n)},()=>t,2,4,8,4000);
+ assert.equal(calls,0);assert.deepEqual(res.next,pos);assert.equal(res.rows.length,0);console.log('After-deadline second query prevented without cursor advance: PASS');
+ let resumed=await findFinancialCandidates(ids,res.next,keys,pick,()=>0,2,4,8,4000);
+ assert.deepEqual(resumed.rows.map(x=>x.orgnr),[ids[1],ids[3]]);console.log('Resume after deadline returns both expected candidates: PASS');
+ let a=await findFinancialCandidates(ids,pos,keys,pick,()=>0,1,4,8,4000);
+ let b=await findFinancialCandidates(ids,a.next,keys,pick,()=>0,2,4,8,4000);
+ assert.deepEqual(b.rows.map(x=>x.orgnr),[ids[3],ids[5]]);console.log('Partial page remains lossless: PASS');
+ t=0;let lefts=[];
+ let d=await findFinancialCandidates(ids,pos,async(c,n,left)=>{lefts.push(left);t+=1000;return keys(c,n)},async(p,n,left)=>{lefts.push(left);t+=2000;return pick(p,n)},()=>t,3,4,8,4000);
+ assert.deepEqual(lefts,[4000,3000,1000]);assert.deepEqual(d.rows.map(x=>x.orgnr),[ids[1],ids[3]]);assert.equal(d.next.cursor,ids[3]);console.log('Time remaining passed to caller; completed page preserved, pending page retried: PASS');
+})().catch(e=>{console.error(e);process.exitCode=1});
