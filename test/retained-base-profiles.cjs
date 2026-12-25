@@ -1,0 +1,43 @@
+'use strict';
+// Run from the repository after checking out the proposed change; no database required.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { build, decode, reader, writeMembership } = require('../lib/seo-published-membership.cjs');
+const { validId, eligibleSql, lookupSql } = require('../lib/base-profile-seo.js');
+const ids = [];
+for (let n = 5020000000; ids.length < 6; n++) if (validId(String(n))) ids.push(String(n));
+const [a,b,c,d,e,missing] = ids;
+const packed = build([e,d,c,b,a], validId);
+assert.equal(packed.length, 60);
+const has = decode(packed);
+for (const id of [a,b,c,d,e]) assert.ok(has(id));
+assert.equal(has(missing), false);
+assert.equal(has('abc'), false);
+assert.throws(() => build([a,a], validId));
+assert.throws(() => build(['1234567890'], validId));
+assert.throws(() => build([], validId));
+assert.throws(() => decode(packed.subarray(0,-1)));
+const changed = Buffer.from(packed); changed[44] ^= 1;
+assert.throws(() => decode(changed));
+const dir = fs.mkdtempSync(path.join(os.tmpdir(),'orgindex-membership-'));
+try {
+ const filename=path.join(dir,'membership.bin');
+ assert.equal(reader(filename)(a),null);
+ assert.deepEqual(writeMembership([a,b,c],validId,filename),{profiles:3,bytes:52});
+ const prior=fs.readFileSync(filename);
+ assert.throws(()=>writeMembership([a,a],validId,filename));
+ assert.deepEqual(fs.readFileSync(filename),prior);
+ const retained=reader(filename);
+ assert.equal(retained(a),true); assert.equal(retained(missing),false);
+ writeMembership([b,c,d],validId,filename);
+ assert.equal(reader(filename)(a),false); assert.equal(reader(filename)(d),true);
+ assert.deepEqual(fs.readdirSync(dir),['membership.bin']);
+} finally { fs.rmSync(dir,{recursive:true,force:true}); }
+assert.match(eligibleSql,/d\.company_status IS DISTINCT FROM 9/);
+assert.doesNotMatch(eligibleSql,/OR \$2::boolean/);
+assert.match(lookupSql,/d\.company_status IS DISTINCT FROM 9 OR \$2::boolean/);
+assert.match(lookupSql,/c\.source = 'SCB'/);
+assert.match(lookupSql,/reporting_scope = 'company' AND currency = 'SEK'/);
+console.log('Retained base-profile membership and query guards passed. No database or production writes.');

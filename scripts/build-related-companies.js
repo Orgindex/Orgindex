@@ -12,6 +12,7 @@ const baseProfiles = require('../lib/base-profile-seo');
 const verifiedBatch = require('../lib/verified-profile-batch.cjs');
 const verifiedLinks = require('../lib/published-profile-pilot-links.cjs');
 const { writePublishedIds } = require('../lib/profile-queue-published');
+const { writeMembership } = require('../lib/seo-published-membership.cjs');
 
 const root = path.join(__dirname, '..');
 const staticFiles = [
@@ -201,7 +202,10 @@ async function main() {
   await client.end().catch(() => {});
  }
  const baseStats = await baseProfiles.writeSitemaps(output, baseIds);
- await writePublishedIds([...routes.keys()]);
+ const publishedIds = [...routes.keys()];
+ await writePublishedIds(publishedIds);
+ const retained = writeMembership(publishedIds, baseProfiles.validId, path.join(root, 'lib', 'seo-published-membership.bin'));
+ console.log('SEO retained membership ' + JSON.stringify(retained));
  console.log('Base profile sitemap coverage ' + JSON.stringify(baseStats));
  console.log('Published company URLs: ' + routes.size);
  const stats = await writeSnapshot(output, pages, snapshot, routes);
