@@ -4,6 +4,7 @@ const zlib = require('node:zlib');
 const { relatedCompanyItem } = require('../lib/seo-profile-links');
 const readyProfiles = require('../lib/ready-profile-snapshot');
 const baseProfiles = require('../lib/base-profile-seo');
+const hasPublished = require('../lib/seo-published-membership.cjs').reader(path.join(__dirname, '../lib/seo-published-membership.bin'));
 const inPlaceProfiles = require('../lib/in-place-company-profiles');
 const verifiedBatch = require('../lib/verified-profile-batch.cjs');
 const { render } = require('../lib/canonical-company.cjs');
@@ -226,10 +227,22 @@ module.exports = async (req, res) => {
       res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=86400');
       return res.end();
     }
-    const company = await baseProfiles.lookup(id);
-    if (!company) return msg(404, 'Företagssidan hittades inte');
+    if (!baseProfiles.validId(id)) return msg(404, 'Företagssidan hittades inte');
+    const retained = hasPublished(id);
+    const company = await baseProfiles.lookup(id, retained === true);
+    if (!company) {
+      // No source facts: do not make a thin or guessed 200. Only exact absence with a healthy
+      // membership artifact and a nonmember is a permanent 404.
+      return retained === false ? msg(404, 'Företagssidan hittades inte')
+        : msg(503, 'Sidan kunde inte öppnas just nu');
+    }
     const current = await fullCompanyPage(id, base + id, baseProfile(company));
-    return send(200, 'text/html', current ?? baseProfiles.page(id, company, industries), true);
+    let html = current ?? baseProfiles.page(id, company, industries);
+    if (retained === true && String(company.company_status) === '9') {
+      // No assertion of legal activity, liquidation or bankruptcy from this SCB code alone.
+      html = html.replace('</main>', () => '<p class="source-note">Registrerade företagsuppgifter visas. Aktuell verksamhetsstatus behöver verifieras.</p></main>');
+    }
+    return send(200, 'text/html', html, true);
   } catch (error) {
     console.error('Orgindex SEO snapshot could not be served:', error.code || error.name);
     return msg(503, 'Sidan kunde inte öppnas just nu');
