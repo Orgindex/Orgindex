@@ -1,0 +1,390 @@
+{
+  "registrySource": "https://vardefulla-datamangder.bolagsverket.se/bolagsverket/bolagsverket_bulkfil.zip",
+  "registryDate": "2026-12-21",
+  "evidence": [
+    {
+      "orgnr": "5564369683",
+      "displayName": "Sportspec",
+      "city": "Göteborg",
+      "publicLocation": "Mölndalsvägen 77",
+      "tags": [
+        "ski",
+        "bike"
+      ],
+      "source": "https://sportspec.se/om/",
+      "identitySource": "https://sportspec.se/kopvillkor-2/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5564369683"
+    },
+    {
+      "orgnr": "5565430427",
+      "displayName": "Udéns Sport",
+      "city": "Göteborg",
+      "publicLocation": "Övre Husargatan 6",
+      "tags": [
+        "ski",
+        "alpine",
+        "cross-country",
+        "ski-service"
+      ],
+      "source": "https://udenssport.se/",
+      "identitySource": "https://udenssport.se/sv/kopvillkor",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5565430427"
+    },
+    {
+      "orgnr": "5595432328",
+      "displayName": "Batbike / Cykelkungen",
+      "city": "Göteborg",
+      "publicLocation": "Kobbarnas väg 1c",
+      "tags": [
+        "bike",
+        "bike-service"
+      ],
+      "source": "https://www.batbike.se/om-batbike/",
+      "identitySource": "https://www.batbike.se/om-batbike/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5595432328"
+    },
+    {
+      "orgnr": "5561202218",
+      "displayName": "HiFi Klubben Skånegatan",
+      "city": "Göteborg",
+      "publicLocation": "Skånegatan 25",
+      "tags": [
+        "tv"
+      ],
+      "source": "https://www.hifiklubben.se/hitta-butik/goteborg-skanegatan/",
+      "identitySource": "https://www.hifiklubben.se/kundtjanst/personuppgiftspolicy-och-upphovsratt/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5561202218"
+    },
+    {
+      "orgnr": "5567730097",
+      "displayName": "Bikeplace",
+      "city": "Göteborg",
+      "publicLocation": "Göteborg – kontrollera aktuell adress på företagets webb",
+      "tags": [
+        "bike",
+        "electric-bike"
+      ],
+      "source": "https://bikeplace.se/",
+      "identitySource": "https://bikeplace.se/kopvillkor/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "locationSource": "https://bikeplace.se/kopvillkor/",
+      "profilePath": "/bolag/foretag/5567730097"
+    },
+    {
+      "orgnr": "5594317587",
+      "displayName": "Dida Bygg AB",
+      "city": "Lerum",
+      "publicLocation": "Utför tjänster i Lerum",
+      "tags": [
+        "carpentry"
+      ],
+      "source": "https://www.didabyggab.se/",
+      "identitySource": "https://www.didabyggab.se/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5594317587"
+    },
+    {
+      "orgnr": "5568366156",
+      "displayName": "Hemnära Måleri & Snickeri",
+      "city": "Lerum",
+      "publicLocation": "Utför tjänster i Lerum",
+      "tags": [
+        "carpentry"
+      ],
+      "source": "https://hemnara.nu/snickare-lerum/",
+      "identitySource": "https://hemnara.nu/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5568366156"
+    },
+    {
+      "orgnr": "5566875216",
+      "displayName": "POWER Torpavallen",
+      "city": "Göteborg",
+      "publicLocation": "Torpavallsgatan 4D",
+      "tags": [
+        "tv"
+      ],
+      "source": "https://www.power.se/c/4251/tv-och-ljud/tv/",
+      "locationSource": "https://www.power.se/hitta-varuhus/",
+      "identitySource": "https://www.power.se/kundservice/om-power/",
+      "checkedAt": "2026-12-26",
+      "specialist": false,
+      "profilePath": "/bolag/foretag/5566875216"
+    },
+    {
+      "orgnr": "5566850623",
+      "displayName": "XXL Bäckebol",
+      "city": "Göteborg",
+      "publicLocation": "Bäckebol – kontrollera sortiment i varuhuset",
+      "tags": [
+        "ski",
+        "bike",
+        "bike-service"
+      ],
+      "source": "https://www.xxl.se/tips-och-rad/gc/om-xxl/oevrigt/leverans-jul26",
+      "locationSource": "https://www.xxl.se/hitta-butik/sportaffar-goteborg/backebol",
+      "identitySource": "https://www.xxl.se/kundservice/koepvillkor",
+      "checkedAt": "2026-12-26",
+      "specialist": false,
+      "profilePath": "/bolag/foretag/5566850623"
+    },
+    {
+      "orgnr": "5566393095",
+      "displayName": "Skistore",
+      "city": "Göteborg",
+      "publicLocation": "Övre Husargatan 2",
+      "tags": [
+        "ski",
+        "alpine",
+        "bike",
+        "ski-service",
+        "ski-rental"
+      ],
+      "source": "https://skistore.se/",
+      "identitySource": "https://skistore.se/pages/kopvillkor",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5566393095"
+    },
+    {
+      "orgnr": "5563279305",
+      "displayName": "Hembiobutiken",
+      "city": "Göteborg",
+      "publicLocation": "EA Rosengrensgata 19, Västra Frölunda",
+      "tags": [
+        "tv"
+      ],
+      "source": "https://www.hembiobutiken.se/kundtjanst/butiker/vastra-frolunda/",
+      "identitySource": "https://www.hembiobutiken.se/kundtjanst/kopvillkor/",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5563279305"
+    },
+    {
+      "orgnr": "5595008367",
+      "displayName": "Rundeln Allmontage AB",
+      "city": "Lerum",
+      "publicLocation": "Tjänsteområde Lerum, bas Hisings Kärra",
+      "tags": [
+        "carpentry"
+      ],
+      "source": "https://rundeln-allmontage.se/bygg-lerum/",
+      "identitySource": "https://rundeln-allmontage.se/",
+      "checkedAt": "2026-12-26",
+      "specialist": false,
+      "profilePath": "/bolag/foretag/5595008367"
+    },
+    {
+      "orgnr": "5592710510",
+      "displayName": "Kustura Bygg AB",
+      "city": "Lerum",
+      "publicLocation": "Tjänsteområde Lerum, bas Ljungskile",
+      "tags": [
+        "carpentry"
+      ],
+      "source": "https://kusturabyggab.se/omrade/bygg-lerum/",
+      "identitySource": "https://kusturabyggab.se/",
+      "checkedAt": "2026-12-26",
+      "specialist": false,
+      "profilePath": "/bolag/5592710510"
+    },
+    {
+      "orgnr": "5569633174",
+      "displayName": "Elon Ljud & Bild Nordstan",
+      "city": "Göteborg",
+      "publicLocation": "Lilla Klädpressaregatan, Nordstan",
+      "tags": [
+        "tv"
+      ],
+      "source": "https://www.elonnordstan.se/ljud-bild",
+      "identitySource": "https://jobsearch.api.jobtechdev.se/ad/31858910",
+      "locationSource": "https://www.elon.se/butiker/goteborg/elon-ljud-bild-nordstan",
+      "checkedAt": "2026-12-26",
+      "specialist": true,
+      "profilePath": "/bolag/foretag/5569633174"
+    }
+  ],
+  "registry": {
+    "5594317587": [
+      {
+        "organisationsidentitet": "5594317587$ORGNR-IDORG",
+        "organisationsnamn": "Dida Bygg AB$FORETAGSNAMN-ORGNAM$2023-04-26",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5568366156": [
+      {
+        "organisationsidentitet": "5568366156$ORGNR-IDORG",
+        "organisationsnamn": "Hemnära måleri & snickeri i Lerum AB$FORETAGSNAMN-ORGNAM$2011-02-15",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5560267451": [
+      {
+        "organisationsidentitet": "5560267451$ORGNR-IDORG",
+        "organisationsnamn": "Cykelhuset, Högsbo Elektrosport Aktiebolag$FORETAGSNAMN-ORGNAM$1981-06-26",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": "|KK-AVOMFO$2025-09-12"
+      }
+    ],
+    "5569249500": [
+      {
+        "organisationsidentitet": "5569249500$ORGNR-IDORG",
+        "organisationsnamn": "Gaiavelo AB$FORETAGSNAMN-ORGNAM$2013-03-06|Elcykelbutiken i Göteborg$SARS_FORNAMN-ORGNAM$2013-03-06$För den del av verksamheten som avser handel med elcyklar och transportcyklar.|Lådcykelbutiken i Göteborg$SARS_FORNAMN-ORGNAM$2016-04-07$För den del av verksamheten som avser försäljning av lådcyklar.|Lastcykelbutiken i Göteborg$SARS_FORNAMN-ORGNAM$2023-02-21$För den del av verksamheten som avser försäljning av lastcyklar.|Cirkelcyklar$SARS_FORNAMN-ORGNAM$2025-03-24$För den del av verksamheten som avser handel med begagnade cyklar.",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": "|KK-AVOMFO$2026-10-26"
+      }
+    ],
+    "5565430427": [
+      {
+        "organisationsidentitet": "5565430427$ORGNR-IDORG",
+        "organisationsnamn": "SkiCom Sweden AB$FORETAGSNAMN-ORGNAM$2022-09-08",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5595432328": [
+      {
+        "organisationsidentitet": "5595432328$ORGNR-IDORG",
+        "organisationsnamn": "BBCK AB$FORETAGSNAMN-ORGNAM$2025-09-04",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5560805672": [
+      {
+        "organisationsidentitet": "5560805672$ORGNR-IDORG",
+        "organisationsnamn": "A. Mürbeck Cykel & Sport Aktiebolag$FORETAGSNAMN-ORGNAM$1961-11-08",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": "|KK-AVOMFO$2025-07-14"
+      }
+    ],
+    "5561202218": [
+      {
+        "organisationsidentitet": "5561202218$ORGNR-IDORG",
+        "organisationsnamn": "Hi-Fi Klubben Sverige Aktiebolag$FORETAGSNAMN-ORGNAM$1994-04-20|Cybertainment$SARS_FORNAMN-ORGNAM$2002-11-01$För den del av verksamheten som avser handel via internet med ljud- och bildprodukter.",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5567730097": [
+      {
+        "organisationsidentitet": "5567730097$ORGNR-IDORG",
+        "organisationsnamn": "Bikeplace Andreas och Marcus AB$FORETAGSNAMN-ORGNAM$2009-03-13",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5563279305": [
+      {
+        "organisationsidentitet": "5563279305$ORGNR-IDORG",
+        "organisationsnamn": "Hembiobutiken Sverige Aktiebolag$FORETAGSNAMN-ORGNAM$2001-05-03",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5569633174": [
+      {
+        "organisationsidentitet": "5569633174$ORGNR-IDORG",
+        "organisationsnamn": "Tronum Group AB$FORETAGSNAMN-ORGNAM$2014-04-14",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5564369683": [
+      {
+        "organisationsidentitet": "5564369683$ORGNR-IDORG",
+        "organisationsnamn": "Sportspec AB$FORETAGSNAMN-ORGNAM$2009-01-09",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5566850623": [
+      {
+        "organisationsidentitet": "5566850623$ORGNR-IDORG",
+        "organisationsnamn": "XXL Sport & Vildmark AB$FORETAGSNAMN-ORGNAM$2010-08-27",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5566875216": [
+      {
+        "organisationsidentitet": "5566875216$ORGNR-IDORG",
+        "organisationsnamn": "Power Sverige AB$FORETAGSNAMN-ORGNAM$2023-09-01",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5592710510": [
+      {
+        "organisationsidentitet": "5592710510$ORGNR-IDORG",
+        "organisationsnamn": "Kustura Bygg AB$FORETAGSNAMN-ORGNAM$2020-09-11",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5595008367": [
+      {
+        "organisationsidentitet": "5595008367$ORGNR-IDORG",
+        "organisationsnamn": "Rundeln Allmontage AB$FORETAGSNAMN-ORGNAM$2024-11-21",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ],
+    "5566393095": [
+      {
+        "organisationsidentitet": "5566393095$ORGNR-IDORG",
+        "organisationsnamn": "Big M AB$FORETAGSNAMN-ORGNAM$2006-05-26",
+        "organisationsform": "AB-ORGFO",
+        "avregistreringsdatum": "",
+        "avregistreringsorsak": "",
+        "pagandeAvvecklingsEllerOmstruktureringsforfarande": ""
+      }
+    ]
+  }
+}
