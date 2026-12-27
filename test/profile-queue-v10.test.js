@@ -65,14 +65,15 @@ test('database-first selection skips unpublished rows and preserves the remainin
 test('V10 reschedules a profile whose API is complete when its page does not match', async () => {
  const actions = [];
  const client = {
-  async query(sql) {
+  async query(sql, params) {
    if (sql.startsWith('\nWITH due')) return { rows: [{ orgnr, expected_phone: expected.phone, expected_website: expected.website }] };
-   actions.push(sql);
-   return { rowCount: 1 };
+   actions.push({sql,params});
+   return { rows:[{orgnr,status:'saved'}], rowCount: 1 };
   },
  };
  assert.deepEqual(await verifyPending(client, V10, async () => profile, async () => false), { checked: 1, verified: 0 });
- assert.match(actions[0], /next_attempt_at=now\(\)\+interval '15 minutes'/);
+ assert.match(actions[0].sql, /next_attempt_at=CASE WHEN v.ok THEN NULL ELSE now\(\)\+interval '15 minutes' END/);
+ assert.deepEqual(actions[0].params, [[orgnr],[expected.phone],[expected.website],[false]]);
 });
 
 test('V10 waits on the active V9 writer before attempting the atomic handoff', async () => {
@@ -98,3 +99,4 @@ test('V10 waits on the active V9 writer before attempting the atomic handoff', a
  assert.equal(calls.at(-1)[0], 'ROLLBACK');
  assert.equal(calls.some(([sql]) => sql === HANDOFF), false);
 });
+

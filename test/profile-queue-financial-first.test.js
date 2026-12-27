@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const {PROD,V10,verifyPending}=require('../lib/profile-queue-service');
-const {SELECT_PUBLISHED,SELECT_KNOWN_CONTACTS,SELECT_PUBLISHED_WITH_ACCOUNTS,SELECT_KNOWN_CONTACTS_WITH_ACCOUNTS,SELECT_CONTACTBOT_CANDIDATES,VERIFY}=require('../lib/profile-queue-sql');
+const {SELECT_PUBLISHED,SELECT_KNOWN_CONTACTS,SELECT_PUBLISHED_WITH_ACCOUNTS,SELECT_KNOWN_CONTACTS_WITH_ACCOUNTS,SELECT_CONTACTBOT_CANDIDATES,VERIFY_BATCH}=require('../lib/profile-queue-sql');
 const gate='EXTRACT(YEAR FROM max(period_end) FILTER';
 test('only V10 opts into financial-first filtering',()=>{
  assert.equal(V10.accountReadyOnly,true);
@@ -29,9 +29,11 @@ test('eligible public profile still requires actual public verification; failed 
  const verified=[],retries=[];
  const db={query:async(sql,params)=>{
   if(sql.includes('FROM ranked')){assert.match(sql,/WHERE financial_ready/);return {rows:items}}
-  if(sql===VERIFY){verified.push(params[0]);return {rowCount:1}}
-  assert.match(sql,/next_attempt_at=now\(\)\+interval '15 minutes'/);
-  retries.push(params[0]);return {rowCount:1};
+  assert.equal(sql,VERIFY_BATCH);
+  assert.match(sql,/next_attempt_at=CASE WHEN v.ok THEN NULL ELSE now\(\)\+interval '15 minutes' END/);
+  assert.deepEqual(params, [items.map(x=>x.orgnr),items.map(x=>x.expected_phone),items.map(x=>x.expected_website),[true,false]]);
+  const rows=params[0].map((orgnr,i)=>{(params[3][i]?verified:retries).push(orgnr);return {orgnr,status:params[3][i]?'verified':'saved'}});
+  return {rows,rowCount:rows.length};
  }};
  const result=await verifyPending(db,V10,async(_,id)=>({orgnr:id}),async(p,expected)=>p.orgnr===items[0].orgnr&&p.orgnr===expected.orgnr);
  assert.deepEqual(result,{checked:2,verified:1});
@@ -66,3 +68,4 @@ test('V10 candidate selection calls the financial-gated SQL for known and regula
  assert.ok(visited.includes(SELECT_KNOWN_CONTACTS_WITH_ACCOUNTS));
  assert.ok(visited.includes(SELECT_PUBLISHED_WITH_ACCOUNTS));
 });
+

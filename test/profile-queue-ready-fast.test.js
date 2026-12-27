@@ -21,7 +21,7 @@ function dbFor(n,last_step=0) {
   if(['BEGIN','COMMIT','ROLLBACK'].includes(sql))return {rows:[]};
   if(sql.includes('pg_try_advisory_xact_lock'))return {rows:[{locked:true}]};
   if(sql.startsWith('SELECT * FROM orgindex_profile_queue_state'))return {rows:[state]};
-  if(sql===SELECT_READY_CONTACTS)return {rows:[{orgnr:'5567999999'},...ids.slice(0,n).map(orgnr=>({orgnr}))].filter(row=>row.orgnr>params[0])};
+  if(sql===SELECT_READY_CONTACTS)return {rows:[{orgnr:'5567999999'},...ids.slice(0,n).map(orgnr=>({orgnr}))].filter(row=>params[0].includes(row.orgnr)).slice(0,params[1])};
   if(sql===ENQUEUE_READY_CONTACTS){queued.push(...params[0]);return {rowCount:params[0].length}}
   if(sql===SELECT_PUBLISHED_WITH_ACCOUNTS)return {rows:[]};
   if(sql.startsWith('UPDATE orgindex_profile_queue_state SET cursor=')){state={cursor:params[1],last_step:params[2],enabled:params[3],delay:params[4],receipt:JSON.parse(params[5])};return {rows:[state]}}
@@ -60,3 +60,4 @@ test('an incomplete batch preserves regular discovery and normal delay',async()=
  assert.equal(run.receipt.preverifiedQueued,10);assert.equal(run.receipt.preverifiedOnly,undefined);
  assert.ok(db.calls.includes(SELECT_PUBLISHED_WITH_ACCOUNTS));assert.equal(run.state.delay,15);
 });
+
